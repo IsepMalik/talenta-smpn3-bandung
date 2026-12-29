@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TALENTA - Portal Ujian TKA &amp; OSN | SMP Negeri 3 Kota Bandung</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- TOP HEADER (Non-Exam) -->
+  <header id="appHeader" class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="btnHome" role="button" tabindex="0">
+        <img
+          src="assets/logo-smpn3.png"
+          onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://smpn3bandung.sch.id/api/be/public/media/01M7YHQNW5VE1SH821NKP53Y9Y/file';}else{this.style.display='none';}"
+          alt="Logo SMP Negeri 3 Kota Bandung"
+          class="brand-logo"
+        />
+        <div class="brand-text">
+          <div class="brand-title">TALENTA CBT</div>
+          <div class="brand-sub">SMP Negeri 3 Kota Bandung · NPSN 20219404</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="modeBadge" class="badge badge-demo">Mode Demo Lokal</span>
+        <button id="btnOpenAdmin" class="btn btn-outline-light btn-sm">Panel Admin</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VIEW 1: LANDING / PILIH PROGRAM -->
+  <main id="viewLanding" class="container view">
+    <section class="hero">
+      <div class="hero-content">
+        <span class="pill">Tahun Ajaran 2026/2027</span>
+        <h1>Portal Ujian Terpadu TO TKA &amp; Penjaringan Talenta OSN</h1>
+        <p>
+          Platform simulasi ujian berbasis komputer (CBT) menyerupai format ANBK/Pusmendik
+          untuk <strong>Kelas 9 (4x TO TKA)</strong> dan <strong>Kelas 7 &amp; 8 (4x Penjaringan OSN)</strong>
+          SMP Negeri 3 Kota Bandung.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Kelas 9 — Tryout TKA (Tes Kemampuan Akademik)</h2>
+        <span class="hint">Matematika &amp; Bahasa Indonesia · Default 75 menit</span>
+      </div>
+      <div id="gridTka" class="event-grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Kelas 7 &amp; 8 — Penjaringan Talenta OSN</h2>
+        <span class="hint">IPA, IPS, &amp; Matematika · Jadwal &amp; durasi diatur Admin</span>
+      </div>
+      <div id="gridOsn" class="event-grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Survei Pendukung (Rapor Pendidikan 2026)</h2>
+        <span class="hint">Survei Karakter &amp; Survei Lingkungan Belajar (Sulingjar)</span>
+      </div>
+      <div class="survey-grid">
+        <article class="card survey-card">
+          <div>
+            <span class="tag tag-green">A.3 Karakter</span>
+            <h3>Survei Karakter</h3>
+            <p>Refleksi kebiasaan harian siswa fokus penguatan Kemandirian, Penalaran Kritis, Kolaborasi, dan Komunikasi.</p>
+          </div>
+          <button class="btn btn-primary btn-sm" data-survey="survei_karakter">Mulai Survei Karakter</button>
+        </article>
+        <article class="card survey-card">
+          <div>
+            <span class="tag tag-purple">D Sulingjar</span>
+            <h3>Survei Lingkungan Belajar</h3>
+            <p>Persepsi siswa terhadap Kesetaraan Gender, 7KAIH Bermasyarakat, Iklim Keamanan, dan Manajemen Kelas.</p>
+          </div>
+          <button class="btn btn-primary btn-sm" data-survey="survei_sulingjar">Mulai Sulingjar</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- VIEW 2: LOGIN & PILIH MAPEL -->
+  <main id="viewLogin" class="container view hidden">
+    <div class="login-wrap">
+      <button class="btn-back" id="btnBackFromLogin">← Kembali ke Beranda</button>
+      <div class="card login-card">
+        <div class="login-head">
+          <img
+            src="assets/logo-smpn3.png"
+            onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://smpn3bandung.sch.id/api/be/public/media/01M7YHQNW5VE1SH821NKP53Y9Y/file';}else{this.style.display='none';}"
+            alt="Logo SMPN 3"
+            class="login-logo"
+          />
+          <div>
+            <span id="loginEventTag" class="tag">TO TKA</span>
+            <h2 id="loginEventTitle">TO TKA 1</h2>
+            <p id="loginEventMeta" class="muted">Durasi: 75 menit</p>
+          </div>
+        </div>
+
+        <form id="formLogin" class="form-grid" autocomplete="off">
+          <div class="field">
+            <label for="inputNisn">NISN</label>
+            <input id="inputNisn" type="text" inputmode="numeric" maxlength="10" placeholder="Masukkan NISN (10 digit)" required />
+            <small id="nisnHint" class="muted">Jika data siswa sudah dimuat Admin, nama &amp; kelas otomatis terisi.</small>
+          </div>
+          <div class="field">
+            <label for="inputNama">Nama Lengkap</label>
+            <input id="inputNama" type="text" placeholder="Nama lengkap sesuai absen" required />
+          </div>
+          <div class="field">
+            <label for="inputKelas">Kelas</label>
+            <select id="inputKelas" required></select>
+          </div>
+          <div class="field" id="fieldMapel">
+            <label for="inputMapel">Mata Uji</label>
+            <select id="inputMapel" required></select>
+          </div>
+          <div class="field" id="fieldToken">
+            <label for="inputToken">Token Ujian</label>
+            <input id="inputToken" type="text" maxlength="8" placeholder="Minta token dari proktor" style="text-transform:uppercase;letter-spacing:0.12em;font-weight:700;" />
+          </div>
+          <div id="loginError" class="alert alert-error hidden"></div>
+          <button type="submit" class="btn btn-primary btn-block">Lanjut ke Konfirmasi Tes</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- VIEW 3: KONFIRMASI TES (ALA ANBK/TKA) -->
+  <main id="viewConfirm" class="container view hidden">
+    <div class="login-wrap">
+      <div class="card confirm-card">
+        <h2>Konfirmasi Data Tes</h2>
+        <p class="muted">Periksa kembali identitas peserta dan detail ujian sebelum menekan tombol <strong>Mulai</strong>.</p>
+        <table class="info-table">
+          <tbody>
+            <tr><th>NISN</th><td id="cfNisn">-</td></tr>
+            <tr><th>Nama Peserta</th><td id="cfNama">-</td></tr>
+            <tr><th>Kelas</th><td id="cfKelas">-</td></tr>
+            <tr><th>Program / Gelombang</th><td id="cfEvent">-</td></tr>
+            <tr><th>Mata Uji</th><td id="cfMapel">-</td></tr>
+            <tr><th>Jumlah Soal</th><td id="cfJumlah">-</td></tr>
+            <tr><th>Alokasi Waktu</th><td id="cfDurasi">-</td></tr>
+          </tbody>
+        </table>
+        <div class="confirm-note">
+          <strong>Petunjuk:</strong> Jawaban tersimpan otomatis di perangkat Anda. Saat waktu habis,
+          sistem akan mengirim jawaban secara otomatis dalam beberapa detik.
+        </div>
+        <div class="btn-row">
+          <button id="btnCancelConfirm" class="btn btn-ghost">Ubah Data</button>
+          <button id="btnStartPractice" class="btn btn-warning hidden">Latihan (10 Menit)</button>
+          <button id="btnStartExam" class="btn btn-primary">Mulai Ujian</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- VIEW 4: RUANG UJIAN CBT (PERSIS NUANSA PUSMENDIK / ANBK) -->
+  <section id="viewExam" class="exam-shell hidden">
+    <header class="exam-topbar">
+      <div class="exam-brand">
+        <img
+          src="assets/logo-smpn3.png"
+          onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://smpn3bandung.sch.id/api/be/public/media/01M7YHQNW5VE1SH821NKP53Y9Y/file';}else{this.style.display='none';}"
+          alt="Logo"
+          class="exam-logo"
+        />
+        <div>
+          <div class="exam-title" id="examHeaderTitle">TO TKA 1 - Matematika</div>
+          <div class="exam-sub" id="examHeaderUser">Peserta · Kelas 9-1</div>
+        </div>
+      </div>
+      <div class="exam-tools">
+        <div class="font-ctrl" title="Ukuran Font">
+          <span>Ukuran Font</span>
+          <button type="button" data-font="sm">A-</button>
+          <button type="button" data-font="md" class="active">A</button>
+          <button type="button" data-font="lg">A+</button>
+        </div>
+        <div class="timer-box" id="timerBox">
+          <span class="timer-label">Sisa Waktu</span>
+          <strong id="timerDisplay">01:15:00</strong>
+        </div>
+        <button id="btnToggleNav" class="btn btn-outline-light btn-sm">Daftar Soal</button>
+      </div>
+    </header>
+
+    <div class="exam-subbar">
+      <div class="soal-badge">SOAL NOMOR <strong id="soalNumber">1</strong> <span id="soalTotalText">/ 30</span></div>
+      <div class="soal-meta">
+        <span id="soalTypeBadge" class="tag">Pilihan Ganda</span>
+        <span id="saveIndicator" class="save-ok">Tersimpan otomatis</span>
+      </div>
+    </div>
+
+    <div class="exam-workspace" id="examWorkspace">
+      <article class="exam-stimulus" id="examStimulus"></article>
+      <article class="exam-question">
+        <div id="examQuestionText" class="q-text"></div>
+        <div id="examOptions" class="q-options"></div>
+      </article>
+    </div>
+
+    <footer class="exam-footer">
+      <button id="btnPrev" class="btn btn-prev">← Soal Sebelumnya</button>
+      <label class="ragu-toggle" id="raguWrap">
+        <input type="checkbox" id="chkRagu" />
+        <span>Ragu-ragu</span>
+      </label>
+      <button id="btnNext" class="btn btn-next">Soal Berikutnya →</button>
+      <button id="btnFinish" class="btn btn-danger hidden">Selesai Tes ✓</button>
+    </footer>
+  </section>
+
+  <!-- MODAL: DAFTAR SOAL -->
+  <div id="modalNav" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Daftar Soal</h3>
+        <button class="icon-btn" id="btnCloseNav" aria-label="Tutup">✕</button>
+      </div>
+      <div class="nav-legend">
+        <span><i class="dot dot-answered"></i> Sudah dijawab</span>
+        <span><i class="dot dot-ragu"></i> Ragu-ragu</span>
+        <span><i class="dot dot-empty"></i> Belum dijawab</span>
+      </div>
+      <div id="navGrid" class="nav-grid"></div>
+      <div class="modal-foot">
+        <button id="btnFinishFromNav" class="btn btn-danger btn-block">Selesai &amp; Kirim Jawaban</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: KONFIRMASI SELESAI -->
+  <div id="modalConfirmFinish" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-sm">
+      <h3>Konfirmasi Selesai Tes</h3>
+      <p id="finishSummaryText">Pastikan seluruh jawaban sudah Anda periksa.</p>
+      <div id="finishWarn" class="alert alert-warn hidden"></div>
+      <div class="btn-row">
+        <button id="btnCancelFinish" class="btn btn-ghost">Kembali ke Soal</button>
+        <button id="btnConfirmFinish" class="btn btn-danger">Ya, Selesai &amp; Kirim</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIEW 5: HASIL / STATUS SUBMIT -->
+  <main id="viewResult" class="container view hidden">
+    <div class="login-wrap">
+      <div class="card result-card">
+        <div id="submitStatusBanner" class="alert alert-info">Menyimpan jawaban... mohon jangan tutup halaman ini.</div>
+        <h2 id="resultTitle">Terima Kasih!</h2>
+        <p id="resultSub" class="muted"></p>
+        <div id="resultScoreWrap" class="score-box hidden">
+          <div class="score-label">Skor Anda</div>
+          <div id="resultScore" class="score-value">0</div>
+          <div id="resultDetail" class="muted"></div>
+        </div>
+        <div class="btn-row" style="margin-top:16px;flex-wrap:wrap;">
+          <button id="btnRetrySubmit" class="btn btn-warning hidden">Kirim Ulang Jawaban</button>
+          <button id="btnDownloadProof" class="btn btn-ghost">Download Bukti (.txt)</button>
+          <button id="btnToggleReview" class="btn btn-primary hidden">Lihat Pembahasan</button>
+          <button id="btnBackHomeResult" class="btn btn-ghost">Kembali ke Beranda</button>
+        </div>
+        <div id="reviewContainer" class="review-list hidden"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- VIEW 6: PANEL ADMIN -->
+  <main id="viewAdmin" class="container view hidden">
+    <div class="admin-head">
+      <div>
+        <h2>Panel Admin TALENTA</h2>
+        <p class="muted">Kelola jadwal 4× TO TKA, 4× Penjaringan OSN, token, dan rekap hasil siswa.</p>
+      </div>
+      <div class="btn-row">
+        <button id="btnAdminBack" class="btn btn-ghost btn-sm">← Beranda</button>
+        <button id="btnAdminLogout" class="btn btn-danger btn-sm hidden">Keluar Admin</button>
+      </div>
+    </div>
+
+    <!-- Admin Login Gate -->
+    <div id="adminLoginCard" class="card login-card" style="max-width:440px;margin:24px auto;">
+      <h3>Masuk Proktor / Admin</h3>
+      <p id="adminAuthHint" class="muted">Login dengan akun Firebase Admin (Email &amp; Password).</p>
+      <form id="formAdminLogin" class="form-grid" style="margin-top:14px;">
+        <div class="field" id="adminEmailWrap">
+          <label for="adminEmail">Email Admin</label>
+          <input id="adminEmail" type="email" placeholder="admin@smpn3bandung.sch.id" />
+        </div>
+        <div class="field">
+          <label for="adminPassword">Password / PIN</label>
+          <input id="adminPassword" type="password" placeholder="Masukkan password" required />
+        </div>
+        <div id="adminLoginError" class="alert alert-error hidden"></div>
+        <button type="submit" class="btn btn-primary btn-block">Masuk Panel Admin</button>
+      </form>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="adminDash" class="hidden">
+      <div class="tabs">
+        <button class="tab active" data-tab="tabSchedule">Pengaturan Jadwal &amp; Token (8 Gelombang)</button>
+        <button class="tab" data-tab="tabResults">Rekap Nilai &amp; Export CSV</button>
+      </div>
+
+      <section id="tabSchedule" class="tab-panel">
+        <div id="adminConfigGrid" class="admin-grid"></div>
+      </section>
+
+      <section id="tabResults" class="tab-panel hidden">
+        <div class="card">
+          <div class="filter-bar">
+            <select id="fltEvent"><option value="">Semua Gelombang</option></select>
+            <select id="fltKelas"><option value="">Semua Kelas</option></select>
+            <select id="fltMapel">
+              <option value="">Semua Mapel</option>
+              <option value="matematika">Matematika</option>
+              <option value="bindo">Bahasa Indonesia</option>
+              <option value="ipa">IPA</option>
+              <option value="ips">IPS</option>
+              <option value="survei_karakter">Survei Karakter</option>
+              <option value="survei_sulingjar">Sulingjar</option>
+            </select>
+            <button id="btnRefreshResults" class="btn btn-primary btn-sm">Refresh Rekap</button>
+            <button id="btnExportCsv" class="btn btn-success btn-sm">Export CSV</button>
+          </div>
+          <div id="resultStats" class="stats-row"></div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Waktu</th>
+                  <th>Gelombang</th>
+                  <th>Mapel</th>
+                  <th>NISN</th>
+                  <th>Nama</th>
+                  <th>Kelas</th>
+                  <th>Benar</th>
+                  <th>Skor</th>
+                </tr>
+              </thead>
+              <tbody id="tbodyResults"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    © 2026 SMP Negeri 3 Kota Bandung · Jl. Raden Dewi Sartika No. 96 · Portal CBT TALENTA (TO TKA &amp; Penjaringan OSN)
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
