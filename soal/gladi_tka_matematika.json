@@ -1,0 +1,542 @@
+{
+  "id": "gladi_tka_matematika",
+  "judul": "Gladi Bersih TO TKA — Matematika (Numerasi)",
+  "durasi_menit": 60,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.1",
+      "elemen": "Bilangan",
+      "level": "L1",
+      "stimulus": "Suhu ruang pendingin kantin semula $-6^{\\circ}\\text{C}$. Setelah pintu dibuka selama beberapa saat, suhu naik $2^{\\circ}\\text{C}$ setiap 5 menit selama 20 menit.",
+      "pertanyaan": "Berapa suhu ruang pendingin sekarang?",
+      "opsi": [
+        "$-2^{\\circ}\\text{C}$",
+        "$2^{\\circ}\\text{C}$",
+        "$4^{\\circ}\\text{C}$",
+        "$8^{\\circ}\\text{C}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Terjadi $20 \\div 5 = 4$ kali kenaikan, total naik $4 \\times 2 = 8^{\\circ}\\text{C}$. Suhu akhir $= -6 + 8 = 2^{\\circ}\\text{C}$."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.1",
+      "elemen": "Bilangan",
+      "level": "L2",
+      "stimulus": "Sebuah tas sekolah berharga Rp180.000,00 mendapat diskon $15\\%$ saat pekan diskon.",
+      "pertanyaan": "Berapa uang yang harus dibayar pembeli?",
+      "opsi": [
+        "Rp148.000,00",
+        "Rp153.000,00",
+        "Rp158.000,00",
+        "Rp165.000,00"
+      ],
+      "kunci": "B",
+      "pembahasan": "Diskon $= 15\\% \\times 180.000 = 27.000$. Harga bayar $= 180.000 - 27.000 = \\text{Rp}153.000,00$."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.1",
+      "elemen": "Bilangan",
+      "level": "L2",
+      "stimulus": "Ibu memiliki $4\\frac{1}{2}$ liter minyak goreng yang akan dituang ke dalam botol kecil berkapasitas $\\frac{3}{8}$ liter.",
+      "pertanyaan": "Berapa banyak botol yang terisi penuh?",
+      "opsi": [
+        "10 botol",
+        "12 botol",
+        "14 botol",
+        "16 botol"
+      ],
+      "kunci": "B",
+      "pembahasan": "$4\\frac{1}{2} \\div \\frac{3}{8} = \\frac{9}{2} \\times \\frac{8}{3} = \\frac{72}{6} = 12$ botol."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.1",
+      "elemen": "Bilangan",
+      "level": "L2",
+      "stimulus": "Pada peta berskala $1 : 200.000$, jarak dua taman di Kota Bandung adalah $4,5\\text{ cm}$.",
+      "pertanyaan": "Berapa jarak sebenarnya kedua taman tersebut?",
+      "opsi": [
+        "$0,9\\text{ km}$",
+        "$4,5\\text{ km}$",
+        "$9\\text{ km}$",
+        "$90\\text{ km}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "Jarak sebenarnya $= 4,5 \\times 200.000 = 900.000\\text{ cm} = 9\\text{ km}$."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.1",
+      "elemen": "Bilangan",
+      "level": "L2",
+      "stimulus": "Pekerjaan pengecatan dinding sekolah dapat diselesaikan oleh 6 pekerja dalam 15 hari.",
+      "pertanyaan": "Jika pekerjaan ingin selesai dalam 10 hari, berapa tambahan pekerja yang dibutuhkan?",
+      "opsi": [
+        "3 pekerja",
+        "4 pekerja",
+        "6 pekerja",
+        "9 pekerja"
+      ],
+      "kunci": "A",
+      "pembahasan": "Beban kerja $= 6 \\times 15 = 90$. Untuk 10 hari butuh $90 \\div 10 = 9$ pekerja. Tambahan $= 9 - 6 = 3$ pekerja."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.1",
+      "elemen": "Bilangan",
+      "level": "L1",
+      "stimulus": "Diketahui bentuk bilangan berpangkat $\\frac{3^{4} \\times 3^{2}}{3^{3}} + \\sqrt{81}$.",
+      "pertanyaan": "Hasil perhitungan bentuk tersebut adalah ...",
+      "opsi": [
+        "27",
+        "30",
+        "36",
+        "45"
+      ],
+      "kunci": "C",
+      "pembahasan": "$\\frac{3^6}{3^3} + 9 = 3^3 + 9 = 27 + 9 = 36$."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.1",
+      "elemen": "Bilangan",
+      "level": "L1",
+      "stimulus": "Massa sebuah partikel debu sangat kecil, yaitu $0,000045\\text{ gram}$.",
+      "pertanyaan": "Penulisan notasi ilmiah yang benar adalah ...",
+      "opsi": [
+        "$4,5 \\times 10^{-4}$",
+        "$4,5 \\times 10^{-5}$",
+        "$4,5 \\times 10^{-6}$",
+        "$45 \\times 10^{-5}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Koma digeser 5 langkah ke kanan sehingga menjadi $4,5 \\times 10^{-5}$."
+    },
+    {
+      "no": 8,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.2.1",
+      "elemen": "Bilangan",
+      "level": "L2",
+      "stimulus": "Perhatikan beberapa perbandingan bilangan real berikut.",
+      "pertanyaan": "Manakah pernyataan yang <strong>BENAR</strong>? (Pilih semua yang benar)",
+      "opsi": [
+        "$\\frac{5}{8} = 0,625$",
+        "$\\frac{3}{5} = 65\\%$",
+        "$\\sqrt{49} > 2^2$",
+        "$-12 > -5$"
+      ],
+      "kunci": [
+        "A",
+        "C"
+      ],
+      "pembahasan": "$5/8=0,625$ benar; $3/5=60\\%$ salah; $\\sqrt{49}=7>4$ benar; $-12<-5$ salah."
+    },
+    {
+      "no": 9,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.2.1",
+      "elemen": "Bilangan",
+      "level": "L3",
+      "stimulus": "Lampu taman A menyala setiap 4 menit dan lampu B setiap 6 menit. Keduanya menyala bersamaan pukul 18.00.",
+      "pertanyaan": "Tentukan Benar/Salah untuk setiap pernyataan:",
+      "opsi": [
+        "KPK dari 4 dan 6 adalah 12.",
+        "Kedua lampu menyala bersamaan lagi pukul 18.12.",
+        "Antara pukul 18.00 hingga 18.30, keduanya menyala bersamaan 4 kali (termasuk 18.00)."
+      ],
+      "kunci": [
+        "B",
+        "B",
+        "S"
+      ],
+      "pembahasan": "KPK(4,6)=12 (Benar). Menyala lagi 18.12 (Benar). Hingga 18.30: 18.00, 18.12, 18.24 = 3 kali (Salah)."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.2",
+      "elemen": "Aljabar",
+      "level": "L2",
+      "stimulus": "Sederhanakan bentuk aljabar berikut: $3(2x - 5) + 4(x + 2)$.",
+      "pertanyaan": "Bentuk paling sederhananya adalah ...",
+      "opsi": [
+        "$10x - 7$",
+        "$10x - 3$",
+        "$6x - 7$",
+        "$10x + 7$"
+      ],
+      "kunci": "A",
+      "pembahasan": "$6x - 15 + 4x + 8 = 10x - 7$."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.2",
+      "elemen": "Aljabar",
+      "level": "L2",
+      "stimulus": "Diberikan persamaan linear satu variabel $5x - 8 = 2x + 13$.",
+      "pertanyaan": "Nilai dari $2x + 1$ adalah ...",
+      "opsi": [
+        "13",
+        "15",
+        "17",
+        "19"
+      ],
+      "kunci": "B",
+      "pembahasan": "$3x = 21 \\Rightarrow x = 7$. Maka $2(7) + 1 = 15$."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.2",
+      "elemen": "Aljabar",
+      "level": "L2",
+      "stimulus": "Harga 2 pensil dan 3 buku adalah Rp19.000,00. Harga 1 pensil dan 3 buku adalah Rp16.000,00.",
+      "pertanyaan": "Harga 1 pensil adalah ...",
+      "opsi": [
+        "Rp2.000,00",
+        "Rp3.000,00",
+        "Rp4.000,00",
+        "Rp5.000,00"
+      ],
+      "kunci": "B",
+      "pembahasan": "Eliminasi langsung: $(2p+3b)-(p+3b) = 19.000-16.000 \\Rightarrow p = \\text{Rp}3.000,00$."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.2",
+      "elemen": "Aljabar",
+      "level": "L1",
+      "stimulus": "Diketahui fungsi $f(x) = 3x + 5$.",
+      "pertanyaan": "Nilai dari $f(4) - f(1)$ adalah ...",
+      "opsi": [
+        "6",
+        "9",
+        "12",
+        "15"
+      ],
+      "kunci": "B",
+      "pembahasan": "$f(4)=17$ dan $f(1)=8$, selisih $17 - 8 = 9$."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.2",
+      "elemen": "Aljabar",
+      "level": "L2",
+      "stimulus": "Sebuah barisan aritmetika dimulai dari $5, 9, 13, 17, \\dots$",
+      "pertanyaan": "Suku ke-15 barisan tersebut adalah ...",
+      "opsi": [
+        "57",
+        "61",
+        "65",
+        "69"
+      ],
+      "kunci": "B",
+      "pembahasan": "$U_{15} = a + 14b = 5 + 14(4) = 5 + 56 = 61$."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.2",
+      "elemen": "Aljabar",
+      "level": "L3",
+      "stimulus": "Siswa menabung minggu pertama Rp10.000,00 dan bertambah Rp2.000,00 setiap minggu berikutnya.",
+      "pertanyaan": "Jumlah seluruh tabungan selama 6 minggu pertama adalah ...",
+      "opsi": [
+        "Rp80.000,00",
+        "Rp90.000,00",
+        "Rp96.000,00",
+        "Rp102.000,00"
+      ],
+      "kunci": "B",
+      "pembahasan": "$S_6 = \\frac{6}{2}(2(10.000) + 5(2.000)) = 3(30.000) = \\text{Rp}90.000,00$."
+    },
+    {
+      "no": 16,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.2.2",
+      "elemen": "Aljabar",
+      "level": "L2",
+      "stimulus": "Diketahui pertidaksamaan $3x - 2 \\le 10$ dengan $x$ bilangan asli.",
+      "pertanyaan": "Nilai $x$ yang memenuhi adalah ... (Pilih semua yang benar)",
+      "opsi": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "kunci": [
+        "A",
+        "B"
+      ],
+      "pembahasan": "$3x \\le 12 \\Rightarrow x \\le 4$. Dari opsi yang benar adalah 2 dan 4."
+    },
+    {
+      "no": 17,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.2.2",
+      "elemen": "Aljabar",
+      "level": "L2",
+      "stimulus": "Fungsi $g(x) = 2x - 1$ memiliki domain $\\{1, 2, 3\\}$.",
+      "pertanyaan": "Tentukan Benar/Salah untuk setiap pernyataan:",
+      "opsi": [
+        "Nilai $g(1) = 1$.",
+        "Nilai $g(3) = 7$.",
+        "Range fungsi $g$ adalah $\\{1, 3, 5\\}$."
+      ],
+      "kunci": [
+        "B",
+        "S",
+        "B"
+      ],
+      "pembahasan": "$g(1)=1$ (Benar); $g(3)=5$ bukan 7 (Salah); range $\\{1,3,5\\}$ (Benar)."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.3",
+      "elemen": "Geometri & Pengukuran",
+      "level": "L2",
+      "stimulus": "Perhatikan posisi tangga bersandar pada dinding berikut:<svg viewBox='0 0 260 150' style='max-width:260px;width:100%;height:auto;display:block;margin:8px auto;'><polygon points='40,120 200,120 40,30' fill='#e0f2fe' stroke='#0f4c9c' stroke-width='2.5'/><rect x='40' y='105' width='15' height='15' fill='none' stroke='#0f4c9c' stroke-width='2'/><text x='110' y='138' font-size='13' fill='#0f172a'>8 m</text><text x='12' y='80' font-size='13' fill='#0f172a'>6 m</text><text x='130' y='68' font-size='13' font-weight='bold' fill='#0f4c9c'>tangga = ?</text></svg>",
+      "pertanyaan": "Berapa panjang tangga tersebut?",
+      "opsi": [
+        "9 m",
+        "10 m",
+        "12 m",
+        "14 m"
+      ],
+      "kunci": "B",
+      "pembahasan": "$c = \\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10\\text{ m}$."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.3",
+      "elemen": "Geometri & Pengukuran",
+      "level": "L2",
+      "stimulus": "Dua garis sejajar dipotong garis transversal seperti gambar berikut:<svg viewBox='0 0 280 130' style='max-width:280px;width:100%;height:auto;display:block;margin:8px auto;'><line x1='20' y1='40' x2='260' y2='40' stroke='#0f4c9c' stroke-width='2.5'/><line x1='20' y1='95' x2='260' y2='95' stroke='#0f4c9c' stroke-width='2.5'/><line x1='85' y1='15' x2='195' y2='120' stroke='#dc2626' stroke-width='2.5'/><text x='118' y='34' font-size='12' fill='#0f172a'>(2x + 10)°</text><text x='172' y='89' font-size='12' fill='#0f172a'>(4x - 30)°</text></svg>",
+      "pertanyaan": "Karena kedua sudut merupakan sudut dalam berseberangan, maka nilai $x$ adalah ...",
+      "opsi": [
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "kunci": "B",
+      "pembahasan": "$2x + 10 = 4x - 30 \\Rightarrow 40 = 2x \\Rightarrow x = 20$."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.3",
+      "elemen": "Geometri & Pengukuran",
+      "level": "L2",
+      "stimulus": "Tongkat setinggi $2\\text{ m}$ memiliki bayangan $1,5\\text{ m}$. Pada saat yang sama, bayangan sebuah pohon adalah $6\\text{ m}$.",
+      "pertanyaan": "Berapa tinggi pohon tersebut?",
+      "opsi": [
+        "6 m",
+        "7,5 m",
+        "8 m",
+        "9 m"
+      ],
+      "kunci": "C",
+      "pembahasan": "Perbandingan sebangun: $\\frac{t}{2} = \\frac{6}{1,5} = 4 \\Rightarrow t = 8\\text{ m}$."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.3",
+      "elemen": "Geometri & Pengukuran",
+      "level": "L3",
+      "stimulus": "Taman berbentuk gabungan persegi panjang dan setengah lingkaran (gunakan $\\pi = \\frac{22}{7}$):<svg viewBox='0 0 260 120' style='max-width:260px;width:100%;height:auto;display:block;margin:8px auto;'><rect x='30' y='25' width='140' height='70' fill='#dcfce7' stroke='#166534' stroke-width='2'/><path d='M 170 25 A 35 35 0 0 1 170 95 Z' fill='#bbf7d0' stroke='#166534' stroke-width='2'/><text x='85' y='65' font-size='12' fill='#14532d'>12 m</text><text x='10' y='65' font-size='12' fill='#14532d'>7 m</text><text x='175' y='64' font-size='11' fill='#14532d'>½ lingk.</text></svg>",
+      "pertanyaan": "Luas total taman adalah ...",
+      "opsi": [
+        "$84\\text{ m}^2$",
+        "$103,25\\text{ m}^2$",
+        "$122,5\\text{ m}^2$",
+        "$161\\text{ m}^2$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Luas persegi panjang $= 12 \\times 7 = 84$. Setengah lingkaran ($r=3,5$): $\\frac{1}{2} \\times \\frac{22}{7} \\times 3,5 \\times 3,5 = 19,25$. Total $= 103,25\\text{ m}^2$."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.3",
+      "elemen": "Geometri & Pengukuran",
+      "level": "L2",
+      "stimulus": "Sebuah kaleng berbentuk tabung memiliki jari-jari $7\\text{ cm}$ dan tinggi $10\\text{ cm}$ ($\\pi = \\frac{22}{7}$).",
+      "pertanyaan": "Volume kaleng tersebut adalah ...",
+      "opsi": [
+        "$770\\text{ cm}^3$",
+        "$1.540\\text{ cm}^3$",
+        "$2.200\\text{ cm}^3$",
+        "$3.080\\text{ cm}^3$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$V = \\frac{22}{7} \\times 7 \\times 7 \\times 10 = 1.540\\text{ cm}^3$."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.3",
+      "elemen": "Geometri & Pengukuran",
+      "level": "L1",
+      "stimulus": "Titik $A(3, -4)$ dicerminkan (refleksi) terhadap sumbu-$x$.",
+      "pertanyaan": "Koordinat bayangan titik $A'$ adalah ...",
+      "opsi": [
+        "$(-3, -4)$",
+        "$(3, 4)$",
+        "$(-3, 4)$",
+        "$(-4, 3)$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Refleksi terhadap sumbu-$x$ mengubah $(x, y)$ menjadi $(x, -y)$, jadi $(3, 4)$."
+    },
+    {
+      "no": 24,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.2.3",
+      "elemen": "Geometri & Pengukuran",
+      "level": "L2",
+      "stimulus": "Perhatikan sifat-sifat bangun ruang sisi datar dan lengkung berikut.",
+      "pertanyaan": "Manakah pernyataan yang <strong>BENAR</strong>? (Pilih semua yang benar)",
+      "opsi": [
+        "Balok memiliki 12 rusuk dan 6 sisi.",
+        "Kerucut memiliki 2 titik sudut.",
+        "Volume bola dirumuskan $\\frac{4}{3}\\pi r^3$.",
+        "Limas segitiga memiliki 5 titik sudut."
+      ],
+      "kunci": [
+        "A",
+        "C"
+      ],
+      "pembahasan": "Balok punya 12 rusuk & 6 sisi (benar); kerucut punya 1 titik puncak (salah); volume bola $\\frac{4}{3}\\pi r^3$ (benar); limas segitiga punya 4 titik sudut (salah)."
+    },
+    {
+      "no": 25,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.2.3",
+      "elemen": "Geometri & Pengukuran",
+      "level": "L2",
+      "stimulus": "Sebuah segitiga memiliki panjang sisi $5\\text{ cm}$, $12\\text{ cm}$, dan $13\\text{ cm}$.",
+      "pertanyaan": "Tentukan Benar/Salah untuk setiap pernyataan:",
+      "opsi": [
+        "Segitiga tersebut adalah segitiga siku-siku.",
+        "Keliling segitiga tersebut adalah 30 cm.",
+        "Luas segitiga tersebut adalah 65 cm²."
+      ],
+      "kunci": [
+        "B",
+        "B",
+        "S"
+      ],
+      "pembahasan": "$5^2+12^2=169=13^2$ (Benar). Keliling $=5+12+13=30$ (Benar). Luas $=\\frac{1}{2}\\times5\\times12=30$, bukan 65 (Salah)."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.4",
+      "elemen": "Data & Peluang",
+      "level": "L1",
+      "stimulus": "Diagram batang berikut menunjukkan jumlah peminjam buku di perpustakaan selama 4 hari:<svg viewBox='0 0 300 170' style='max-width:300px;width:100%;height:auto;display:block;margin:8px auto;'><line x1='45' y1='135' x2='280' y2='135' stroke='#334155' stroke-width='2'/><line x1='45' y1='20' x2='45' y2='135' stroke='#334155' stroke-width='2'/><rect x='65' y='75' width='35' height='60' fill='#0f4c9c'/><rect x='115' y='45' width='35' height='90' fill='#1e64b7'/><rect x='165' y='60' width='35' height='75' fill='#0f4c9c'/><rect x='215' y='30' width='35' height='105' fill='#1e64b7'/><text x='74' y='70' font-size='11' fill='#0f172a'>30</text><text x='124' y='40' font-size='11' fill='#0f172a'>45</text><text x='174' y='55' font-size='11' fill='#0f172a'>38</text><text x='224' y='25' font-size='11' fill='#0f172a'>52</text><text x='67' y='150' font-size='11' fill='#334155'>Sen</text><text x='119' y='150' font-size='11' fill='#334155'>Sel</text><text x='168' y='150' font-size='11' fill='#334155'>Rab</text><text x='219' y='150' font-size='11' fill='#334155'>Kam</text></svg>",
+      "pertanyaan": "Total peminjam selama 4 hari adalah ...",
+      "opsi": [
+        "155 siswa",
+        "160 siswa",
+        "165 siswa",
+        "170 siswa"
+      ],
+      "kunci": "C",
+      "pembahasan": "$30 + 45 + 38 + 52 = 165$ siswa."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.4",
+      "elemen": "Data & Peluang",
+      "level": "L2",
+      "stimulus": "Data nilai kuis 7 siswa: $70, 80, 65, 90, 80, 75, 100$.",
+      "pertanyaan": "Median dari data nilai tersebut adalah ...",
+      "opsi": [
+        "75",
+        "80",
+        "85",
+        "90"
+      ],
+      "kunci": "B",
+      "pembahasan": "Urutkan: $65, 70, 75, 80, 80, 90, 100$. Data ke-4 (tengah) adalah 80."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "A.2.4",
+      "elemen": "Data & Peluang",
+      "level": "L2",
+      "stimulus": "Sebuah kotak berisi 4 bola merah, 5 bola kuning, dan 3 bola hijau.",
+      "pertanyaan": "Peluang terambil 1 bola kuning secara acak adalah ...",
+      "opsi": [
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{5}{12}$",
+        "$\\frac{7}{12}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "Total $= 4+5+3=12$. Peluang kuning $= \\frac{5}{12}$."
+    },
+    {
+      "no": 29,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.2.4",
+      "elemen": "Data & Peluang",
+      "level": "L3",
+      "stimulus": "<table><tr><th>Nilai</th><th>6</th><th>7</th><th>8</th><th>9</th></tr><tr><th>Frekuensi</th><td>2</td><td>3</td><td>4</td><td>1</td></tr></table>",
+      "pertanyaan": "Berdasarkan tabel, manakah pernyataan yang <strong>BENAR</strong>?",
+      "opsi": [
+        "Jumlah seluruh siswa adalah 10 orang.",
+        "Modus data tersebut adalah nilai 8.",
+        "Jangkauan (range) data adalah 4.",
+        "Nilai 7 diperoleh oleh 3 siswa."
+      ],
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "Total $2+3+4+1=10$ (benar); frekuensi tertinggi nilai 8 (benar); range $9-6=3$ (salah); f(7)=3 (benar)."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.2.4",
+      "elemen": "Data & Peluang",
+      "level": "L2",
+      "stimulus": "Sekeping uang logam dilempar sekali bersamaan dengan sebuah dadu bersisi 6.",
+      "pertanyaan": "Tentukan Benar/Salah untuk setiap pernyataan:",
+      "opsi": [
+        "Banyak titik sampel percobaan tersebut adalah 12.",
+        "Peluang muncul Angka dan mata dadu 6 adalah 1/12.",
+        "Peluang muncul Gambar dan bilangan ganjil adalah 1/2."
+      ],
+      "kunci": [
+        "B",
+        "B",
+        "S"
+      ],
+      "pembahasan": "$2\\times6=12$ titik sampel (Benar). (A,6) hanya 1 dari 12 (Benar). (G,1),(G,3),(G,5) = 3/12 = 1/4 bukan 1/2 (Salah)."
+    }
+  ]
+}

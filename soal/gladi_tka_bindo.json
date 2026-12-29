@@ -1,0 +1,541 @@
+{
+  "id": "gladi_tka_bindo",
+  "judul": "Gladi Bersih TO TKA — Bahasa Indonesia (Literasi)",
+  "durasi_menit": 60,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 1 — Taman Hutan Raya Ir. H. Djuanda</div><p>Taman Hutan Raya (Tahura) Ir. H. Djuanda terletak di kawasan Dago Pakar, Kota Bandung. Kawasan konservasi seluas sekitar 590 hektare ini berfungsi sebagai paru-paru kota sekaligus tempat wisata edukasi. Pengunjung dapat menjelajahi jalur pejalan kaki menuju Gua Belanda, Gua Jepang, dan Curug Omas. Jam operasional Tahura dibuka setiap hari mulai pukul 08.00 hingga 16.00 WIB dengan tiket masuk yang terjangkau bagi pelajar.</p>",
+      "pertanyaan": "Berapa luas kawasan Tahura Ir. H. Djuanda menurut teks?",
+      "opsi": [
+        "Sekitar 290 hektare",
+        "Sekitar 590 hektare",
+        "Sekitar 750 hektare",
+        "Sekitar 900 hektare"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat pada kalimat kedua: luas sekitar 590 hektare."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 1 — Taman Hutan Raya Ir. H. Djuanda</div><p>Taman Hutan Raya (Tahura) Ir. H. Djuanda terletak di kawasan Dago Pakar, Kota Bandung. Kawasan konservasi seluas sekitar 590 hektare ini berfungsi sebagai paru-paru kota sekaligus tempat wisata edukasi. Pengunjung dapat menjelajahi jalur pejalan kaki menuju Gua Belanda, Gua Jepang, dan Curug Omas. Jam operasional Tahura dibuka setiap hari mulai pukul 08.00 hingga 16.00 WIB dengan tiket masuk yang terjangkau bagi pelajar.</p>",
+      "pertanyaan": "Pukul berapa jam operasional Tahura dimulai?",
+      "opsi": [
+        "07.00 WIB",
+        "07.30 WIB",
+        "08.00 WIB",
+        "09.00 WIB"
+      ],
+      "kunci": "C",
+      "pembahasan": "Tersurat pada kalimat terakhir: mulai pukul 08.00 hingga 16.00 WIB."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 1 — Taman Hutan Raya Ir. H. Djuanda</div><p>Taman Hutan Raya (Tahura) Ir. H. Djuanda terletak di kawasan Dago Pakar, Kota Bandung. Kawasan konservasi seluas sekitar 590 hektare ini berfungsi sebagai paru-paru kota sekaligus tempat wisata edukasi. Pengunjung dapat menjelajahi jalur pejalan kaki menuju Gua Belanda, Gua Jepang, dan Curug Omas. Jam operasional Tahura dibuka setiap hari mulai pukul 08.00 hingga 16.00 WIB dengan tiket masuk yang terjangkau bagi pelajar.</p>",
+      "pertanyaan": "Makna ungkapan \"paru-paru kota\" pada teks tersebut adalah ...",
+      "opsi": [
+        "Tempat berolahraga lari",
+        "Kawasan penghasil oksigen dan penyerap polusi",
+        "Lokasi parkir kendaraan umum",
+        "Pusat perbelanjaan modern"
+      ],
+      "kunci": "B",
+      "pembahasan": "Hutan kota disebut paru-paru kota karena menghasilkan oksigen dan menjaga kualitas udara."
+    },
+    {
+      "no": 4,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 1 — Taman Hutan Raya Ir. H. Djuanda</div><p>Taman Hutan Raya (Tahura) Ir. H. Djuanda terletak di kawasan Dago Pakar, Kota Bandung. Kawasan konservasi seluas sekitar 590 hektare ini berfungsi sebagai paru-paru kota sekaligus tempat wisata edukasi. Pengunjung dapat menjelajahi jalur pejalan kaki menuju Gua Belanda, Gua Jepang, dan Curug Omas. Jam operasional Tahura dibuka setiap hari mulai pukul 08.00 hingga 16.00 WIB dengan tiket masuk yang terjangkau bagi pelajar.</p>",
+      "pertanyaan": "Objek wisata yang disebutkan di dalam Tahura adalah ... (Pilih semua yang benar)",
+      "opsi": [
+        "Gua Belanda",
+        "Curug Omas",
+        "Tangkuban Parahu",
+        "Gua Jepang"
+      ],
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "Teks menyebut Gua Belanda, Gua Jepang, dan Curug Omas."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Infografis Tabel — Data Kunjungan Ekskul Literasi (Februari)</div><table><tr><th>Minggu</th><th>Kelas 7</th><th>Kelas 8</th><th>Kelas 9</th><th>Total</th></tr><tr><td>Minggu 1</td><td>24</td><td>30</td><td>26</td><td>80</td></tr><tr><td>Minggu 2</td><td>28</td><td>34</td><td>32</td><td>94</td></tr><tr><td>Minggu 3</td><td>20</td><td>26</td><td>24</td><td>70</td></tr><tr><td>Minggu 4</td><td>35</td><td>38</td><td>37</td><td>110</td></tr></table>",
+      "pertanyaan": "Pada minggu ke berapa total kunjungan paling tinggi terjadi?",
+      "opsi": [
+        "Minggu 1",
+        "Minggu 2",
+        "Minggu 3",
+        "Minggu 4"
+      ],
+      "kunci": "D",
+      "pembahasan": "Kolom Total terbesar adalah Minggu 4 yaitu 110 siswa."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Infografis Tabel — Data Kunjungan Ekskul Literasi (Februari)</div><table><tr><th>Minggu</th><th>Kelas 7</th><th>Kelas 8</th><th>Kelas 9</th><th>Total</th></tr><tr><td>Minggu 1</td><td>24</td><td>30</td><td>26</td><td>80</td></tr><tr><td>Minggu 2</td><td>28</td><td>34</td><td>32</td><td>94</td></tr><tr><td>Minggu 3</td><td>20</td><td>26</td><td>24</td><td>70</td></tr><tr><td>Minggu 4</td><td>35</td><td>38</td><td>37</td><td>110</td></tr></table>",
+      "pertanyaan": "Berapa selisih kunjungan siswa Kelas 8 pada Minggu 4 dan Minggu 3?",
+      "opsi": [
+        "8 siswa",
+        "10 siswa",
+        "12 siswa",
+        "14 siswa"
+      ],
+      "kunci": "C",
+      "pembahasan": "$38 - 26 = 12$ siswa."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Infografis Tabel — Data Kunjungan Ekskul Literasi (Februari)</div><table><tr><th>Minggu</th><th>Kelas 7</th><th>Kelas 8</th><th>Kelas 9</th><th>Total</th></tr><tr><td>Minggu 1</td><td>24</td><td>30</td><td>26</td><td>80</td></tr><tr><td>Minggu 2</td><td>28</td><td>34</td><td>32</td><td>94</td></tr><tr><td>Minggu 3</td><td>20</td><td>26</td><td>24</td><td>70</td></tr><tr><td>Minggu 4</td><td>35</td><td>38</td><td>37</td><td>110</td></tr></table>",
+      "pertanyaan": "Pola kunjungan dari Minggu 1 ke Minggu 4 menunjukkan bahwa ...",
+      "opsi": [
+        "Selalu menurun setiap minggu",
+        "Sempat turun di Minggu 3 lalu memuncak di Minggu 4",
+        "Stagnan di semua jenjang",
+        "Hanya Kelas 7 yang meningkat"
+      ],
+      "kunci": "B",
+      "pembahasan": "Total: 80 → 94 → 70 (turun) → 110 (tertinggi)."
+    },
+    {
+      "no": 8,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.1.5",
+      "elemen": "Mengevaluasi & Merefleksikan",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Infografis Tabel — Data Kunjungan Ekskul Literasi (Februari)</div><table><tr><th>Minggu</th><th>Kelas 7</th><th>Kelas 8</th><th>Kelas 9</th><th>Total</th></tr><tr><td>Minggu 1</td><td>24</td><td>30</td><td>26</td><td>80</td></tr><tr><td>Minggu 2</td><td>28</td><td>34</td><td>32</td><td>94</td></tr><tr><td>Minggu 3</td><td>20</td><td>26</td><td>24</td><td>70</td></tr><tr><td>Minggu 4</td><td>35</td><td>38</td><td>37</td><td>110</td></tr></table>",
+      "pertanyaan": "Tentukan Benar/Salah berdasarkan tabel:",
+      "opsi": [
+        "Total kunjungan Minggu 2 adalah 94 siswa.",
+        "Kunjungan Kelas 9 selalu paling banyak setiap minggu.",
+        "Jumlah total seluruh kunjungan selama 4 minggu adalah 354 siswa."
+      ],
+      "kunci": [
+        "B",
+        "S",
+        "B"
+      ],
+      "pembahasan": "M2=94 (Benar). Kelas 8 selalu terbanyak, bukan 9 (Salah). 80+94+70+110=354 (Benar)."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 2 — Kebiasaan Membawa Botol Minum Isi Ulang</div><p>Membawa botol minum isi ulang (tumbler) ke sekolah memberikan banyak manfaat bagi kesehatan dan lingkungan. Dari sisi kesehatan, siswa terdorong untuk minum air putih yang cukup sehingga daya konsentrasi belajar tetap terjaga. Dari sisi lingkungan, satu tumbler yang digunakan setiap hari selama setahun dapat mengurangi ratusan sampah botol plastik sekali pakai. Karena itulah pihak sekolah menyediakan stasiun pengisian air minum gratis di koridor utama.</p>",
+      "pertanyaan": "Apa fasilitas yang disediakan sekolah di koridor utama menurut teks?",
+      "opsi": [
+        "Kantin plastik",
+        "Stasiun pengisian air minum gratis",
+        "Toko botol kaca",
+        "Ruang pendingin"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat di kalimat terakhir teks."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 2 — Kebiasaan Membawa Botol Minum Isi Ulang</div><p>Membawa botol minum isi ulang (tumbler) ke sekolah memberikan banyak manfaat bagi kesehatan dan lingkungan. Dari sisi kesehatan, siswa terdorong untuk minum air putih yang cukup sehingga daya konsentrasi belajar tetap terjaga. Dari sisi lingkungan, satu tumbler yang digunakan setiap hari selama setahun dapat mengurangi ratusan sampah botol plastik sekali pakai. Karena itulah pihak sekolah menyediakan stasiun pengisian air minum gratis di koridor utama.</p>",
+      "pertanyaan": "Manfaat membawa tumbler bagi belajar siswa adalah ...",
+      "opsi": [
+        "Menambah beban tas",
+        "Menjaga daya konsentrasi karena cukup air putih",
+        "Mengurangi waktu istirahat",
+        "Menghemat kuota internet"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat pada kalimat kedua teks."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 2 — Kebiasaan Membawa Botol Minum Isi Ulang</div><p>Membawa botol minum isi ulang (tumbler) ke sekolah memberikan banyak manfaat bagi kesehatan dan lingkungan. Dari sisi kesehatan, siswa terdorong untuk minum air putih yang cukup sehingga daya konsentrasi belajar tetap terjaga. Dari sisi lingkungan, satu tumbler yang digunakan setiap hari selama setahun dapat mengurangi ratusan sampah botol plastik sekali pakai. Karena itulah pihak sekolah menyediakan stasiun pengisian air minum gratis di koridor utama.</p>",
+      "pertanyaan": "Hubungan sebab-akibat yang tepat berdasarkan teks adalah ...",
+      "opsi": [
+        "Membawa tumbler menyebabkan sampah meningkat",
+        "Cukup minum air putih membantu fokus belajar",
+        "Air putih hanya dibutuhkan saat olahraga",
+        "Botol sekali pakai lebih tahan lama"
+      ],
+      "kunci": "B",
+      "pembahasan": "Konsumsi air putih yang cukup menjaga daya konsentrasi."
+    },
+    {
+      "no": 12,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.1.5",
+      "elemen": "Mengevaluasi & Merefleksikan",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 2 — Kebiasaan Membawa Botol Minum Isi Ulang</div><p>Membawa botol minum isi ulang (tumbler) ke sekolah memberikan banyak manfaat bagi kesehatan dan lingkungan. Dari sisi kesehatan, siswa terdorong untuk minum air putih yang cukup sehingga daya konsentrasi belajar tetap terjaga. Dari sisi lingkungan, satu tumbler yang digunakan setiap hari selama setahun dapat mengurangi ratusan sampah botol plastik sekali pakai. Karena itulah pihak sekolah menyediakan stasiun pengisian air minum gratis di koridor utama.</p>",
+      "pertanyaan": "Tindakan siswa yang selaras dengan isi teks adalah ... (Pilih semua yang benar)",
+      "opsi": [
+        "Membawa tumbler sendiri setiap hari",
+        "Mengisi ulang air minum di sekolah",
+        "Membeli minuman botol plastik setiap istirahat",
+        "Mengajak teman mengurangi plastik sekali pakai"
+      ],
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "Ketiga tindakan mendukung pesan kesehatan & pengurangan sampah plastik."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1 — Catatan Harian Nadia</div><p>Sore itu hujan turun deras ketika Nadia berdiri di halte depan sekolah. Payungnya tertinggal di ruang OSIS. Melihat Nadia kebingungan, Dita yang baru keluar gerbang segera menghampiri dan menawarkan payungnya untuk dipakai bersama hingga simpang jalan. \"Tidak usah sungkan, rumahku searah kok,\" ujar Dita sambil tersenyum ramah. Sejak sore itu, Nadia dan Dita menjadi sahabat akrab.</p>",
+      "pertanyaan": "Di mana payung Nadia tertinggal?",
+      "opsi": [
+        "Di halte",
+        "Di ruang OSIS",
+        "Di kelas",
+        "Di perpustakaan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat pada kalimat kedua: tertinggal di ruang OSIS."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1 — Catatan Harian Nadia</div><p>Sore itu hujan turun deras ketika Nadia berdiri di halte depan sekolah. Payungnya tertinggal di ruang OSIS. Melihat Nadia kebingungan, Dita yang baru keluar gerbang segera menghampiri dan menawarkan payungnya untuk dipakai bersama hingga simpang jalan. \"Tidak usah sungkan, rumahku searah kok,\" ujar Dita sambil tersenyum ramah. Sejak sore itu, Nadia dan Dita menjadi sahabat akrab.</p>",
+      "pertanyaan": "Siapa tokoh yang menawarkan payung untuk dipakai bersama?",
+      "opsi": [
+        "Nadia",
+        "Dita",
+        "Ibu guru",
+        "Penjaga gerbang"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat jelas bahwa Dita menawarkan payungnya."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1 — Catatan Harian Nadia</div><p>Sore itu hujan turun deras ketika Nadia berdiri di halte depan sekolah. Payungnya tertinggal di ruang OSIS. Melihat Nadia kebingungan, Dita yang baru keluar gerbang segera menghampiri dan menawarkan payungnya untuk dipakai bersama hingga simpang jalan. \"Tidak usah sungkan, rumahku searah kok,\" ujar Dita sambil tersenyum ramah. Sejak sore itu, Nadia dan Dita menjadi sahabat akrab.</p>",
+      "pertanyaan": "Sifat tokoh Dita berdasarkan cerita tersebut adalah ...",
+      "opsi": [
+        "Pelit dan pendiam",
+        "Peduli dan ramah",
+        "Sombong dan tergesa-gesa",
+        "Pemalu"
+      ],
+      "kunci": "B",
+      "pembahasan": "Dita membantu teman yang kehujanan sambil tersenyum ramah."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1 — Catatan Harian Nadia</div><p>Sore itu hujan turun deras ketika Nadia berdiri di halte depan sekolah. Payungnya tertinggal di ruang OSIS. Melihat Nadia kebingungan, Dita yang baru keluar gerbang segera menghampiri dan menawarkan payungnya untuk dipakai bersama hingga simpang jalan. \"Tidak usah sungkan, rumahku searah kok,\" ujar Dita sambil tersenyum ramah. Sejak sore itu, Nadia dan Dita menjadi sahabat akrab.</p>",
+      "pertanyaan": "Alasan Dita berkata \"Tidak usah sungkan\" adalah ...",
+      "opsi": [
+        "Supaya Nadia merasa nyaman menerima bantuannya",
+        "Agar cepat pulang sendirian",
+        "Karena ia ingin meminjam uang",
+        "Karena hujan sudah reda"
+      ],
+      "kunci": "A",
+      "pembahasan": "Ungkapan tersebut menenangkan Nadia agar mau berbagi payung."
+    },
+    {
+      "no": 17,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.1.5",
+      "elemen": "Mengevaluasi & Merefleksikan",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1 — Catatan Harian Nadia</div><p>Sore itu hujan turun deras ketika Nadia berdiri di halte depan sekolah. Payungnya tertinggal di ruang OSIS. Melihat Nadia kebingungan, Dita yang baru keluar gerbang segera menghampiri dan menawarkan payungnya untuk dipakai bersama hingga simpang jalan. \"Tidak usah sungkan, rumahku searah kok,\" ujar Dita sambil tersenyum ramah. Sejak sore itu, Nadia dan Dita menjadi sahabat akrab.</p>",
+      "pertanyaan": "Tentukan Benar/Salah berdasarkan cerita:",
+      "opsi": [
+        "Latar waktu cerita adalah sore hari saat hujan.",
+        "Nadia menolak bantuan Dita.",
+        "Cerita mengajarkan pentingnya saling membantu teman."
+      ],
+      "kunci": [
+        "B",
+        "S",
+        "B"
+      ],
+      "pembahasan": "Sore hari saat hujan (Benar). Nadia menerima dan akhirnya bersahabat (Salah). Nilai peduli teman (Benar)."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 2 — Puisi \"Lentera Pagi\"</div><p><em>Embun menari di ujung daun,<br>Surya menyapa dengan lembut.<br>Langkah kecil menuju ilmu,<br>Membawa mimpi setinggi awan.</em></p>",
+      "pertanyaan": "Waktu yang tergambar dalam puisi \"Lentera Pagi\" adalah ...",
+      "opsi": [
+        "Malam hari",
+        "Siang terik",
+        "Pagi hari",
+        "Tengah malam"
+      ],
+      "kunci": "C",
+      "pembahasan": "Kata 'embun', 'pagi', dan 'surya menyapa lembut' merujuk pada pagi hari."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 2 — Puisi \"Lentera Pagi\"</div><p><em>Embun menari di ujung daun,<br>Surya menyapa dengan lembut.<br>Langkah kecil menuju ilmu,<br>Membawa mimpi setinggi awan.</em></p>",
+      "pertanyaan": "Majas yang tampak pada larik \"Embun menari di ujung daun\" adalah ...",
+      "opsi": [
+        "Hiperbola",
+        "Personifikasi",
+        "Metafora",
+        "Ironi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Benda mati (embun) diberi sifat manusia (menari)."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 2 — Puisi \"Lentera Pagi\"</div><p><em>Embun menari di ujung daun,<br>Surya menyapa dengan lembut.<br>Langkah kecil menuju ilmu,<br>Membawa mimpi setinggi awan.</em></p>",
+      "pertanyaan": "Makna larik \"Membawa mimpi setinggi awan\" adalah ...",
+      "opsi": [
+        "Ingin terbang naik pesawat",
+        "Memiliki cita-cita yang tinggi",
+        "Tidur siang di kelas",
+        "Menghindari pelajaran"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kiasan 'mimpi setinggi awan' bermakna cita-cita besar."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 2 — Puisi \"Lentera Pagi\"</div><p><em>Embun menari di ujung daun,<br>Surya menyapa dengan lembut.<br>Langkah kecil menuju ilmu,<br>Membawa mimpi setinggi awan.</em></p>",
+      "pertanyaan": "Suasana yang dibangun oleh puisi tersebut adalah ...",
+      "opsi": [
+        "Sedih dan muram",
+        "Menakutkan",
+        "Segar dan penuh semangat",
+        "Tegang"
+      ],
+      "kunci": "C",
+      "pembahasan": "Citraan pagi dan cita-cita membangun optimisme."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Perbandingan Dua Teks — Belajar Kelompok vs Belajar Mandiri</div><p><strong>Teks A:</strong> Belajar kelompok melatih keterampilan berdiskusi, berbagi sudut pandang, dan saling membantu memahami materi yang sulit.<br><strong>Teks B:</strong> Belajar mandiri memberi keleluasaan mengatur kecepatan belajar sendiri serta meminimalkan gangguan obrolan saat menghafal atau berlatih soal.</p>",
+      "pertanyaan": "Kelebihan belajar mandiri menurut Teks B adalah ...",
+      "opsi": [
+        "Banyak obrolan ringan",
+        "Keleluasaan mengatur kecepatan belajar sendiri",
+        "Selalu ditemani teman",
+        "Tidak perlu berlatih soal"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat langsung pada Teks B."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Perbandingan Dua Teks — Belajar Kelompok vs Belajar Mandiri</div><p><strong>Teks A:</strong> Belajar kelompok melatih keterampilan berdiskusi, berbagi sudut pandang, dan saling membantu memahami materi yang sulit.<br><strong>Teks B:</strong> Belajar mandiri memberi keleluasaan mengatur kecepatan belajar sendiri serta meminimalkan gangguan obrolan saat menghafal atau berlatih soal.</p>",
+      "pertanyaan": "Perbedaan fokus utama Teks A dan Teks B adalah ...",
+      "opsi": [
+        "Teks A fokus pada kerja sama diskusi, Teks B pada kemandirian fokus belajar",
+        "Keduanya melarang belajar di rumah",
+        "Teks A membahas olahraga, Teks B membahas musik",
+        "Keduanya hanya untuk mahasiswa"
+      ],
+      "kunci": "A",
+      "pembahasan": "Teks A menyoroti interaksi kelompok; Teks B menyoroti fokus mandiri."
+    },
+    {
+      "no": 24,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Perbandingan Dua Teks — Belajar Kelompok vs Belajar Mandiri</div><p><strong>Teks A:</strong> Belajar kelompok melatih keterampilan berdiskusi, berbagi sudut pandang, dan saling membantu memahami materi yang sulit.<br><strong>Teks B:</strong> Belajar mandiri memberi keleluasaan mengatur kecepatan belajar sendiri serta meminimalkan gangguan obrolan saat menghafal atau berlatih soal.</p>",
+      "pertanyaan": "Kelebihan belajar kelompok yang tersurat di Teks A adalah ...",
+      "opsi": [
+        "Melatih keterampilan berdiskusi",
+        "Berbagi sudut pandang",
+        "Menghilangkan semua tugas",
+        "Saling membantu memahami materi sulit"
+      ],
+      "kunci": [
+        "A",
+        "B",
+        "D"
+      ],
+      "pembahasan": "Ketiga hal tersebut tertulis langsung pada Teks A."
+    },
+    {
+      "no": 25,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.1.5",
+      "elemen": "Mengevaluasi & Merefleksikan",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Perbandingan Dua Teks — Belajar Kelompok vs Belajar Mandiri</div><p><strong>Teks A:</strong> Belajar kelompok melatih keterampilan berdiskusi, berbagi sudut pandang, dan saling membantu memahami materi yang sulit.<br><strong>Teks B:</strong> Belajar mandiri memberi keleluasaan mengatur kecepatan belajar sendiri serta meminimalkan gangguan obrolan saat menghafal atau berlatih soal.</p>",
+      "pertanyaan": "Tentukan Benar/Salah berdasarkan kedua teks:",
+      "opsi": [
+        "Teks A dan Teks B membahas topik strategi belajar.",
+        "Kedua metode dapat dikombinasikan sesuai kebutuhan.",
+        "Teks B menyarankan agar selalu banyak mengobrol saat belajar."
+      ],
+      "kunci": [
+        "B",
+        "B",
+        "S"
+      ],
+      "pembahasan": "Topik sama (Benar). Keduanya saling melengkapi (Benar). Teks B justru meminimalkan obrolan (Salah)."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Pengumuman Lomba</div><p>Pendaftaran lomba poster digital dibuka hingga 15 Februari melalui link sekolah. Karya dikirim dalam format PNG maksimal 5 MB.</p>",
+      "pertanyaan": "Format file dan ukuran maksimal karya yang diizinkan adalah ...",
+      "opsi": [
+        "JPG maks 2 MB",
+        "PNG maks 5 MB",
+        "PDF maks 10 MB",
+        "DOCX maks 5 MB"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat: format PNG maksimal 5 MB."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "elemen": "Mengakses & Menemukan Isi Teks",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Etika Digital</div><p>Sebelum membagikan berita di grup kelas, siswa dianjurkan memeriksa sumber resmi dan tanggal terbit berita agar tidak menyebarkan kabar bohong (hoaks).</p>",
+      "pertanyaan": "Apa yang harus diperiksa sebelum membagikan berita menurut teks?",
+      "opsi": [
+        "Jumlah komentar lucu",
+        "Sumber resmi dan tanggal terbit",
+        "Warna tampilan aplikasi",
+        "Nama pengirim terakhir saja"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat langsung pada kalimat pertama."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "elemen": "Menginterpretasi & Memahami",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Makna Istilah</div><p>Program <em>urban farming</em> di atap sekolah membantu siswa belajar bercocok tanam di lahan sempit perkotaan.</p>",
+      "pertanyaan": "Arti istilah <em>urban farming</em> berdasarkan konteks kalimat adalah ...",
+      "opsi": [
+        "Peternakan di desa",
+        "Pertanian di area perkotaan/lahan terbatas",
+        "Perdagangan alat berat",
+        "Pengolahan ikan laut"
+      ],
+      "kunci": "B",
+      "pembahasan": "Konteks 'bercocok tanam di lahan sempit perkotaan' menjelaskan arti urban farming."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.5",
+      "elemen": "Mengevaluasi & Merefleksikan",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Refleksi Lingkungan</div><p>Sebuah kelas memisahkan sampah kertas dan botol plastik setiap hari, sehingga ruang kelas selalu bersih dan nyaman.</p>",
+      "pertanyaan": "Evaluasi paling tepat terhadap kebiasaan kelas tersebut adalah ...",
+      "opsi": [
+        "Tidak berguna karena tetap ada sampah",
+        "Patut ditiru kelas lain karena menjaga kebersihan dan mendukung daur ulang",
+        "Membuat kelas semakin berantakan",
+        "Hanya cocok saat lomba kebersihan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Pemilahan sampah memberi dampak nyata kebersihan dan memudahkan daur ulang."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Mengevaluasi & Merefleksikan",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Kesehatan Remaja</div><p>Olahraga ringan selama 30 menit setiap hari membantu melancarkan peredaran darah dan memperbaiki suasana hati pelajar.</p>",
+      "pertanyaan": "Tentukan Benar/Salah pernyataan berikut:",
+      "opsi": [
+        "Durasi olahraga ringan yang disarankan adalah 30 menit.",
+        "Olahraga dapat membantu memperbaiki suasana hati.",
+        "Teks menyarankan olahraga berat selama 5 jam nonstop."
+      ],
+      "kunci": [
+        "B",
+        "B",
+        "S"
+      ],
+      "pembahasan": "30 menit (Benar). Suasana hati membaik (Benar). Teks hanya menyebut olahraga ringan 30 menit (Salah)."
+    }
+  ]
+}

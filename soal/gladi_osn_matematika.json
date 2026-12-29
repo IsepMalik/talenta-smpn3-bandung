@@ -1,0 +1,517 @@
+{
+  "id": "gladi_osn_matematika",
+  "judul": "Gladi Bersih OSN — Matematika SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Keterbagian",
+      "level": "L2",
+      "stimulus": "Bilangan empat angka $3A52$ habis dibagi $9$.",
+      "pertanyaan": "Nilai angka $A$ yang memenuhi adalah ...",
+      "opsi": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "kunci": "C",
+      "pembahasan": "Syarat habis dibagi 9: jumlah digit kelipatan 9. $3+A+5+2 = 10+A = 18 \\Rightarrow A = 8$."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — FPB & KPK",
+      "level": "L2",
+      "stimulus": "Dua bilangan asli memiliki $\\text{FPB} = 6$ dan $\\text{KPK} = 72$. Jika salah satu bilangan adalah $18$.",
+      "pertanyaan": "Bilangan yang lain adalah ...",
+      "opsi": [
+        "12",
+        "24",
+        "30",
+        "36"
+      ],
+      "kunci": "B",
+      "pembahasan": "$a \\times b = \\text{FPB} \\times \\text{KPK} \\Rightarrow 18b = 6 \\times 72 = 432 \\Rightarrow b = 24$."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Modulo / Digit Satuan",
+      "level": "L3",
+      "stimulus": "Perhatikan pola angka satuan dari perpangkatan $3^n$.",
+      "pertanyaan": "Angka satuan dari $3^{2026}$ adalah ...",
+      "opsi": [
+        "1",
+        "3",
+        "7",
+        "9"
+      ],
+      "kunci": "D",
+      "pembahasan": "Siklus satuan $3^n$ adalah $3,9,7,1$ (periode 4). $2026 \\bmod 4 = 2 \\Rightarrow$ urutan ke-2 yaitu 9."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Banyak Faktor Positif",
+      "level": "L2",
+      "stimulus": "Tentukan faktorisasi prima dari bilangan $72$.",
+      "pertanyaan": "Banyak seluruh faktor positif dari $72$ adalah ...",
+      "opsi": [
+        "8",
+        "10",
+        "12",
+        "16"
+      ],
+      "kunci": "C",
+      "pembahasan": "$72 = 2^3 \\times 3^2$. Banyak faktor $= (3+1)(2+1) = 4 \\times 3 = 12$."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Basis Bilangan",
+      "level": "L2",
+      "stimulus": "Bilangan biner $1101_2$ akan diubah ke basis desimal.",
+      "pertanyaan": "Nilai desimalnya adalah ...",
+      "opsi": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "kunci": "C",
+      "pembahasan": "$1(8) + 1(4) + 0(2) + 1(1) = 13$."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Operasi Akar",
+      "level": "L2",
+      "stimulus": "Sederhanakan bentuk akar $\\sqrt{50} + \\sqrt{18} - \\sqrt{8}$.",
+      "pertanyaan": "Hasil penyederhanaannya adalah ...",
+      "opsi": [
+        "$4\\sqrt{2}$",
+        "$6\\sqrt{2}$",
+        "$8\\sqrt{2}$",
+        "$10\\sqrt{2}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$5\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{2} = 6\\sqrt{2}$."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Identitas Kuadrat",
+      "level": "L2",
+      "stimulus": "Diketahui $x + \\frac{1}{x} = 5$.",
+      "pertanyaan": "Nilai dari $x^2 + \\frac{1}{x^2}$ adalah ...",
+      "opsi": [
+        "21",
+        "23",
+        "25",
+        "27"
+      ],
+      "kunci": "B",
+      "pembahasan": "$(x + 1/x)^2 = x^2 + 2 + 1/x^2 \\Rightarrow 25 - 2 = 23$."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Sistem Persamaan",
+      "level": "L2",
+      "stimulus": "Diketahui $a + b = 12$ dan $a - b = 4$.",
+      "pertanyaan": "Nilai dari $a \\times b$ adalah ...",
+      "opsi": [
+        "28",
+        "32",
+        "36",
+        "40"
+      ],
+      "kunci": "B",
+      "pembahasan": "$2a = 16 \\Rightarrow a = 8, b = 4$. Jadi $a \\times b = 32$."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Deret Bilangan",
+      "level": "L2",
+      "stimulus": "Hitung jumlah semua bilangan asli dari 1 sampai 50.",
+      "pertanyaan": "Hasil $1 + 2 + 3 + \\dots + 50$ adalah ...",
+      "opsi": [
+        "1.225",
+        "1.250",
+        "1.275",
+        "1.300"
+      ],
+      "kunci": "C",
+      "pembahasan": "$S = \\frac{50 \\times 51}{2} = 25 \\times 51 = 1.275$."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Fungsi",
+      "level": "L3",
+      "stimulus": "Diketahui fungsi $f(x - 1) = 3x + 2$.",
+      "pertanyaan": "Nilai dari $f(4)$ adalah ...",
+      "opsi": [
+        "14",
+        "15",
+        "17",
+        "19"
+      ],
+      "kunci": "C",
+      "pembahasan": "$x - 1 = 4 \\Rightarrow x = 5$. Maka $f(4) = 3(5) + 2 = 17$."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Persamaan Kuadrat",
+      "level": "L2",
+      "stimulus": "Akar-akar persamaan kuadrat $x^2 - 7x + 12 = 0$ adalah $x_1$ dan $x_2$.",
+      "pertanyaan": "Nilai $x_1^2 + x_2^2$ adalah ...",
+      "opsi": [
+        "25",
+        "35",
+        "49",
+        "61"
+      ],
+      "kunci": "A",
+      "pembahasan": "$(x_1+x_2)^2 - 2x_1x_2 = 7^2 - 2(12) = 49 - 24 = 25$."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Perbandingan",
+      "level": "L2",
+      "stimulus": "Perbandingan uang Andi dan Budi $3 : 5$. Jika selisih uang mereka Rp36.000,00.",
+      "pertanyaan": "Jumlah uang keduanya adalah ...",
+      "opsi": [
+        "Rp120.000,00",
+        "Rp144.000,00",
+        "Rp160.000,00",
+        "Rp180.000,00"
+      ],
+      "kunci": "B",
+      "pembahasan": "Selisih rasio $= 5-3 = 2$. Jumlah $= \\frac{3+5}{2} \\times 36.000 = 4 \\times 36.000 = \\text{Rp}144.000,00$."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Sudut Poligon",
+      "level": "L2",
+      "stimulus": "Suatu segi-$n$ beraturan memiliki besar setiap sudut dalamnya $135^{\\circ}$.",
+      "pertanyaan": "Banyak sisi segi-$n$ tersebut adalah ...",
+      "opsi": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "kunci": "C",
+      "pembahasan": "Sudut luar $= 180^{\\circ} - 135^{\\circ} = 45^{\\circ}$. Maka $n = 360^{\\circ}/45^{\\circ} = 8$."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Pythagoras & Diagonal",
+      "level": "L2",
+      "stimulus": "Sebuah belah ketupat memiliki panjang diagonal $12\\text{ cm}$ dan $16\\text{ cm}$.",
+      "pertanyaan": "Keliling belah ketupat tersebut adalah ...",
+      "opsi": [
+        "32 cm",
+        "36 cm",
+        "40 cm",
+        "48 cm"
+      ],
+      "kunci": "C",
+      "pembahasan": "Sisi miring $= \\sqrt{6^2 + 8^2} = 10\\text{ cm}$. Keliling $= 4 \\times 10 = 40\\text{ cm}$."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Luas Lingkaran",
+      "level": "L3",
+      "stimulus": "Sebuah persegi terletak tepat di dalam lingkaran (keempat sudutnya menyentuh lingkaran) dengan panjang sisi persegi $4\\sqrt{2}\\text{ cm}$.",
+      "pertanyaan": "Luas lingkaran tersebut adalah ...",
+      "opsi": [
+        "$8\\pi\\text{ cm}^2$",
+        "$16\\pi\\text{ cm}^2$",
+        "$24\\pi\\text{ cm}^2$",
+        "$32\\pi\\text{ cm}^2$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Diagonal persegi = diameter $= 4\\sqrt{2} \\times \\sqrt{2} = 8\\text{ cm} \\Rightarrow r = 4\\text{ cm}$. Luas $= \\pi (4^2) = 16\\pi\\text{ cm}^2$."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Kesebangunan",
+      "level": "L2",
+      "stimulus": "Dua persegi memiliki perbandingan panjang sisi $2 : 5$.",
+      "pertanyaan": "Perbandingan luas kedua persegi tersebut adalah ...",
+      "opsi": [
+        "$2 : 5$",
+        "$4 : 10$",
+        "$4 : 25$",
+        "$8 : 125$"
+      ],
+      "kunci": "C",
+      "pembahasan": "Perbandingan luas = kuadrat perbandingan sisi $= 2^2 : 5^2 = 4 : 25$."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Bangun Ruang",
+      "level": "L2",
+      "stimulus": "Sebuah kubus memiliki panjang diagonal ruang $6\\sqrt{3}\\text{ cm}$.",
+      "pertanyaan": "Volume kubus tersebut adalah ...",
+      "opsi": [
+        "$108\\text{ cm}^3$",
+        "$144\\text{ cm}^3$",
+        "$216\\text{ cm}^3$",
+        "$324\\text{ cm}^3$"
+      ],
+      "kunci": "C",
+      "pembahasan": "Diagonal ruang $= s\\sqrt{3} \\Rightarrow s = 6$. Volume $= 6^3 = 216\\text{ cm}^3$."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Jarak Dua Titik",
+      "level": "L2",
+      "stimulus": "Diberikan titik $P(-1, 2)$ dan $Q(5, 10)$ pada bidang Kartesius.",
+      "pertanyaan": "Jarak antara titik $P$ dan $Q$ adalah ...",
+      "opsi": [
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "kunci": "C",
+      "pembahasan": "$d = \\sqrt{(5-(-1))^2 + (10-2)^2} = \\sqrt{6^2 + 8^2} = 10$."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Statistika — Rata-rata Gabungan",
+      "level": "L2",
+      "stimulus": "Rata-rata nilai 4 siswa adalah 75. Setelah seorang siswa baru bergabung, rata-ratanya menjadi 78.",
+      "pertanyaan": "Nilai siswa baru tersebut adalah ...",
+      "opsi": [
+        "84",
+        "86",
+        "88",
+        "90"
+      ],
+      "kunci": "D",
+      "pembahasan": "$5(78) - 4(75) = 390 - 300 = 90$."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Statistika — Rata-rata",
+      "level": "L3",
+      "stimulus": "Rata-rata dari lima bilangan asli berurutan adalah 24.",
+      "pertanyaan": "Bilangan terbesar di antara kelima bilangan tersebut adalah ...",
+      "opsi": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "kunci": "B",
+      "pembahasan": "Lima bilangan berurutan berpusat di 24 adalah $22, 23, 24, 25, 26$. Terbesar = 26."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Statistika — Median",
+      "level": "L2",
+      "stimulus": "Diberikan data terurut: $3, 5, x, 11, 13$.",
+      "pertanyaan": "Jika rata-rata data tersebut sama dengan mediannya, maka nilai $x$ adalah ...",
+      "opsi": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "kunci": "C",
+      "pembahasan": "Median $= x$. Rata-rata $= \\frac{3+5+x+11+13}{5} = \\frac{32+x}{5} = x \\Rightarrow 32 = 4x \\Rightarrow x = 8$."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengukuran — Kecepatan Rata-rata",
+      "level": "L3",
+      "stimulus": "Mobil berangkat dari A ke B ($120\\text{ km}$) dengan kecepatan $60\\text{ km/jam}$, lalu kembali ke A dengan kecepatan $40\\text{ km/jam}$.",
+      "pertanyaan": "Kecepatan rata-rata perjalanan pulang-pergi tersebut adalah ...",
+      "opsi": [
+        "$46\\text{ km/jam}$",
+        "$48\\text{ km/jam}$",
+        "$50\\text{ km/jam}$",
+        "$52\\text{ km/jam}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Total jarak $= 240\\text{ km}$, total waktu $= 2 + 3 = 5$ jam. $v = 240/5 = 48\\text{ km/jam}$."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengukuran — Sudut Jam",
+      "level": "L2",
+      "stimulus": "Jarum jam menunjukkan tepat pukul $04.00$.",
+      "pertanyaan": "Besar sudut terkecil yang dibentuk oleh jarum panjang dan jarum pendek adalah ...",
+      "opsi": [
+        "$90^{\\circ}$",
+        "$105^{\\circ}$",
+        "$120^{\\circ}$",
+        "$135^{\\circ}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "Setiap angka berjarak $30^{\\circ}$, jadi $4 \\times 30^{\\circ} = 120^{\\circ}$."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Statistika — Diagram Lingkaran",
+      "level": "L2",
+      "stimulus": "Dalam diagram lingkaran ekskul dari 120 siswa, sektor Robotika membentuk sudut pusat $90^{\\circ}$.",
+      "pertanyaan": "Banyak siswa yang mengikuti ekskul Robotika adalah ...",
+      "opsi": [
+        "20 siswa",
+        "25 siswa",
+        "30 siswa",
+        "40 siswa"
+      ],
+      "kunci": "C",
+      "pembahasan": "$(90/360) \\times 120 = \\frac{1}{4} \\times 120 = 30$ siswa."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kombinatorik — Aturan Perkalian",
+      "level": "L2",
+      "stimulus": "Dari kota A ke B ada 3 jalan, dan dari B ke C ada 4 jalan.",
+      "pertanyaan": "Banyak rute berbeda yang dapat dipilih dari A ke C melalui B adalah ...",
+      "opsi": [
+        "7",
+        "10",
+        "12",
+        "16"
+      ],
+      "kunci": "C",
+      "pembahasan": "Aturan perkalian: $3 \\times 4 = 12$ rute."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kombinatorik — Permutasi",
+      "level": "L2",
+      "stimulus": "Tersedia huruf-huruf pembentuk kata <strong>MATI</strong>.",
+      "pertanyaan": "Banyak susunan huruf berbeda (4 huruf) yang dapat dibentuk adalah ...",
+      "opsi": [
+        "12",
+        "16",
+        "24",
+        "32"
+      ],
+      "kunci": "C",
+      "pembahasan": "$4! = 4 \\times 3 \\times 2 \\times 1 = 24$ susunan."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kombinatorik — Jabat Tangan",
+      "level": "L2",
+      "stimulus": "Terdapat 8 orang peserta rapat yang masing-masing saling berjabat tangan tepat satu kali.",
+      "pertanyaan": "Banyak jabat tangan yang terjadi seluruhnya adalah ...",
+      "opsi": [
+        "24",
+        "28",
+        "32",
+        "56"
+      ],
+      "kunci": "B",
+      "pembahasan": "$C(8,2) = \\frac{8 \\times 7}{2} = 28$ jabat tangan."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kombinatorik — Prinsip Sarang Merpati",
+      "level": "L3",
+      "stimulus": "Di dalam laci gelap terdapat 5 kaus kaki merah, 5 putih, dan 5 biru.",
+      "pertanyaan": "Minimal berapa kaus kaki yang harus diambil sekaligus agar <strong>dipastikan</strong> mendapat sepasang warna sama?",
+      "opsi": [
+        "3",
+        "4",
+        "6",
+        "10"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kasus terburuk: 3 ambil pertama beda semua warna. Ambil ke-4 pasti cocok dengan salah satunya."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Peluang — Dua Dadu",
+      "level": "L2",
+      "stimulus": "Dua buah dadu bersisi 6 dilempar bersamaan sekali.",
+      "pertanyaan": "Peluang muncul jumlah mata dadu sama dengan 7 adalah ...",
+      "opsi": [
+        "$\\frac{1}{9}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{5}{36}$",
+        "$\\frac{7}{36}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Pasangan berjumlah 7: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) = 6/36 = 1/6."
+    },
+    {
+      "no": 30,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Peluang — Komplemen",
+      "level": "L2",
+      "stimulus": "Tiga keping uang logam dilempar bersamaan sekali.",
+      "pertanyaan": "Peluang muncul <strong>minimal satu</strong> sisi Gambar (G) adalah ...",
+      "opsi": [
+        "$\\frac{1}{2}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{7}{8}$"
+      ],
+      "kunci": "D",
+      "pembahasan": "Komplemen: tidak ada Gambar (semua Angka AAA) = $1/8$. Maka minimal 1 G = $1 - 1/8 = 7/8$."
+    }
+  ]
+}

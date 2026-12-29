@@ -1,0 +1,517 @@
+{
+  "id": "gladi_osn_ipa",
+  "judul": "Gladi Bersih OSN — IPA SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Pengukuran",
+      "level": "L1",
+      "stimulus": "Sebuah balok kayu diukur menggunakan jangka sorong menghasilkan panjang $5,2\\text{ cm}$, lebar $2,0\\text{ cm}$, dan tinggi $1,5\\text{ cm}$.",
+      "pertanyaan": "Volume balok tersebut dalam satuan $\\text{cm}^3$ adalah ...",
+      "opsi": [
+        "$10,4$",
+        "$13,6$",
+        "$15,6$",
+        "$18,2$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$V = p \\times l \\times t = 5,2 \\times 2,0 \\times 1,5 = 15,6\\text{ cm}^3$."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Gerak & Gaya",
+      "level": "L2",
+      "stimulus": "Sebuah benda bermassa $2\\text{ kg}$ bergerak di atas lantai licin dan diberi gaya konstan $10\\text{ N}$.",
+      "pertanyaan": "Jika benda mula-mula diam, berapa kecepatannya setelah 4 sekon?",
+      "opsi": [
+        "$10\\text{ m/s}$",
+        "$15\\text{ m/s}$",
+        "$20\\text{ m/s}$",
+        "$40\\text{ m/s}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$a = F/m = 10/2 = 5\\text{ m/s}^2$. Maka $v = v_0 + at = 0 + 5(4) = 20\\text{ m/s}$."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Gerak Lurus",
+      "level": "L2",
+      "stimulus": "Sepeda bergerak lurus beraturan menempuh jarak $900\\text{ m}$ dalam waktu $3\\text{ menit}$.",
+      "pertanyaan": "Kelajuan sepeda tersebut adalah ...",
+      "opsi": [
+        "$3\\text{ m/s}$",
+        "$5\\text{ m/s}$",
+        "$15\\text{ m/s}$",
+        "$30\\text{ m/s}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$t = 3 \\times 60 = 180\\text{ s}$. $v = s/t = 900/180 = 5\\text{ m/s}$."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Energi & Kekekalan",
+      "level": "L3",
+      "stimulus": "Sebuah bola bermassa $0,5\\text{ kg}$ jatuh bebas dari ketinggian $20\\text{ m}$ ($g = 10\\text{ m/s}^2$).",
+      "pertanyaan": "Energi kinetik bola saat berada pada ketinggian $8\\text{ m}$ di atas tanah adalah ...",
+      "opsi": [
+        "$40\\text{ J}$",
+        "$60\\text{ J}$",
+        "$80\\text{ J}$",
+        "$100\\text{ J}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$E_k = m g (h_1 - h_2) = 0,5 \\times 10 \\times (20 - 8) = 60\\text{ J}$."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Pesawat Sederhana",
+      "level": "L2",
+      "stimulus": "Sebuah tuas digunakan untuk mengangkat beban $600\\text{ N}$ dengan lengan beban $0,5\\text{ m}$ dan lengan kuasa $2,0\\text{ m}$.",
+      "pertanyaan": "Gaya kuasa minimal yang diperlukan adalah ...",
+      "opsi": [
+        "$100\\text{ N}$",
+        "$150\\text{ N}$",
+        "$200\\text{ N}$",
+        "$300\\text{ N}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$F \\cdot l_k = W \\cdot l_b \\Rightarrow F = (600 \\times 0,5)/2 = 150\\text{ N}$."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Fluida (Tekanan Hidrostatis)",
+      "level": "L2",
+      "stimulus": "Seorang penyelam berada pada kedalaman $5\\text{ m}$ di bawah permukaan air danau ($\\rho = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$).",
+      "pertanyaan": "Tekanan hidrostatis yang dialami penyelam tersebut adalah ...",
+      "opsi": [
+        "$5.000\\text{ Pa}$",
+        "$25.000\\text{ Pa}$",
+        "$50.000\\text{ Pa}$",
+        "$500.000\\text{ Pa}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$P_h = \\rho g h = 1000 \\times 10 \\times 5 = 50.000\\text{ Pa}$."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Fluida (Hukum Pascal)",
+      "level": "L2",
+      "stimulus": "Dongkrak hidrolik memiliki luas penampang kecil $A_1 = 2\\text{ cm}^2$ dan penampang besar $A_2 = 100\\text{ cm}^2$.",
+      "pertanyaan": "Gaya minimal pada $A_1$ untuk mengangkat beban $5.000\\text{ N}$ di $A_2$ adalah ...",
+      "opsi": [
+        "$50\\text{ N}$",
+        "$100\\text{ N}$",
+        "$250\\text{ N}$",
+        "$500\\text{ N}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$F_1 = F_2 (A_1/A_2) = 5000 \\times (2/100) = 100\\text{ N}$."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Getaran & Gelombang",
+      "level": "L2",
+      "stimulus": "Suatu gelombang air laut memiliki panjang gelombang $4\\text{ m}$ dan frekuensi $2,5\\text{ Hz}$.",
+      "pertanyaan": "Cepat rambat gelombang tersebut adalah ...",
+      "opsi": [
+        "$1,6\\text{ m/s}$",
+        "$6,5\\text{ m/s}$",
+        "$10\\text{ m/s}$",
+        "$12\\text{ m/s}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$v = \\lambda \\cdot f = 4 \\times 2,5 = 10\\text{ m/s}$."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Bunyi",
+      "level": "L2",
+      "stimulus": "Kapal memancarkan bunyi sonar ke dasar laut dan menerima pantulannya setelah $2\\text{ s}$. Cepat rambat bunyi di air laut $1.500\\text{ m/s}$.",
+      "pertanyaan": "Kedalaman laut di bawah kapal adalah ...",
+      "opsi": [
+        "$750\\text{ m}$",
+        "$1.500\\text{ m}$",
+        "$3.000\\text{ m}$",
+        "$6.000\\text{ m}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$s = (v \\times t)/2 = (1500 \\times 2)/2 = 1.500\\text{ m}$."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Optika",
+      "level": "L2",
+      "stimulus": "Sebuah benda diletakkan $30\\text{ cm}$ di depan cermin cekung yang memiliki jarak fokus $10\\text{ cm}$.",
+      "pertanyaan": "Jarak bayangan yang terbentuk dari cermin adalah ...",
+      "opsi": [
+        "$10\\text{ cm}$",
+        "$15\\text{ cm}$",
+        "$20\\text{ cm}$",
+        "$30\\text{ cm}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$\\frac{1}{s'} = \\frac{1}{10} - \\frac{1}{30} = \\frac{2}{30} \\Rightarrow s' = 15\\text{ cm}$."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Listrik Rangkaian DC",
+      "level": "L2",
+      "stimulus": "Dua resistor $R_1 = 6\\,\\Omega$ dan $R_2 = 12\\,\\Omega$ dirangkai paralel dan dihubungkan ke sumber tegangan $12\\text{ V}$.",
+      "pertanyaan": "Arus total yang keluar dari sumber tegangan adalah ...",
+      "opsi": [
+        "$1\\text{ A}$",
+        "$2\\text{ A}$",
+        "$3\\text{ A}$",
+        "$4\\text{ A}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$R_p = (6\\times12)/(6+12) = 4\\,\\Omega$. $I = V/R_p = 12/4 = 3\\text{ A}$."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Daya Listrik",
+      "level": "L2",
+      "stimulus": "Sebuah setrika listrik berdaya $350\\text{ W}$ digunakan selama $2\\text{ jam}$ setiap hari.",
+      "pertanyaan": "Energi listrik yang digunakan selama 10 hari adalah ...",
+      "opsi": [
+        "$3,5\\text{ kWh}$",
+        "$7,0\\text{ kWh}$",
+        "$10,5\\text{ kWh}$",
+        "$14,0\\text{ kWh}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$E = 0,35\\text{ kW} \\times 2\\text{ jam} \\times 10\\text{ hari} = 7,0\\text{ kWh}$."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Transformator",
+      "level": "L3",
+      "stimulus": "Sebuah transformator ideal memiliki lilitan primer $N_p = 400$ dan sekunder $N_s = 100$.",
+      "pertanyaan": "Jika tegangan primer $220\\text{ V}$, maka tegangan sekunder adalah ...",
+      "opsi": [
+        "$55\\text{ V}$",
+        "$110\\text{ V}$",
+        "$440\\text{ V}$",
+        "$880\\text{ V}$"
+      ],
+      "kunci": "A",
+      "pembahasan": "$V_s = V_p \\times (N_s/N_p) = 220 \\times (100/400) = 55\\text{ V}$."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Gaya Coulomb",
+      "level": "L3",
+      "stimulus": "Dua muatan titik terpisah sejauh $r$ saling tolak dengan gaya $F$.",
+      "pertanyaan": "Jika jarak kedua muatan diubah menjadi $2r$ tanpa mengubah besar muatan, gaya tolaknya menjadi ...",
+      "opsi": [
+        "$\\frac{1}{4}F$",
+        "$\\frac{1}{2}F$",
+        "$2F$",
+        "$4F$"
+      ],
+      "kunci": "A",
+      "pembahasan": "Gaya Coulomb berbanding terbalik dengan kuadrat jarak ($1/r^2$): $1/2^2 = 1/4 F$."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kimia — Kalor",
+      "level": "L2",
+      "stimulus": "Air bermassa $2\\text{ kg}$ dipanaskan dari suhu $20^{\\circ}\\text{C}$ menjadi $70^{\\circ}\\text{C}$ ($c_{\\text{air}} = 4.200\\text{ J/kg}^{\\circ}\\text{C}$).",
+      "pertanyaan": "Kalor yang dibutuhkan air tersebut adalah ...",
+      "opsi": [
+        "$210\\text{ kJ}$",
+        "$336\\text{ kJ}$",
+        "$420\\text{ kJ}$",
+        "$840\\text{ kJ}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$Q = m c \\Delta T = 2 \\times 4200 \\times 50 = 420.000\\text{ J} = 420\\text{ kJ}$."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kimia — Perubahan Zat",
+      "level": "L1",
+      "stimulus": "Perhatikan beberapa peristiwa berikut: (1) besi berkarat, (2) es mencair, (3) kayu terbakar, (4) gula larut dalam air.",
+      "pertanyaan": "Peristiwa yang termasuk <strong>perubahan kimia</strong> adalah ...",
+      "opsi": [
+        "(1) dan (2)",
+        "(1) dan (3)",
+        "(2) dan (4)",
+        "(3) dan (4)"
+      ],
+      "kunci": "B",
+      "pembahasan": "Besi berkarat dan kayu terbakar menghasilkan zat baru (perubahan kimia)."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kimia — Pemisahan Campuran",
+      "level": "L1",
+      "stimulus": "Seorang siswa ingin memperoleh air murni dari campuran air laut.",
+      "pertanyaan": "Metode pemisahan campuran yang paling tepat adalah ...",
+      "opsi": [
+        "Filtrasi",
+        "Dekantasi",
+        "Destilasi (penyulingan)",
+        "Pengayakan"
+      ],
+      "kunci": "C",
+      "pembahasan": "Destilasi memisahkan zat cair berdasarkan perbedaan titik didih untuk mendapatkan air murni."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "IPBA — Tata Surya & Gerhana",
+      "level": "L1",
+      "stimulus": "Gerhana matahari terjadi pada posisi tertentu antara Matahari, Bumi, dan Bulan.",
+      "pertanyaan": "Susunan posisi yang benar saat terjadi gerhana matahari adalah ...",
+      "opsi": [
+        "Matahari – Bumi – Bulan",
+        "Matahari – Bulan – Bumi",
+        "Bumi – Matahari – Bulan",
+        "Bulan – Matahari – Bumi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Saat gerhana matahari, Bulan berada di antara Matahari dan Bumi sehingga bayangannya jatuh ke Bumi."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "IPBA — Gerak Bumi",
+      "level": "L2",
+      "stimulus": "Perbedaan panjang siang dan malam di belahan bumi utara dan selatan serta pergantian musim tahunan terjadi akibat fenomena astronomi tertentu.",
+      "pertanyaan": "Penyebab utama pergantian musim tersebut adalah ...",
+      "opsi": [
+        "Rotasi Bumi pada porosnya",
+        "Revolusi Bumi dengan sumbu rotasi miring $23,5^{\\circ}$",
+        "Rotasi Bulan",
+        "Pasang surut air laut"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kemiringan sumbu $23,5^{\\circ}$ saat Bumi berevolusi menyebabkan perbedaan penyinaran Matahari sepanjang tahun."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Organisasi Kehidupan (Sel)",
+      "level": "L1",
+      "stimulus": "Perhatikan organel-organel sel eukariotik berikut: dinding sel, kloroplas, mitokondria, ribosom.",
+      "pertanyaan": "Pasangan organel yang hanya ditemukan pada <strong>sel tumbuhan</strong> adalah ...",
+      "opsi": [
+        "Mitokondria dan ribosom",
+        "Dinding sel dan kloroplas",
+        "Nukleus dan membran sel",
+        "Lisosom dan sentriol"
+      ],
+      "kunci": "B",
+      "pembahasan": "Sel tumbuhan khas memiliki dinding sel selulosa dan kloroplas untuk fotosintesis."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Klasifikasi",
+      "level": "L1",
+      "stimulus": "Hewan bertulang belakang memiliki ciri bernapas dengan insang, jantung beruang dua, dan bersifat poikiloterm.",
+      "pertanyaan": "Kelompok vertebrata yang dimaksud adalah ...",
+      "opsi": [
+        "Pisces",
+        "Amfibi",
+        "Reptil",
+        "Mamalia"
+      ],
+      "kunci": "A",
+      "pembahasan": "Ikan (Pisces) bernapas dengan insang, jantung 2 ruang, dan berdarah dingin."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Ekologi",
+      "level": "L2",
+      "stimulus": "Dalam suatu ekosistem sawah terdapat rantai makanan: Padi → Belalang → Katak → Ular → Elang.",
+      "pertanyaan": "Jika populasi ular menurun drastis akibat perburuan, dampak jangka pendek yang paling mungkin terjadi adalah ...",
+      "opsi": [
+        "Populasi katak meningkat dan belalang menurun",
+        "Populasi padi meningkat pesat",
+        "Populasi elang meningkat drastis",
+        "Populasi katak punah seketika"
+      ],
+      "kunci": "A",
+      "pembahasan": "Predator katak berkurang sehingga katak meningkat, lalu memangsa lebih banyak belalang."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Fotosintesis",
+      "level": "L2",
+      "stimulus": "Pada uji Sachs untuk membuktikan fotosintesis menghasilkan amilum, daun ditetesi larutan lugol (iodium).",
+      "pertanyaan": "Bagian daun yang terkena cahaya matahari dan mengandung amilum akan berubah warna menjadi ...",
+      "opsi": [
+        "Merah muda",
+        "Hijau pudar",
+        "Biru tua kehitaman",
+        "Putih pucat"
+      ],
+      "kunci": "C",
+      "pembahasan": "Reaksi lugol/iodium dengan amilum menghasilkan warna biru tua kehitaman."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Jaringan Tumbuhan",
+      "level": "L1",
+      "stimulus": "Tumbuhan memiliki dua jenis jaringan pengangkut utama pada akar, batang, dan daun.",
+      "pertanyaan": "Jaringan yang berfungsi mengangkut air dan mineral dari akar ke daun adalah ...",
+      "opsi": [
+        "Floem",
+        "Xilem",
+        "Korteks",
+        "Epidermis"
+      ],
+      "kunci": "B",
+      "pembahasan": "Xilem mengangkut air & garam mineral dari akar ke daun; floem mengangkut hasil fotosintesis."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Sistem Pencernaan",
+      "level": "L2",
+      "stimulus": "Enzim amilase (ptialin) dihasilkan oleh kelenjar ludah di dalam rongga mulut.",
+      "pertanyaan": "Fungsi enzim amilase adalah mengubah ...",
+      "opsi": [
+        "Protein menjadi pepton",
+        "Lemak menjadi asam lemak",
+        "Amilum menjadi maltosa",
+        "Pepton menjadi asam amino"
+      ],
+      "kunci": "C",
+      "pembahasan": "Amilase memecah karbohidrat kompleks (amilum) menjadi gula sederhana (maltosa)."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Sistem Peredaran Darah",
+      "level": "L2",
+      "stimulus": "Jantung manusia memiliki empat ruang: serambi kanan, serambi kiri, bilik kanan, dan bilik kiri.",
+      "pertanyaan": "Ruang jantung yang bertugas memompa darah kaya oksigen ke seluruh tubuh adalah ...",
+      "opsi": [
+        "Serambi kanan",
+        "Bilik kanan",
+        "Serambi kiri",
+        "Bilik kiri"
+      ],
+      "kunci": "D",
+      "pembahasan": "Bilik kiri berdinding paling tebal karena memompa darah beroksigen ke seluruh tubuh melalui aorta."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Sistem Ekskresi",
+      "level": "L2",
+      "stimulus": "Pada nefron ginjal terjadi tiga tahap pembentukan urine: filtrasi, reabsorpsi, dan augmentasi.",
+      "pertanyaan": "Proses penyaringan darah yang menghasilkan urine primer berlangsung di bagian ...",
+      "opsi": [
+        "Glomerulus",
+        "Tubulus kontortus proksimal",
+        "Lengkung Henle",
+        "Tubulus kolektivus"
+      ],
+      "kunci": "A",
+      "pembahasan": "Filtrasi darah berlangsung di glomerulus (kapsula Bowman)."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Sistem Saraf",
+      "level": "L1",
+      "stimulus": "Seseorang reflek menarik tangannya saat tidak sengaja menyentuh benda panas.",
+      "pertanyaan": "Pusat koordinasi gerak refleks tersebut adalah ...",
+      "opsi": [
+        "Otak besar",
+        "Otak kecil",
+        "Sumsum tulang belakang",
+        "Kelenjar hipofisis"
+      ],
+      "kunci": "C",
+      "pembahasan": "Gerak refleks diproses cepat di sumsum tulang belakang (medula spinalis)."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Pewarisan Sifat (Mendel)",
+      "level": "L3",
+      "stimulus": "Persilangan monohibrid antara tanaman kacang ercis berbiji bulat ($Bb$) dengan sesamanya ($Bb$), dengan $B$ dominan terhadap $b$ (kisut).",
+      "pertanyaan": "Persentase keturunan yang memiliki fenotipe <strong>berbiji kisut</strong> adalah ...",
+      "opsi": [
+        "$25\\%$",
+        "$50\\%$",
+        "$75\\%$",
+        "$100\\%$"
+      ],
+      "kunci": "A",
+      "pembahasan": "$Bb \\times Bb \\rightarrow 1\\,BB : 2\\,Bb : 1\\,bb$. Biji kisut ($bb$) = $1/4 = 25\\%$."
+    },
+    {
+      "no": 30,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Bioteknologi",
+      "level": "L1",
+      "stimulus": "Bioteknologi konvensional memanfaatkan mikroorganisme secara langsung untuk pengolahan pangan.",
+      "pertanyaan": "Mikroorganisme yang berperan dalam pembuatan tempe dari kedelai adalah ...",
+      "opsi": [
+        "<em>Lactobacillus bulgaricus</em>",
+        "<em>Saccharomyces cerevisiae</em>",
+        "<em>Rhizopus oryzae</em>",
+        "<em>Acetobacter xylinum</em>"
+      ],
+      "kunci": "C",
+      "pembahasan": "<em>Rhizopus oryzae</em> adalah jamur fermentasi utama dalam pembuatan tempe."
+    }
+  ]
+}

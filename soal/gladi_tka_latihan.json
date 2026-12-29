@@ -1,0 +1,96 @@
+{
+  "id": "gladi_tka_latihan",
+  "judul": "Gladi Bersih TO TKA — Latihan Soal (5 Soal)",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 1 — Pilihan Ganda (Tidak Dinilai)</div><p>Gunakan sesi gladi bersih ini untuk membiasakan navigasi layar penuh (fullscreen) dan pemilihan jawaban.</p>",
+      "pertanyaan": "Hasil dari $15 + 12 \\div 3$ adalah ...",
+      "opsi": [
+        "9",
+        "17",
+        "19",
+        "27"
+      ],
+      "kunci": "C",
+      "pembahasan": "Pembagian didahulukan: $12 \\div 3 = 4$, lalu $15 + 4 = 19$."
+    },
+    {
+      "no": 2,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 2 — Pilihan Ganda Kompleks (MCMA)</div><p>Pada soal PGK Multi Jawaban, Anda dapat mencentang <strong>lebih dari satu</strong> pilihan benar.</p>",
+      "pertanyaan": "Manakah yang termasuk bilangan genap kelipatan 3? (Pilih semua yang benar)",
+      "opsi": [
+        "6",
+        "9",
+        "12",
+        "15"
+      ],
+      "kunci": [
+        "A",
+        "C"
+      ],
+      "pembahasan": "Bilangan genap kelipatan 3 adalah kelipatan 6, yaitu 6 dan 12."
+    },
+    {
+      "no": 3,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 3 — Kategori Benar / Salah</div><p>Tentukan status <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap pernyataan.</p>",
+      "pertanyaan": "Tentukan benar atau salahnya pernyataan berikut:",
+      "opsi": [
+        "Ibu kota Provinsi Jawa Barat adalah Kota Bandung.",
+        "Satu menit terdiri atas 100 detik."
+      ],
+      "kunci": [
+        "B",
+        "S"
+      ],
+      "pembahasan": "Bandung adalah ibu kota Jawa Barat (Benar); 1 menit = 60 detik (Salah)."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 4 — Membaca Cepat</div><p>Perpustakaan sekolah buka setiap Senin–Jumat pukul 07.30–14.30 WIB. Setiap siswa boleh meminjam maksimal 3 buku sekaligus.</p>",
+      "pertanyaan": "Berapa jumlah buku maksimal yang boleh dipinjam oleh seorang siswa?",
+      "opsi": [
+        "1 buku",
+        "2 buku",
+        "3 buku",
+        "5 buku"
+      ],
+      "kunci": "C",
+      "pembahasan": "Tersurat pada kalimat terakhir: maksimal 3 buku sekaligus."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 5 — Fitur Ragu-ragu & Anti-Cheat</div><p>Selama ujian utama berlangsung, layar akan masuk ke mode <strong>Fullscreen</strong> dan setiap perpindahan tab akan tercatat.</p>",
+      "pertanyaan": "Apa yang sebaiknya dilakukan jika siswa masih ragu terhadap jawaban pada satu nomor?",
+      "opsi": [
+        "Menutup browser sementara",
+        "Menekan tombol Ragu-ragu lalu lanjut ke nomor berikutnya",
+        "Membuka tab baru untuk mencari jawaban",
+        "Langsung menekan Selesai Ujian"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tombol Ragu-ragu menandai nomor berwarna kuning agar mudah ditinjau ulang sebelum menyelesaikan ujian."
+    }
+  ]
+}

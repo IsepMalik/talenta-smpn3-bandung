@@ -1,0 +1,95 @@
+{
+  "id": "gladi_osn_latihan",
+  "judul": "Gladi Bersih OSN — Latihan Soal (5 Soal)",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 1 — Pilihan Ganda OSN (Tidak Dinilai)</div><p>Sesi gladi bersih mengenalkan format layar penuh (fullscreen) sebelum mengerjakan soal IPA, Matematika, dan IPS.</p>",
+      "pertanyaan": "Besaran berikut yang termasuk besaran pokok dalam SI adalah ...",
+      "opsi": [
+        "Kecepatan",
+        "Gaya",
+        "Massa",
+        "Massa jenis"
+      ],
+      "kunci": "C",
+      "pembahasan": "Massa (kilogram) adalah besaran pokok SI; lainnya besaran turunan."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN",
+      "level": "L1",
+      "stimulus": "Latihan penalaran numerik cepat.",
+      "pertanyaan": "Jika $2^x = 32$, maka nilai $x$ adalah ...",
+      "opsi": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "kunci": "C",
+      "pembahasan": "$2^5 = 32$, sehingga $x = 5$."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN",
+      "level": "L1",
+      "stimulus": "Latihan wawasan sosial singkat.",
+      "pertanyaan": "Organisasi pergerakan nasional pertama yang berdiri pada 20 Mei 1908 adalah ...",
+      "opsi": [
+        "Sarekat Islam",
+        "Budi Utomo",
+        "Indische Partij",
+        "Perhimpunan Indonesia"
+      ],
+      "kunci": "B",
+      "pembahasan": "Budi Utomo didirikan di Jakarta pada 20 Mei 1908."
+    },
+    {
+      "no": 4,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN",
+      "level": "L1",
+      "stimulus": "Latihan multi-jawaban (centang semua yang benar).",
+      "pertanyaan": "Manakah planet dalam (kebumian/terestrial) di Tata Surya?",
+      "opsi": [
+        "Merkurius",
+        "Jupiter",
+        "Bumi",
+        "Saturnus"
+      ],
+      "kunci": [
+        "A",
+        "C"
+      ],
+      "pembahasan": "Merkurius dan Bumi merupakan planet dalam berbatu; Jupiter dan Saturnus adalah raksasa gas."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN",
+      "level": "L1",
+      "stimulus": "Latihan fitur navigasi CBT.",
+      "pertanyaan": "Tombol yang digunakan untuk menandai soal sulit agar dapat ditinjau kembali adalah ...",
+      "opsi": [
+        "Keluar",
+        "Ragu-ragu",
+        "Tutup Tab",
+        "Cetak"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tombol Ragu-ragu memberi penanda warna kuning pada nomor soal."
+    }
+  ]
+}

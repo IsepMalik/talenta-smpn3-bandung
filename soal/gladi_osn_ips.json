@@ -1,0 +1,514 @@
+{
+  "id": "gladi_osn_ips",
+  "judul": "Gladi Bersih OSN — IPS SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Letak Astronomis",
+      "level": "L1",
+      "stimulus": "Secara astronomis, Indonesia terletak di antara $6^{\\circ}\\text{LU} - 11^{\\circ}\\text{LS}$ dan $95^{\\circ}\\text{BT} - 141^{\\circ}\\text{BT}$.",
+      "pertanyaan": "Dampak langsung letak lintang tersebut bagi Indonesia adalah ...",
+      "opsi": [
+        "Mengalami empat musim",
+        "Beriklim tropis dengan curah hujan dan penyinaran tinggi",
+        "Seluruh wilayah beriklim kutub",
+        "Memiliki zona waktu tunggal"
+      ],
+      "kunci": "B",
+      "pembahasan": "Wilayah di sekitar khatulistiwa ($6^{\\circ}$LU–$11^{\\circ}$LS) beriklim tropis."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Interaksi Antarruang",
+      "level": "L2",
+      "stimulus": "Wilayah Lembang menghasilkan sayuran segar sedangkan Kota Bandung memiliki industri tekstil dan kebutuhan pangan tinggi.",
+      "pertanyaan": "Faktor utama terjadinya perdagangan antara kedua wilayah adalah ...",
+      "opsi": [
+        "Saling melengkapi (complementarity)",
+        "Kesamaan sumber daya",
+        "Isolasi geografis",
+        "Bencana alam berulang"
+      ],
+      "kunci": "A",
+      "pembahasan": "Perbedaan potensi sumber daya mendorong interaksi saling melengkapi (complementarity)."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Skala & Peta",
+      "level": "L2",
+      "stimulus": "Pada peta topografi berskala $1:50.000$, jarak titik A dan B adalah $6\\text{ cm}$.",
+      "pertanyaan": "Jarak sebenarnya kedua lokasi tersebut adalah ...",
+      "opsi": [
+        "$0,3\\text{ km}$",
+        "$3\\text{ km}$",
+        "$30\\text{ km}$",
+        "$300\\text{ km}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$6 \\times 50.000 = 300.000\\text{ cm} = 3\\text{ km}$."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Zona Waktu",
+      "level": "L2",
+      "stimulus": "Jika di Kota Bandung (WIB, $105^{\\circ}\\text{BT}$) menunjukkan pukul 08.00 WIB.",
+      "pertanyaan": "Pukul berapakah di Jayapura (WIT, $135^{\\circ}\\text{BT}$) pada saat yang sama?",
+      "opsi": [
+        "06.00 WIT",
+        "09.00 WIT",
+        "10.00 WIT",
+        "11.00 WIT"
+      ],
+      "kunci": "C",
+      "pembahasan": "Selisih WIB ke WIT adalah $+2$ jam, sehingga $08.00 + 2 = 10.00$ WIT."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Sumber Daya Alam",
+      "level": "L1",
+      "stimulus": "Energi matahari, angin, air, dan panas bumi terus tersedia secara alami.",
+      "pertanyaan": "Kelompok sumber daya tersebut digolongkan sebagai sumber daya ...",
+      "opsi": [
+        "Tidak dapat diperbarui",
+        "Terbarukan (renewable)",
+        "Mineral logam",
+        "Fosil"
+      ],
+      "kunci": "B",
+      "pembahasan": "Sinar matahari, angin, air, dan panas bumi termasuk energi terbarukan."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Dinamika Penduduk",
+      "level": "L2",
+      "stimulus": "Piramida penduduk suatu negara berbentuk menyerupai segitiga dengan bagian alas sangat lebar.",
+      "pertanyaan": "Ciri demografis negara tersebut adalah ...",
+      "opsi": [
+        "Angka kelahiran tinggi dan didominasi penduduk muda",
+        "Jumlah penduduk lanjut usia paling tinggi",
+        "Pertumbuhan penduduk negatif",
+        "Angka harapan hidup sangat tinggi"
+      ],
+      "kunci": "A",
+      "pembahasan": "Piramida ekspansif (alas lebar) mencirikan angka kelahiran tinggi dan dominasi usia muda."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Kondisi Asia Tenggara",
+      "level": "L1",
+      "stimulus": "Negara di Asia Tenggara yang tidak memiliki wilayah laut (landlocked country) adalah ...",
+      "opsi": [
+        "Vietnam",
+        "Thailand",
+        "Laos",
+        "Kamboja"
+      ],
+      "kunci": "C",
+      "pembahasan": "Laos satu-satunya negara ASEAN yang terkurung daratan (landlocked)."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Mitigasi Bencana",
+      "level": "L2",
+      "stimulus": "Indonesia berada pada pertemuan tiga lempeng tektonik besar dunia (Indo-Australia, Eurasia, dan Pasifik).",
+      "pertanyaan": "Langkah mitigasi struktural untuk mengurangi risiko korban gempa bumi di daerah perkotaan adalah ...",
+      "opsi": [
+        "Membangun konstruksi bangunan tahan gempa",
+        "Membuka lahan hutan di lereng terjal",
+        "Menutup jalur evakuasi",
+        "Membuang sampah di drainase"
+      ],
+      "kunci": "A",
+      "pembahasan": "Bangunan tahan gempa termasuk mitigasi struktural utama wilayah rawan gempa."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Interaksi Sosial",
+      "level": "L1",
+      "stimulus": "Dalam sosiologi, terdapat dua syarat terjadinya interaksi sosial.",
+      "pertanyaan": "Dua syarat mutlak interaksi sosial tersebut adalah ...",
+      "opsi": [
+        "Kontak sosial dan komunikasi",
+        "Konflik dan akomodasi",
+        "Imitasi dan sugesti",
+        "Asimilasi dan akulturasi"
+      ],
+      "kunci": "A",
+      "pembahasan": "Interaksi sosial terjadi apabila memenuhi syarat kontak sosial dan komunikasi."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Bentuk Interaksi Asosiatif",
+      "level": "L2",
+      "stimulus": "Kesenian tradisional Jawa Barat memadukan unsur budaya lokal Sunda dengan pengaruh seni Islam tanpa menghilangkan ciri aslinya.",
+      "pertanyaan": "Proses sosial tersebut dikenal sebagai ...",
+      "opsi": [
+        "Akulturasi",
+        "Konflik",
+        "Kompetisi",
+        "Kontravensi"
+      ],
+      "kunci": "A",
+      "pembahasan": "Akulturasi adalah perpaduan dua budaya tanpa menghilangkan kepribadian budaya asli."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Norma Sosial",
+      "level": "L1",
+      "stimulus": "Aturan tertulis yang bersumber dari peraturan negara dan disertai sanksi tegas bagi pelanggarnya.",
+      "pertanyaan": "Jenis norma yang dimaksud adalah ...",
+      "opsi": [
+        "Norma kesopanan",
+        "Norma kebiasaan",
+        "Norma hukum",
+        "Norma cara (usage)"
+      ],
+      "kunci": "C",
+      "pembahasan": "Norma hukum bersifat mengikat, tertulis, dan memiliki sanksi tegas dari negara."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Lembaga Sosial",
+      "level": "L1",
+      "stimulus": "Agen sosialisasi pertama dan utama bagi seorang anak sebelum mengenal sekolah adalah ...",
+      "opsi": [
+        "Media massa",
+        "Keluarga",
+        "Teman sebaya",
+        "Lembaga ekonomi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Keluarga merupakan lingkungan sosialisasi primer pertama bagi anak."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Mobilitas Sosial",
+      "level": "L2",
+      "stimulus": "Seorang guru honorer diangkat menjadi kepala sekolah setelah menyelesaikan studi lanjut dan mengikuti seleksi prestasi.",
+      "pertanyaan": "Bentuk mobilitas sosial yang dialami adalah ...",
+      "opsi": [
+        "Mobilitas vertikal naik (social climbing)",
+        "Mobilitas vertikal turun (social sinking)",
+        "Mobilitas horizontal",
+        "Mobilitas geografis"
+      ],
+      "kunci": "A",
+      "pembahasan": "Kenaikan jabatan/status ke tingkat lebih tinggi disebut social climbing."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Pluralitas & Toleransi",
+      "level": "L2",
+      "stimulus": "Masyarakat Indonesia terdiri atas ratusan suku bangsa, bahasa daerah, dan beberapa agama resmi.",
+      "pertanyaan": "Sikap paling tepat untuk menjaga integrasi sosial di tengah keberagaman adalah ...",
+      "opsi": [
+        "Etnosentrisme berlebihan",
+        "Toleransi dan saling menghargai perbedaan",
+        "Memaksakan budaya kelompok sendiri",
+        "Menghindari interaksi antarbudaya"
+      ],
+      "kunci": "B",
+      "pembahasan": "Toleransi dan penghargaan terhadap keberagaman memperkuat integrasi nasional."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Penyelesaian Konflik",
+      "level": "L2",
+      "stimulus": "Dua kelompok siswa berselisih pendapat lalu dibantu oleh guru BK sebagai pihak ketiga netral yang hanya memfasilitasi kesepakatan tanpa memutus perkara.",
+      "pertanyaan": "Bentuk akomodasi tersebut disebut ...",
+      "opsi": [
+        "Mediasi",
+        "Arbitrase",
+        "Koersi",
+        "Stalemate"
+      ],
+      "kunci": "A",
+      "pembahasan": "Mediasi melibatkan pihak ketiga netral sebagai fasilitator tanpa hak memutus."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Masa Praaksara",
+      "level": "L1",
+      "stimulus": "Pada masa bercocok tanam (Neolitikum), manusia purba mulai mengubah pola hidupnya.",
+      "pertanyaan": "Ciri utama kehidupan masa bercocok tanam adalah ...",
+      "opsi": [
+        "Berpindah-pindah (nomaden) dan berburu",
+        "Mulai menetap (sedenter) dan menghasilkan makanan (food producing)",
+        "Mengenal tulisan Latin",
+        "Menggunakan mesin uap"
+      ],
+      "kunci": "B",
+      "pembahasan": "Masa Neolitikum ditandai transisi ke pola menetap dan memproduksi makanan sendiri."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Kerajaan Hindu-Buddha",
+      "level": "L1",
+      "stimulus": "Kerajaan maritim besar di Sumatra yang menjadi pusat pembelajaran agama Buddha dan menguasai jalur pelayaran Selat Malaka.",
+      "pertanyaan": "Kerajaan yang dimaksud adalah ...",
+      "opsi": [
+        "Tarumanagara",
+        "Sriwijaya",
+        "Kutai",
+        "Singhasari"
+      ],
+      "kunci": "B",
+      "pembahasan": "Sriwijaya terkenal sebagai kerajaan maritim dan pusat studi Buddha di Asia Tenggara."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Kerajaan Islam",
+      "level": "L1",
+      "stimulus": "Kerajaan Islam pertama yang berkembang di pesisir utara Sumatra pada abad ke-13 adalah ...",
+      "opsi": [
+        "Samudera Pasai",
+        "Demak",
+        "Mataram Islam",
+        "Gowa-Tallo"
+      ],
+      "kunci": "A",
+      "pembahasan": "Samudera Pasai tercatat sebagai kerajaan Islam pertama di Nusantara."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Kolonialisme",
+      "level": "L2",
+      "stimulus": "Salah satu kebijakan kolonial Belanda pada abad ke-19 mewajibkan petani menyisihkan sebagian tanahnya untuk ditanami komoditas ekspor.",
+      "pertanyaan": "Kebijakan tersebut dikenal dengan nama ...",
+      "opsi": [
+        "Politik Etis",
+        "Tanam Paksa (Cultuurstelsel)",
+        "Sistem Sewa Tanah",
+        "Romusha"
+      ],
+      "kunci": "B",
+      "pembahasan": "Cultuurstelsel (Tanam Paksa) diberlakukan oleh Van den Bosch mulai tahun 1830."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Politik Etis",
+      "level": "L2",
+      "stimulus": "Trias Van Deventer dalam Politik Etis mendorong tiga program utama bagi rakyat Hindia Belanda.",
+      "pertanyaan": "Tiga program Politik Etis tersebut adalah ...",
+      "opsi": [
+        "Irigasi, emigrasi, dan edukasi",
+        "Industri, ekspor, dan militer",
+        "Imigrasi, perdagangan, dan pajak",
+        "Pertambangan, jalan raya, dan bank"
+      ],
+      "kunci": "A",
+      "pembahasan": "Trias Van Deventer terdiri atas irigasi, emigrasi/transmigrasi, dan edukasi."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Sumpah Pemuda",
+      "level": "L1",
+      "stimulus": "Kongres Pemuda II menghasilkan ikrar persatuan bangsa Indonesia yang bersejarah.",
+      "pertanyaan": "Tanggal lahirnya Sumpah Pemuda adalah ...",
+      "opsi": [
+        "20 Mei 1908",
+        "28 Oktober 1928",
+        "17 Agustus 1945",
+        "10 November 1945"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ikrar Sumpah Pemuda dibacakan pada penutupan Kongres Pemuda II tanggal 28 Oktober 1928."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Proklamasi Kemerdekaan",
+      "level": "L1",
+      "stimulus": "Sehari setelah Proklamasi, PPKI bersidang mengesahkan UUD 1945 dan memilih pemimpin negara.",
+      "pertanyaan": "Hasil sidang PPKI tanggal 18 Agustus 1945 antara lain ...",
+      "opsi": [
+        "Mengesahkan UUD 1945 dan memilih Presiden serta Wakil Presiden",
+        "Membentuk BPUPKI",
+        "Melaksanakan Pemilu pertama",
+        "Menandatangani Konferensi Meja Bundar"
+      ],
+      "kunci": "A",
+      "pembahasan": "Sidang PPKI I (18 Agustus 1945) mengesahkan UUD 1945 dan memilih Soekarno–Hatta."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Pertempuran Bandung",
+      "level": "L1",
+      "stimulus": "Peristiwa heroik pembakaran bagian selatan Kota Bandung pada 24 Maret 1946 agar tidak dijadikan markas Sekutu.",
+      "pertanyaan": "Peristiwa tersebut dikenal dengan sebutan ...",
+      "opsi": [
+        "Pertempuran Ambarawa",
+        "Bandung Lautan Api",
+        "Serangan Umum 1 Maret",
+        "Puputan Margarana"
+      ],
+      "kunci": "B",
+      "pembahasan": "Peristiwa Bandung Lautan Api terjadi pada 24 Maret 1946."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Kelangkaan",
+      "level": "L1",
+      "stimulus": "Kebutuhan manusia bersifat tidak terbatas, sedangkan sumber daya atau alat pemuas kebutuhan jumlahnya terbatas.",
+      "pertanyaan": "Permasalahan pokok ekonomi tersebut disebut ...",
+      "opsi": [
+        "Inflasi",
+        "Kelangkaan (scarcity)",
+        "Monopoli",
+        "Deflasi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ketidakseimbangan antara kebutuhan tak terbatas dan sumber daya terbatas disebut kelangkaan."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Biaya Peluang",
+      "level": "L2",
+      "stimulus": "Rina memiliki uang Rp50.000,00. Ia memilih membeli buku IPA daripada membeli tas pensil atau tiket bioskop seharga sama.",
+      "pertanyaan": "Nilai dari pilihan terbaik lain yang dikorbankan karena keputusan tersebut disebut ...",
+      "opsi": [
+        "Biaya tetap",
+        "Biaya peluang (opportunity cost)",
+        "Laba bersih",
+        "Pendapatan nasional"
+      ],
+      "kunci": "B",
+      "pembahasan": "Biaya peluang adalah nilai alternatif terbaik yang dikorbankan saat menentukan pilihan."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Hukum Permintaan",
+      "level": "L2",
+      "stimulus": "Apabila harga suatu barang kebutuhan sekunder naik sedangkan faktor lain tetap (ceteris paribus).",
+      "pertanyaan": "Dampak terhadap jumlah barang yang diminta konsumen adalah ...",
+      "opsi": [
+        "Jumlah barang diminta meningkat",
+        "Jumlah barang diminta menurun",
+        "Tidak pernah berubah",
+        "Penawaran pasti nol"
+      ],
+      "kunci": "B",
+      "pembahasan": "Hukum permintaan: harga naik ⇒ jumlah yang diminta turun (berbanding terbalik)."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Pelaku Ekonomi",
+      "level": "L1",
+      "stimulus": "Rumah tangga konsumen menyediakan faktor produksi kepada rumah tangga produsen.",
+      "pertanyaan": "Balas jasa yang diterima pemilik modal dari perusahaan adalah ...",
+      "opsi": [
+        "Upah",
+        "Sewa",
+        "Bunga (interest)",
+        "Laba"
+      ],
+      "kunci": "C",
+      "pembahasan": "Tanah → sewa, tenaga kerja → upah, modal → bunga, kewirausahaan → laba."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Kegiatan Distribusi",
+      "level": "L1",
+      "stimulus": "Usaha menyalurkan barang dari produsen hingga sampai ke tangan konsumen akhir.",
+      "pertanyaan": "Kegiatan ekonomi tersebut disebut ...",
+      "opsi": [
+        "Produksi",
+        "Distribusi",
+        "Konsumsi",
+        "Investasi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Distribusi menghubungkan produsen dan konsumen."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Bank & Keuangan",
+      "level": "L2",
+      "stimulus": "Bank Indonesia memegang tugas menjaga stabilitas nilai rupiah dan mengatur kebijakan moneter.",
+      "pertanyaan": "Peran Bank Indonesia tersebut adalah sebagai ...",
+      "opsi": [
+        "Bank umum",
+        "Bank sentral",
+        "Koperasi simpan pinjam",
+        "Bank perkreditan rakyat"
+      ],
+      "kunci": "B",
+      "pembahasan": "Bank Indonesia adalah bank sentral Negara Republik Indonesia."
+    },
+    {
+      "no": 30,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Perdagangan Internasional",
+      "level": "L2",
+      "stimulus": "Kegiatan menjual komoditas hasil produksi dalam negeri ke negara lain.",
+      "pertanyaan": "Kegiatan tersebut dinamakan ...",
+      "opsi": [
+        "Impor",
+        "Ekspor",
+        "Subsidi",
+        "Kuota"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ekspor adalah penjualan barang/jasa ke luar negeri; impor sebaliknya."
+    }
+  ]
+}
