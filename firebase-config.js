@@ -1,12 +1,12 @@
 // Ganti nilai placeholder di bawah ini dengan konfigurasi dari Firebase Console:
 // Project Settings -> Your Apps -> Web App -> SDK setup and configuration
 export const firebaseConfig = {
-  apiKey: "GANTI_DENGAN_API_KEY",
-  authDomain: "GANTI_DENGAN_PROJECT_ID.firebaseapp.com",
-  projectId: "GANTI_DENGAN_PROJECT_ID",
-  storageBucket: "GANTI_DENGAN_PROJECT_ID.appspot.com",
-  messagingSenderId: "GANTI_DENGAN_SENDER_ID",
-  appId: "GANTI_DENGAN_APP_ID"
+  apiKey: "AIzaSyBDUGoOarg2tKaEsnqaiZNd-C5AMlbkncQ",
+  authDomain: "talenta-smpn3.firebaseapp.com",
+  projectId: "talenta-smpn3",
+  storageBucket: "talenta-smpn3.firebasestorage.app",
+  messagingSenderId: "414782216524",
+  appId: "1:414782216524:web:76bfbb96f51372984357e9"
 };
 
 export function isFirebaseConfigured() {
