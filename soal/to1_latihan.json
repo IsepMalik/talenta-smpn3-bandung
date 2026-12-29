@@ -1,0 +1,95 @@
+{
+  "id": "to1_latihan",
+  "judul": "TO TKA 1 - Sesi Latihan (5 Soal)",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 1 — Pilihan Ganda (Tidak Dinilai)</div><p>Sesi latihan berlangsung <strong>5 menit (5 soal)</strong> untuk membiasakan cara memilih jawaban dan menandai <strong>Ragu-ragu</strong>.</p>",
+      "pertanyaan": "Hasil dari $12 + 8 \\div 2$ adalah ...",
+      "opsi": [
+        "$10$",
+        "$14$",
+        "$16$",
+        "$20$"
+      ],
+      "kunci": "C",
+      "pembahasan": "Operasi pembagian didahulukan: $8 \\div 2 = 4$, lalu $12 + 4 = 16$."
+    },
+    {
+      "no": 2,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "-",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 2 — Pilihan Ganda Kompleks</div><p>Pada soal PGK Multi Jawaban, Anda dapat memilih <strong>lebih dari satu</strong> kotak jawaban yang benar.</p>",
+      "pertanyaan": "Manakah yang termasuk bilangan prima?",
+      "opsi": [
+        "$2$",
+        "$4$",
+        "$7$",
+        "$9$"
+      ],
+      "kunci": [
+        0,
+        2
+      ],
+      "pembahasan": "Bilangan prima hanya memiliki dua faktor (1 dan dirinya sendiri), yaitu 2 dan 7."
+    },
+    {
+      "no": 3,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "-",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 3 — Kategori Benar/Salah</div><p>Pilih <strong>Benar</strong> atau <strong>Salah</strong> untuk setiap baris pernyataan di bawah ini.</p>",
+      "pertanyaan": "Tentukan kebenaran setiap pernyataan berikut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Ibu kota Provinsi Jawa Barat adalah Kota Bandung.",
+        "Satu jam terdiri atas 90 menit."
+      ],
+      "kunci": [
+        0,
+        1
+      ],
+      "pembahasan": "Bandung merupakan ibu kota Jawa Barat (Benar); 1 jam sama dengan 60 menit (Salah)."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 4 — Literasi Singkat</div><p>Perpustakaan SMP Negeri 3 Bandung membuka layanan pinjam buku setiap Senin hingga Jumat pukul 07.30–14.30 WIB. Setiap siswa boleh meminjam maksimal 2 buku selama 7 hari.</p>",
+      "pertanyaan": "Berapa lama maksimal seorang siswa boleh meminjam buku?",
+      "opsi": [
+        "2 hari",
+        "5 hari",
+        "7 hari",
+        "14 hari"
+      ],
+      "kunci": "C",
+      "pembahasan": "Informasi tertulis langsung pada bacaan: maksimal selama 7 hari."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 5 — Navigasi &amp; Ragu-ragu</div><p>Cobalah mencentang kotak <strong>Ragu-ragu</strong> di bagian bawah layar, lalu buka tombol <strong>Daftar Soal</strong> di pojok kanan atas untuk melihat indikator nomor soal.</p>",
+      "pertanyaan": "Warna tombol nomor soal yang ditandai Ragu-ragu pada Daftar Soal adalah ...",
+      "opsi": [
+        "Biru",
+        "Kuning",
+        "Merah",
+        "Putih"
+      ],
+      "kunci": "B",
+      "pembahasan": "Soal yang ditandai Ragu-ragu diberi warna kuning agar mudah ditinjau ulang sebelum menyelesaikan tes."
+    }
+  ]
+}

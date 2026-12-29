@@ -1,0 +1,530 @@
+{
+  "id": "to1_bindo",
+  "judul": "TO TKA 1 - Bahasa Indonesia SMP (Literasi)",
+  "durasi_menit": 60,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 1: Program Kang Pisman di Kota Bandung</div><p>Pemerintah Kota Bandung terus menggencarkan gerakan <strong>Kang Pisman</strong> yang merupakan akronim dari <em>Kurangi, Pisahkan, dan Manfaatkan</em>. Program ini mengajak warga—termasuk pelajar SMP—untuk menekan timbunan sampah dari sumbernya sebelum dibawa ke Tempat Pembuangan Akhir (TPA). Pada langkah pertama, masyarakat didorong membawa wadah makan dan botol minum sendiri guna mengurangi sampah plastik sekali pakai.</p><p>Langkah berikutnya adalah pemilahan sampah menjadi tiga kategori: organik (sisa makanan dan dedaunan), anorganik layak jual (botol plastik, kardus, kaleng), serta residu. Di beberapa sekolah, sampah organik diolah menggunakan <strong>bata terawang</strong> dan <em>komposter</em> menjadi pupuk tanaman taman sekolah, sedangkan sampah anorganik disetor ke Bank Sampah Sekolah setiap hari Jumat pukul 09.00–11.00 WIB.</p>",
+      "pertanyaan": "Berdasarkan teks, apa kepanjangan dari akronim <em>Kang Pisman</em>?",
+      "opsi": [
+        "Kurangi, Pilah, dan Manfaatkan",
+        "Kurangi, Pisahkan, dan Manfaatkan",
+        "Kelola, Pisahkan, dan Masifkan",
+        "Kurangi, Pakai Ulang, dan Manfaatkan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat pada kalimat pertama paragraf 1: Kurangi, Pisahkan, dan Manfaatkan."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 1: Program Kang Pisman di Kota Bandung</div><p>Pemerintah Kota Bandung terus menggencarkan gerakan <strong>Kang Pisman</strong> yang merupakan akronim dari <em>Kurangi, Pisahkan, dan Manfaatkan</em>. Program ini mengajak warga—termasuk pelajar SMP—untuk menekan timbunan sampah dari sumbernya sebelum dibawa ke Tempat Pembuangan Akhir (TPA). Pada langkah pertama, masyarakat didorong membawa wadah makan dan botol minum sendiri guna mengurangi sampah plastik sekali pakai.</p><p>Langkah berikutnya adalah pemilahan sampah menjadi tiga kategori: organik (sisa makanan dan dedaunan), anorganik layak jual (botol plastik, kardus, kaleng), serta residu. Di beberapa sekolah, sampah organik diolah menggunakan <strong>bata terawang</strong> dan <em>komposter</em> menjadi pupuk tanaman taman sekolah, sedangkan sampah anorganik disetor ke Bank Sampah Sekolah setiap hari Jumat pukul 09.00–11.00 WIB.</p>",
+      "pertanyaan": "Kapan siswa dapat menyetor sampah anorganik ke Bank Sampah Sekolah?",
+      "opsi": [
+        "Setiap hari Senin pukul 07.00–09.00 WIB",
+        "Setiap hari Rabu pukul 09.00–11.00 WIB",
+        "Setiap hari Jumat pukul 09.00–11.00 WIB",
+        "Setiap hari Sabtu pukul 08.00–10.00 WIB"
+      ],
+      "kunci": "C",
+      "pembahasan": "Tersurat di akhir paragraf 2: setiap hari Jumat pukul 09.00–11.00 WIB."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 1: Program Kang Pisman di Kota Bandung</div><p>Pemerintah Kota Bandung terus menggencarkan gerakan <strong>Kang Pisman</strong> yang merupakan akronim dari <em>Kurangi, Pisahkan, dan Manfaatkan</em>. Program ini mengajak warga—termasuk pelajar SMP—untuk menekan timbunan sampah dari sumbernya sebelum dibawa ke Tempat Pembuangan Akhir (TPA). Pada langkah pertama, masyarakat didorong membawa wadah makan dan botol minum sendiri guna mengurangi sampah plastik sekali pakai.</p><p>Langkah berikutnya adalah pemilahan sampah menjadi tiga kategori: organik (sisa makanan dan dedaunan), anorganik layak jual (botol plastik, kardus, kaleng), serta residu. Di beberapa sekolah, sampah organik diolah menggunakan <strong>bata terawang</strong> dan <em>komposter</em> menjadi pupuk tanaman taman sekolah, sedangkan sampah anorganik disetor ke Bank Sampah Sekolah setiap hari Jumat pukul 09.00–11.00 WIB.</p>",
+      "pertanyaan": "Ide pokok paragraf kedua teks tersebut adalah ...",
+      "opsi": [
+        "Sejarah berdirinya program Kang Pisman di Bandung",
+        "Cara pemilahan dan pemanfaatan sampah di lingkungan sekolah",
+        "Larangan membawa botol minum ke dalam kelas",
+        "Daftar harga jual sampah kardus dan kaleng"
+      ],
+      "kunci": "B",
+      "pembahasan": "Paragraf kedua membahas tiga kategori pemilahan serta pemanfaatan sampah organik dan anorganik."
+    },
+    {
+      "no": 4,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 1: Program Kang Pisman di Kota Bandung</div><p>Pemerintah Kota Bandung terus menggencarkan gerakan <strong>Kang Pisman</strong> yang merupakan akronim dari <em>Kurangi, Pisahkan, dan Manfaatkan</em>. Program ini mengajak warga—termasuk pelajar SMP—untuk menekan timbunan sampah dari sumbernya sebelum dibawa ke Tempat Pembuangan Akhir (TPA). Pada langkah pertama, masyarakat didorong membawa wadah makan dan botol minum sendiri guna mengurangi sampah plastik sekali pakai.</p><p>Langkah berikutnya adalah pemilahan sampah menjadi tiga kategori: organik (sisa makanan dan dedaunan), anorganik layak jual (botol plastik, kardus, kaleng), serta residu. Di beberapa sekolah, sampah organik diolah menggunakan <strong>bata terawang</strong> dan <em>komposter</em> menjadi pupuk tanaman taman sekolah, sedangkan sampah anorganik disetor ke Bank Sampah Sekolah setiap hari Jumat pukul 09.00–11.00 WIB.</p>",
+      "pertanyaan": "Pilih <strong>semua</strong> contoh sampah anorganik layak jual yang disebutkan langsung dalam teks!",
+      "opsi": [
+        "Botol plastik",
+        "Sisa makanan",
+        "Kardus",
+        "Dedaunan kering"
+      ],
+      "kunci": [
+        0,
+        2
+      ],
+      "pembahasan": "Teks menyebut sampah anorganik layak jual meliputi botol plastik, kardus, dan kaleng."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Infografis Tabel: Jadwal &amp; Hasil Bank Sampah Sekolah (Januari)</div><table><tr><th>Minggu</th><th>Plastik (kg)</th><th>Kertas/Kardus (kg)</th><th>Total Poin Siswa</th></tr><tr><td>Minggu 1</td><td>18</td><td>24</td><td>420</td></tr><tr><td>Minggu 2</td><td>22</td><td>19</td><td>410</td></tr><tr><td>Minggu 3</td><td>25</td><td>28</td><td>530</td></tr><tr><td>Minggu 4</td><td>20</td><td>31</td><td>510</td></tr></table>",
+      "pertanyaan": "Pada minggu ke berapakah jumlah sampah <strong>plastik</strong> mencapai berat tertinggi?",
+      "opsi": [
+        "Minggu 1",
+        "Minggu 2",
+        "Minggu 3",
+        "Minggu 4"
+      ],
+      "kunci": "C",
+      "pembahasan": "Pada kolom Plastik (kg), nilai terbesar adalah 25 kg pada Minggu 3."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Infografis Tabel: Jadwal &amp; Hasil Bank Sampah Sekolah (Januari)</div><table><tr><th>Minggu</th><th>Plastik (kg)</th><th>Kertas/Kardus (kg)</th><th>Total Poin Siswa</th></tr><tr><td>Minggu 1</td><td>18</td><td>24</td><td>420</td></tr><tr><td>Minggu 2</td><td>22</td><td>19</td><td>410</td></tr><tr><td>Minggu 3</td><td>25</td><td>28</td><td>530</td></tr><tr><td>Minggu 4</td><td>20</td><td>31</td><td>510</td></tr></table>",
+      "pertanyaan": "Berapakah selisih berat kertas/kardus antara Minggu 4 dan Minggu 2?",
+      "opsi": [
+        "7 kg",
+        "9 kg",
+        "12 kg",
+        "15 kg"
+      ],
+      "kunci": "C",
+      "pembahasan": "Minggu 4 = 31 kg, Minggu 2 = 19 kg. Selisih = 31 - 19 = 12 kg."
+    },
+    {
+      "no": 7,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Infografis Tabel: Jadwal &amp; Hasil Bank Sampah Sekolah (Januari)</div><table><tr><th>Minggu</th><th>Plastik (kg)</th><th>Kertas/Kardus (kg)</th><th>Total Poin Siswa</th></tr><tr><td>Minggu 1</td><td>18</td><td>24</td><td>420</td></tr><tr><td>Minggu 2</td><td>22</td><td>19</td><td>410</td></tr><tr><td>Minggu 3</td><td>25</td><td>28</td><td>530</td></tr><tr><td>Minggu 4</td><td>20</td><td>31</td><td>510</td></tr></table>",
+      "pertanyaan": "Tentukan Benar atau Salah berdasarkan data tabel Bank Sampah Sekolah!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Total poin siswa tertinggi terjadi pada Minggu 3.",
+        "Jumlah sampah plastik pada Minggu 1 lebih berat daripada Minggu 4.",
+        "Berat kertas/kardus selalu meningkat setiap minggu tanpa pernah turun."
+      ],
+      "kunci": [
+        0,
+        1,
+        1
+      ],
+      "pembahasan": "Minggu 3 poin tertinggi 530 (Benar). Minggu 1 (18 kg) < Minggu 4 (20 kg) (Salah). Minggu 2 turun dari 24 menjadi 19 kg (Salah)."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Infografis Tabel: Jadwal &amp; Hasil Bank Sampah Sekolah (Januari)</div><table><tr><th>Minggu</th><th>Plastik (kg)</th><th>Kertas/Kardus (kg)</th><th>Total Poin Siswa</th></tr><tr><td>Minggu 1</td><td>18</td><td>24</td><td>420</td></tr><tr><td>Minggu 2</td><td>22</td><td>19</td><td>410</td></tr><tr><td>Minggu 3</td><td>25</td><td>28</td><td>530</td></tr><tr><td>Minggu 4</td><td>20</td><td>31</td><td>510</td></tr></table>",
+      "pertanyaan": "Pola hubungan yang tampak antara total berat sampah (plastik + kertas) dan total poin siswa adalah ...",
+      "opsi": [
+        "Semakin besar total berat sampah, semakin besar pula total poin siswa",
+        "Total poin siswa selalu tetap meskipun berat sampah berubah",
+        "Berat plastik tidak memengaruhi total poin sama sekali",
+        "Total poin menurun drastis ketika berat kertas bertambah"
+      ],
+      "kunci": "A",
+      "pembahasan": "M1: 42 kg → 420 poin; M2: 41 kg → 410 poin; M3: 53 kg → 530 poin; M4: 51 kg → 510 poin (berbanding lurus: 1 kg = 10 poin)."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 2: Mengapa Tidur Cukup Penting bagi Remaja?</div><p>Remaja usia 13–15 tahun disarankan tidur selama 8 hingga 10 jam setiap malam. Selama tidur nyenyak, otak melakukan proses <em>konsolidasi memori</em>, yakni memindahkan informasi yang dipelajari pada siang hari ke penyimpanan jangka panjang. Selain itu, hormon pertumbuhan bekerja paling aktif ketika seseorang berada pada fase tidur dalam.</p><p>Sebaliknya, kebiasaan begadang bermain gawai memicu paparan cahaya biru yang menghambat produksi hormon <em>melatonin</em> (pengatur rasa kantuk). Akibatnya, siswa menjadi sulit berkonsentrasi di kelas, mudah lelah, dan rawan mengalami perubahan suasana hati keesokan harinya.</p>",
+      "pertanyaan": "Berapa lama durasi tidur yang disarankan bagi remaja usia 13–15 tahun?",
+      "opsi": [
+        "5–6 jam setiap malam",
+        "6–7 jam setiap malam",
+        "8–10 jam setiap malam",
+        "10–12 jam setiap malam"
+      ],
+      "kunci": "C",
+      "pembahasan": "Tersurat pada kalimat pertama paragraf 1: 8 hingga 10 jam setiap malam."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 2: Mengapa Tidur Cukup Penting bagi Remaja?</div><p>Remaja usia 13–15 tahun disarankan tidur selama 8 hingga 10 jam setiap malam. Selama tidur nyenyak, otak melakukan proses <em>konsolidasi memori</em>, yakni memindahkan informasi yang dipelajari pada siang hari ke penyimpanan jangka panjang. Selain itu, hormon pertumbuhan bekerja paling aktif ketika seseorang berada pada fase tidur dalam.</p><p>Sebaliknya, kebiasaan begadang bermain gawai memicu paparan cahaya biru yang menghambat produksi hormon <em>melatonin</em> (pengatur rasa kantuk). Akibatnya, siswa menjadi sulit berkonsentrasi di kelas, mudah lelah, dan rawan mengalami perubahan suasana hati keesokan harinya.</p>",
+      "pertanyaan": "Istilah <em>melatonin</em> dalam teks tersebut merujuk pada ...",
+      "opsi": [
+        "Zat yang memicu rasa lapar di malam hari",
+        "Hormon pengatur rasa kantuk",
+        "Cahaya biru yang dipancarkan layar gawai",
+        "Proses penyimpanan memori jangka pendek"
+      ],
+      "kunci": "B",
+      "pembahasan": "Dijelaskan langsung dalam tanda kurung: hormon melatonin (pengatur rasa kantuk)."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 2: Mengapa Tidur Cukup Penting bagi Remaja?</div><p>Remaja usia 13–15 tahun disarankan tidur selama 8 hingga 10 jam setiap malam. Selama tidur nyenyak, otak melakukan proses <em>konsolidasi memori</em>, yakni memindahkan informasi yang dipelajari pada siang hari ke penyimpanan jangka panjang. Selain itu, hormon pertumbuhan bekerja paling aktif ketika seseorang berada pada fase tidur dalam.</p><p>Sebaliknya, kebiasaan begadang bermain gawai memicu paparan cahaya biru yang menghambat produksi hormon <em>melatonin</em> (pengatur rasa kantuk). Akibatnya, siswa menjadi sulit berkonsentrasi di kelas, mudah lelah, dan rawan mengalami perubahan suasana hati keesokan harinya.</p>",
+      "pertanyaan": "Mengapa begadang sambil bermain gawai dapat menurunkan konsentrasi siswa di kelas?",
+      "opsi": [
+        "Karena layar gawai membuat tubuh kelebihan hormon pertumbuhan",
+        "Karena cahaya biru menghambat melatonin sehingga kualitas tidur menurun",
+        "Karena konsolidasi memori hanya terjadi di siang hari",
+        "Karena remaja tidak membutuhkan fase tidur dalam"
+      ],
+      "kunci": "B",
+      "pembahasan": "Cahaya biru menghambat melatonin → sulit tidur nyenyak → mudah lelah dan sulit konsentrasi keesokan harinya."
+    },
+    {
+      "no": 12,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 2: Mengapa Tidur Cukup Penting bagi Remaja?</div><p>Remaja usia 13–15 tahun disarankan tidur selama 8 hingga 10 jam setiap malam. Selama tidur nyenyak, otak melakukan proses <em>konsolidasi memori</em>, yakni memindahkan informasi yang dipelajari pada siang hari ke penyimpanan jangka panjang. Selain itu, hormon pertumbuhan bekerja paling aktif ketika seseorang berada pada fase tidur dalam.</p><p>Sebaliknya, kebiasaan begadang bermain gawai memicu paparan cahaya biru yang menghambat produksi hormon <em>melatonin</em> (pengatur rasa kantuk). Akibatnya, siswa menjadi sulit berkonsentrasi di kelas, mudah lelah, dan rawan mengalami perubahan suasana hati keesokan harinya.</p>",
+      "pertanyaan": "Pilih <strong>semua</strong> tindakan yang relevan dengan isi teks untuk menjaga kebugaran pelajar SMP!",
+      "opsi": [
+        "Membatasi penggunaan gawai sebelum waktu tidur",
+        "Menetapkan jadwal tidur teratur minimal 8 jam",
+        "Begadang setiap malam agar hafalan lebih banyak",
+        "Mematikan layar ponsel sekitar satu jam sebelum tidur"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Membatasi gawai dan tidur minimal 8 jam relevan dengan teks; begadang justru mengganggu konsolidasi memori."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 3: Perpustakaan Digital &amp; Literasi Sekolah</div><p>Sejak menghadirkan sudut baca digital, jumlah peminjaman buku di perpustakaan sekolah meningkat pesat. Siswa tidak hanya meminjam novel cetak, tetapi juga mengakses buku referensi sains dan ringkasan sejarah melalui tablet. Kepala perpustakaan mencatat bahwa rata-rata durasi baca siswa naik dari 15 menit menjadi 25 menit per kunjungan.</p><p>Meski demikian, guru bahasa mengingatkan agar siswa tetap melatih kebiasaan membaca kritis. Tidak semua informasi singkat di internet terjamin akurasinya. Oleh karena itu, siswa dibiasakan memeriksa nama penulis, tahun terbit, dan sumber resmi sebelum mengutip sebuah bacaan untuk tugas sekolah.</p>",
+      "pertanyaan": "Berapa peningkatan rata-rata durasi baca siswa per kunjungan setelah ada sudut baca digital?",
+      "opsi": [
+        "5 menit",
+        "10 menit",
+        "15 menit",
+        "25 menit"
+      ],
+      "kunci": "B",
+      "pembahasan": "Naik dari 15 menit menjadi 25 menit per kunjungan, sehingga peningkatannya 25 - 15 = 10 menit."
+    },
+    {
+      "no": 14,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 3: Perpustakaan Digital &amp; Literasi Sekolah</div><p>Sejak menghadirkan sudut baca digital, jumlah peminjaman buku di perpustakaan sekolah meningkat pesat. Siswa tidak hanya meminjam novel cetak, tetapi juga mengakses buku referensi sains dan ringkasan sejarah melalui tablet. Kepala perpustakaan mencatat bahwa rata-rata durasi baca siswa naik dari 15 menit menjadi 25 menit per kunjungan.</p><p>Meski demikian, guru bahasa mengingatkan agar siswa tetap melatih kebiasaan membaca kritis. Tidak semua informasi singkat di internet terjamin akurasinya. Oleh karena itu, siswa dibiasakan memeriksa nama penulis, tahun terbit, dan sumber resmi sebelum mengutip sebuah bacaan untuk tugas sekolah.</p>",
+      "pertanyaan": "Hal apa saja yang dibiasakan guru agar siswa membaca secara kritis di internet?",
+      "opsi": [
+        "Memeriksa nama penulis",
+        "Memeriksa tahun terbit",
+        "Memeriksa sumber resmi",
+        "Menyalin seluruh paragraf tanpa membaca"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Tersurat pada kalimat terakhir paragraf 2."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 3: Perpustakaan Digital &amp; Literasi Sekolah</div><p>Sejak menghadirkan sudut baca digital, jumlah peminjaman buku di perpustakaan sekolah meningkat pesat. Siswa tidak hanya meminjam novel cetak, tetapi juga mengakses buku referensi sains dan ringkasan sejarah melalui tablet. Kepala perpustakaan mencatat bahwa rata-rata durasi baca siswa naik dari 15 menit menjadi 25 menit per kunjungan.</p><p>Meski demikian, guru bahasa mengingatkan agar siswa tetap melatih kebiasaan membaca kritis. Tidak semua informasi singkat di internet terjamin akurasinya. Oleh karena itu, siswa dibiasakan memeriksa nama penulis, tahun terbit, dan sumber resmi sebelum mengutip sebuah bacaan untuk tugas sekolah.</p>",
+      "pertanyaan": "Makna tersirat dari peringatan guru bahasa pada paragraf kedua adalah ...",
+      "opsi": [
+        "Buku cetak lebih mahal daripada buku digital",
+        "Siswa dilarang menggunakan tablet di perpustakaan",
+        "Kemudahan akses internet harus diimbangi kemampuan memilah sumber tepercaya",
+        "Semua bacaan di internet pasti berisi kebohongan"
+      ],
+      "kunci": "C",
+      "pembahasan": "Guru menekankan pentingnya verifikasi sumber agar informasi yang dikutip akurat."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1: Sepatu Baru untuk Ibu</div><p>Setiap pagi, Raka selalu memperhatikan sol sepatu ibunya yang mulai menipis. Ibu tetap tersenyum saat berangkat bekerja ke pasar sejak pukul lima subuh, tak pernah mengeluh meski kakinya kerap pegal. Sejak masuk kelas sembilan, Raka diam-diam menyisihkan separuh uang jajannya di dalam kaleng bekas biskuit.</p><p>Enam bulan berlalu, tepat di hari ulang tahun ibu, kaleng itu terasa berat. Raka menukarkannya dengan sepasang sepatu kerja yang empuk dan berwarna biru gelap—warna kesukaan ibunya. Saat kotak itu dibuka, mata ibu berkaca-kaca. \"Raka, uang sebesar ini seharusnya kamu tabung untuk keperluan sekolah,\" bisik ibu lirih. Raka hanya memeluk bahu ibunya erat, \"Sepatu ibu yang nyaman adalah doa agar langkah ibu selalu ringan.\"</p>",
+      "pertanyaan": "Di mana Raka menyimpan uang tabungan yang ia sisihkan setiap hari?",
+      "opsi": [
+        "Di dalam celengan tanah liat",
+        "Di dalam kaleng bekas biskuit",
+        "Di bawah kasur kamarnya",
+        "Di dalam tas sekolah lamanya"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tersurat pada akhir paragraf 1: di dalam kaleng bekas biskuit."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1: Sepatu Baru untuk Ibu</div><p>Setiap pagi, Raka selalu memperhatikan sol sepatu ibunya yang mulai menipis. Ibu tetap tersenyum saat berangkat bekerja ke pasar sejak pukul lima subuh, tak pernah mengeluh meski kakinya kerap pegal. Sejak masuk kelas sembilan, Raka diam-diam menyisihkan separuh uang jajannya di dalam kaleng bekas biskuit.</p><p>Enam bulan berlalu, tepat di hari ulang tahun ibu, kaleng itu terasa berat. Raka menukarkannya dengan sepasang sepatu kerja yang empuk dan berwarna biru gelap—warna kesukaan ibunya. Saat kotak itu dibuka, mata ibu berkaca-kaca. \"Raka, uang sebesar ini seharusnya kamu tabung untuk keperluan sekolah,\" bisik ibu lirih. Raka hanya memeluk bahu ibunya erat, \"Sepatu ibu yang nyaman adalah doa agar langkah ibu selalu ringan.\"</p>",
+      "pertanyaan": "Kapan Raka memberikan sepatu baru tersebut kepada ibunya?",
+      "opsi": [
+        "Saat kenaikan kelas sembilan",
+        "Saat awal tahun baru",
+        "Tepat di hari ulang tahun ibu",
+        "Saat ibu mulai libur bekerja"
+      ],
+      "kunci": "C",
+      "pembahasan": "Tersurat pada kalimat pertama paragraf 2: tepat di hari ulang tahun ibu."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1: Sepatu Baru untuk Ibu</div><p>Setiap pagi, Raka selalu memperhatikan sol sepatu ibunya yang mulai menipis. Ibu tetap tersenyum saat berangkat bekerja ke pasar sejak pukul lima subuh, tak pernah mengeluh meski kakinya kerap pegal. Sejak masuk kelas sembilan, Raka diam-diam menyisihkan separuh uang jajannya di dalam kaleng bekas biskuit.</p><p>Enam bulan berlalu, tepat di hari ulang tahun ibu, kaleng itu terasa berat. Raka menukarkannya dengan sepasang sepatu kerja yang empuk dan berwarna biru gelap—warna kesukaan ibunya. Saat kotak itu dibuka, mata ibu berkaca-kaca. \"Raka, uang sebesar ini seharusnya kamu tabung untuk keperluan sekolah,\" bisik ibu lirih. Raka hanya memeluk bahu ibunya erat, \"Sepatu ibu yang nyaman adalah doa agar langkah ibu selalu ringan.\"</p>",
+      "pertanyaan": "Berdasarkan cerita tersebut, sifat tokoh Raka yang paling menonjol adalah ...",
+      "opsi": [
+        "Boros dan mudah menyerah",
+        "Peduli, sabar, dan berbakti kepada orang tua",
+        "Pemalu dan suka menyendiri",
+        "Sombong terhadap teman-temannya"
+      ],
+      "kunci": "B",
+      "pembahasan": "Raka rela menyisihkan uang jajan selama 6 bulan demi kenyamanan kaki ibunya."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1: Sepatu Baru untuk Ibu</div><p>Setiap pagi, Raka selalu memperhatikan sol sepatu ibunya yang mulai menipis. Ibu tetap tersenyum saat berangkat bekerja ke pasar sejak pukul lima subuh, tak pernah mengeluh meski kakinya kerap pegal. Sejak masuk kelas sembilan, Raka diam-diam menyisihkan separuh uang jajannya di dalam kaleng bekas biskuit.</p><p>Enam bulan berlalu, tepat di hari ulang tahun ibu, kaleng itu terasa berat. Raka menukarkannya dengan sepasang sepatu kerja yang empuk dan berwarna biru gelap—warna kesukaan ibunya. Saat kotak itu dibuka, mata ibu berkaca-kaca. \"Raka, uang sebesar ini seharusnya kamu tabung untuk keperluan sekolah,\" bisik ibu lirih. Raka hanya memeluk bahu ibunya erat, \"Sepatu ibu yang nyaman adalah doa agar langkah ibu selalu ringan.\"</p>",
+      "pertanyaan": "Makna ungkapan <em>\"mata ibu berkaca-kaca\"</em> dalam cerita adalah ...",
+      "opsi": [
+        "Ibu merasa marah karena Raka membelikan barang mahal",
+        "Ibu merasa terharu dan hampir menangis karena bahagia",
+        "Ibu mengantuk karena bekerja sejak subuh",
+        "Ibu terkejut karena salah ukuran sepatu"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ungkapan berkaca-kaca menggambarkan rasa haru yang mendalam."
+    },
+    {
+      "no": 20,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 1: Sepatu Baru untuk Ibu</div><p>Setiap pagi, Raka selalu memperhatikan sol sepatu ibunya yang mulai menipis. Ibu tetap tersenyum saat berangkat bekerja ke pasar sejak pukul lima subuh, tak pernah mengeluh meski kakinya kerap pegal. Sejak masuk kelas sembilan, Raka diam-diam menyisihkan separuh uang jajannya di dalam kaleng bekas biskuit.</p><p>Enam bulan berlalu, tepat di hari ulang tahun ibu, kaleng itu terasa berat. Raka menukarkannya dengan sepasang sepatu kerja yang empuk dan berwarna biru gelap—warna kesukaan ibunya. Saat kotak itu dibuka, mata ibu berkaca-kaca. \"Raka, uang sebesar ini seharusnya kamu tabung untuk keperluan sekolah,\" bisik ibu lirih. Raka hanya memeluk bahu ibunya erat, \"Sepatu ibu yang nyaman adalah doa agar langkah ibu selalu ringan.\"</p>",
+      "pertanyaan": "Tentukan Benar atau Salah untuk setiap pernyataan mengenai teks sastra tersebut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Ibu Raka bekerja sejak pukul lima subuh di pasar.",
+        "Raka menabung selama satu tahun penuh sebelum membeli sepatu.",
+        "Nilai moral cerita adalah kepedulian anak terhadap pengorbanan orang tua."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Pukul lima subuh (Benar). Raka menabung enam bulan, bukan satu tahun (Salah). Nilai moral sesuai (Benar)."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 2: Puisi \"Kota Hujan di Sore Hari\"</div><p style='font-style:italic;line-height:1.7;'>Rintik perak mengetuk kaca jendela,<br/>membawa kabar tanah yang lama dahaga.<br/>Di sudut gang, lampu kuning mulai menyala,<br/>menyambut langkah pulang yang lelah bekerja.<br/><br/>Bau tanah basah menyelip di sela udara,<br/>menulis tenang di halaman senja.<br/>Segala bising teredam dalam irama,<br/>mengajak hati belajar sederhana.</p>",
+      "pertanyaan": "Suasana yang tergambar dalam puisi tersebut adalah ...",
+      "opsi": [
+        "Tegang dan menakutkan",
+        "Tenang, sejuk, dan damai",
+        "Ramai dan penuh sorak-sorai",
+        "Gelisah dan penuh kemarahan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Larik 'menulis tenang di halaman senja' dan 'segala bising teredam' membangun suasana tenang dan damai."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 2: Puisi \"Kota Hujan di Sore Hari\"</div><p style='font-style:italic;line-height:1.7;'>Rintik perak mengetuk kaca jendela,<br/>membawa kabar tanah yang lama dahaga.<br/>Di sudut gang, lampu kuning mulai menyala,<br/>menyambut langkah pulang yang lelah bekerja.<br/><br/>Bau tanah basah menyelip di sela udara,<br/>menulis tenang di halaman senja.<br/>Segala bising teredam dalam irama,<br/>mengajak hati belajar sederhana.</p>",
+      "pertanyaan": "Majas yang tampak pada larik <em>\"Rintik perak mengetuk kaca jendela\"</em> adalah ...",
+      "opsi": [
+        "Personifikasi",
+        "Hiperbola",
+        "Ironi",
+        "Simile"
+      ],
+      "kunci": "A",
+      "pembahasan": "Benda mati (rintik hujan) diberi sifat manusia (mengetuk kaca)."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 2: Puisi \"Kota Hujan di Sore Hari\"</div><p style='font-style:italic;line-height:1.7;'>Rintik perak mengetuk kaca jendela,<br/>membawa kabar tanah yang lama dahaga.<br/>Di sudut gang, lampu kuning mulai menyala,<br/>menyambut langkah pulang yang lelah bekerja.<br/><br/>Bau tanah basah menyelip di sela udara,<br/>menulis tenang di halaman senja.<br/>Segala bising teredam dalam irama,<br/>mengajak hati belajar sederhana.</p>",
+      "pertanyaan": "Larik manakah yang menggambarkan waktu terjadinya peristiwa dalam puisi?",
+      "opsi": [
+        "Rintik perak mengetuk kaca jendela",
+        "membawa kabar tanah yang lama dahaga",
+        "menulis tenang di halaman senja",
+        "mengajak hati belajar sederhana"
+      ],
+      "kunci": "C",
+      "pembahasan": "Kata 'senja' secara tersurat menunjukkan waktu sore menjelang malam."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 3: Lomba Cerdas Cermat</div><p>Layar timer menunjukkan tiga puluh detik tersisa. Jantung Nadia berdetak kencang karena skor timnya masih tertinggal lima poin dari tim lawan. Rekan setimnya, Dito, tampak panik dan hendak langsung menekan bel sebelum soal selesai dibacakan juri. Nadia segera menahan pergelangan tangan Dito dengan tenang.</p><p>\"Tunggu kalimat terakhirnya, Dit. Jangan terburu-buru,\" bisik Nadia. Benar saja, kalimat terakhir soal itu membalikkan syarat jawaban yang diminta. Tim mereka berhasil menjawab tepat pada detik kelima dan memenangkan babak final dengan selisih lima poin. Di belakang panggung, Dito mengakui bahwa ketenangan Nadia menyelamatkan tim.</p>",
+      "pertanyaan": "Berapa sisa waktu pada layar timer saat Dito tampak panik?",
+      "opsi": [
+        "Lima detik",
+        "Dua puluh detik",
+        "Tiga puluh detik",
+        "Satu menit"
+      ],
+      "kunci": "C",
+      "pembahasan": "Tersurat pada kalimat pertama: layar timer menunjukkan tiga puluh detik tersisa."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 3: Lomba Cerdas Cermat</div><p>Layar timer menunjukkan tiga puluh detik tersisa. Jantung Nadia berdetak kencang karena skor timnya masih tertinggal lima poin dari tim lawan. Rekan setimnya, Dito, tampak panik dan hendak langsung menekan bel sebelum soal selesai dibacakan juri. Nadia segera menahan pergelangan tangan Dito dengan tenang.</p><p>\"Tunggu kalimat terakhirnya, Dit. Jangan terburu-buru,\" bisik Nadia. Benar saja, kalimat terakhir soal itu membalikkan syarat jawaban yang diminta. Tim mereka berhasil menjawab tepat pada detik kelima dan memenangkan babak final dengan selisih lima poin. Di belakang panggung, Dito mengakui bahwa ketenangan Nadia menyelamatkan tim.</p>",
+      "pertanyaan": "Konflik utama yang terjadi dalam kutipan cerita tersebut adalah ...",
+      "opsi": [
+        "Nadia tidak mau ikut lomba cerdas cermat",
+        "Juri salah membacakan pertanyaan final",
+        "Ketegangan karena skor tertinggal sehingga Dito hampir terburu-buru menekan bel",
+        "Lampu ruangan tiba-tiba padam saat babak final"
+      ],
+      "kunci": "C",
+      "pembahasan": "Ketegangan muncul saat Dito panik tertinggal 5 poin dan hendak menekan bel terlalu cepat."
+    },
+    {
+      "no": 26,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 3: Lomba Cerdas Cermat</div><p>Layar timer menunjukkan tiga puluh detik tersisa. Jantung Nadia berdetak kencang karena skor timnya masih tertinggal lima poin dari tim lawan. Rekan setimnya, Dito, tampak panik dan hendak langsung menekan bel sebelum soal selesai dibacakan juri. Nadia segera menahan pergelangan tangan Dito dengan tenang.</p><p>\"Tunggu kalimat terakhirnya, Dit. Jangan terburu-buru,\" bisik Nadia. Benar saja, kalimat terakhir soal itu membalikkan syarat jawaban yang diminta. Tim mereka berhasil menjawab tepat pada detik kelima dan memenangkan babak final dengan selisih lima poin. Di belakang panggung, Dito mengakui bahwa ketenangan Nadia menyelamatkan tim.</p>",
+      "pertanyaan": "Tentukan Benar atau Salah berdasarkan peristiwa pada cerita!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Tim Nadia sempat tertinggal lima poin dari tim lawan.",
+        "Kalimat terakhir soal ternyata tidak penting untuk didengarkan.",
+        "Dito menyadari bahwa ketenangan Nadia membantu kemenangan tim."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Tertinggal 5 poin (Benar). Kalimat terakhir justru membalikkan syarat jawaban (Salah). Dito mengakuinya di akhir cerita (Benar)."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks Sastra 3: Lomba Cerdas Cermat</div><p>Layar timer menunjukkan tiga puluh detik tersisa. Jantung Nadia berdetak kencang karena skor timnya masih tertinggal lima poin dari tim lawan. Rekan setimnya, Dito, tampak panik dan hendak langsung menekan bel sebelum soal selesai dibacakan juri. Nadia segera menahan pergelangan tangan Dito dengan tenang.</p><p>\"Tunggu kalimat terakhirnya, Dit. Jangan terburu-buru,\" bisik Nadia. Benar saja, kalimat terakhir soal itu membalikkan syarat jawaban yang diminta. Tim mereka berhasil menjawab tepat pada detik kelima dan memenangkan babak final dengan selisih lima poin. Di belakang panggung, Dito mengakui bahwa ketenangan Nadia menyelamatkan tim.</p>",
+      "pertanyaan": "Jika kamu berada di posisi Dito saat situasi mendesak, sikap paling bijak yang sebaiknya dilakukan adalah ...",
+      "opsi": [
+        "Menekan bel secepat mungkin sebelum juri selesai membaca",
+        "Tetap tenang, menyimak soal hingga tuntas, dan berdiskusi singkat dengan rekan tim",
+        "Menyalahkan panitia karena waktu terlalu singkat",
+        "Menyerahkan seluruh keputusan kepada penonton"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tetap tenang dan menyimak hingga tuntas mencegah kesalahan akibat terburu-buru."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 4 (Perbandingan Dua Teks)</div><p><strong>Teks A:</strong> Energi surya merupakan sumber energi terbarukan yang ramah lingkungan karena tidak menghasilkan emisi gas buang saat diubah menjadi listrik. Pemasangan panel surya di atap rumah cocok untuk wilayah beriklim tropis seperti Indonesia yang menerima sinar matahari sepanjang tahun.</p><p><strong>Teks B:</strong> Meskipun biaya awal pemasangan panel surya masih relatif tinggi bagi sebagian rumah tangga, teknologi ini dapat menekan tagihan listrik bulanan dalam jangka panjang. Perawatan rutin seperti membersihkan debu di permukaan panel perlu dilakukan agar penyerapan cahaya tetap optimal.</p>",
+      "pertanyaan": "Perbedaan fokus pembahasan antara Teks A dan Teks B adalah ...",
+      "opsi": [
+        "Teks A membahas keunggulan lingkungan energi surya, sedangkan Teks B membahas biaya awal, manfaat jangka panjang, dan perawatannya",
+        "Teks A menolak penggunaan panel surya, sedangkan Teks B mendukung penuh",
+        "Teks A membahas energi angin, sedangkan Teks B membahas energi air",
+        "Teks A dan Teks B hanya membahas cara membersihkan kaca jendela"
+      ],
+      "kunci": "A",
+      "pembahasan": "Teks A fokus pada sisi ramah lingkungan dan iklim tropis; Teks B fokus pada biaya, penghematan jangka panjang, dan perawatan."
+    },
+    {
+      "no": 29,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 4 (Perbandingan Dua Teks)</div><p><strong>Teks A:</strong> Energi surya merupakan sumber energi terbarukan yang ramah lingkungan karena tidak menghasilkan emisi gas buang saat diubah menjadi listrik. Pemasangan panel surya di atap rumah cocok untuk wilayah beriklim tropis seperti Indonesia yang menerima sinar matahari sepanjang tahun.</p><p><strong>Teks B:</strong> Meskipun biaya awal pemasangan panel surya masih relatif tinggi bagi sebagian rumah tangga, teknologi ini dapat menekan tagihan listrik bulanan dalam jangka panjang. Perawatan rutin seperti membersihkan debu di permukaan panel perlu dilakukan agar penyerapan cahaya tetap optimal.</p>",
+      "pertanyaan": "Pilih <strong>semua</strong> informasi yang tersurat dalam gabungan Teks A dan Teks B!",
+      "opsi": [
+        "Energi surya tidak menghasilkan emisi gas buang saat diubah menjadi listrik.",
+        "Biaya awal pemasangan panel surya masih relatif tinggi bagi sebagian rumah tangga.",
+        "Panel surya tidak memerlukan perawatan apa pun selamanya.",
+        "Membersihkan debu di permukaan panel membantu penyerapan cahaya tetap optimal."
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Pernyataan 1, 2, dan 4 tersurat langsung di Teks A dan B; perawatan rutin justru diperlukan (pernyataan 3 salah)."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks Informasi 4 (Perbandingan Dua Teks)</div><p><strong>Teks A:</strong> Energi surya merupakan sumber energi terbarukan yang ramah lingkungan karena tidak menghasilkan emisi gas buang saat diubah menjadi listrik. Pemasangan panel surya di atap rumah cocok untuk wilayah beriklim tropis seperti Indonesia yang menerima sinar matahari sepanjang tahun.</p><p><strong>Teks B:</strong> Meskipun biaya awal pemasangan panel surya masih relatif tinggi bagi sebagian rumah tangga, teknologi ini dapat menekan tagihan listrik bulanan dalam jangka panjang. Perawatan rutin seperti membersihkan debu di permukaan panel perlu dilakukan agar penyerapan cahaya tetap optimal.</p>",
+      "pertanyaan": "Tentukan Benar atau Salah mengenai hubungan antara Teks A dan Teks B!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Kedua teks membahas topik yang sama, yaitu energi/panel surya.",
+        "Teks A dan Teks B saling bertentangan sehingga tidak dapat dipadukan.",
+        "Gabungan kedua teks memberi informasi yang lebih seimbang bagi pembaca."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Topik sama (Benar). Keduanya saling melengkapi, bukan bertentangan (Salah). Gabungan lebih seimbang (Benar)."
+    }
+  ]
+}
