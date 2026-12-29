@@ -1,0 +1,517 @@
+{
+  "id": "osn1_matematika",
+  "judul": "Penjaringan OSN 1 — Matematika SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Keterbagian 11",
+      "level": "L3",
+      "stimulus": "Bilangan lima angka $52B46$ habis dibagi $11$.",
+      "pertanyaan": "Nilai angka $B$ yang memenuhi adalah ...",
+      "opsi": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "kunci": "C",
+      "pembahasan": "Syarat habis dibagi 11: $(5+B+6) - (2+4) = B + 5$ harus kelipatan 11, sehingga $B = 6$."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Angka Satuan",
+      "level": "L3",
+      "stimulus": "Perhatikan pola angka satuan dari $7^n$.",
+      "pertanyaan": "Angka satuan dari $7^{2025}$ adalah ...",
+      "opsi": [
+        "1",
+        "3",
+        "7",
+        "9"
+      ],
+      "kunci": "C",
+      "pembahasan": "Siklus satuan $7^n$: $7,9,3,1$ (periode 4). $2025 \\bmod 4 = 1 \\Rightarrow$ satuan ke-1 yaitu 7."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — KPK & Kalender",
+      "level": "L2",
+      "stimulus": "Tiga bel berbunyi masing-masing setiap 6, 8, dan 12 menit sekali. Jika ketiganya berbunyi bersama pukul 07.00.",
+      "pertanyaan": "Pukul berapa ketiganya berbunyi bersama lagi?",
+      "opsi": [
+        "07.18",
+        "07.24",
+        "07.36",
+        "07.48"
+      ],
+      "kunci": "B",
+      "pembahasan": "$\\text{KPK}(6,8,12) = 24$ menit. Maka bersama lagi pukul 07.24."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Faktorisasi Prima",
+      "level": "L2",
+      "stimulus": "Bilangan asli $N = 120$.",
+      "pertanyaan": "Banyak seluruh faktor positif dari $120$ adalah ...",
+      "opsi": [
+        "12",
+        "14",
+        "16",
+        "18"
+      ],
+      "kunci": "C",
+      "pembahasan": "$120 = 2^3 \\times 3^1 \\times 5^1$. Banyak faktor $= (3+1)(1+1)(1+1) = 16$."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Bilangan Prima",
+      "level": "L2",
+      "stimulus": "Dua bilangan prima $p$ dan $q$ memenuhi $p + q = 25$.",
+      "pertanyaan": "Nilai dari $p \\times q$ adalah ...",
+      "opsi": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "kunci": "A",
+      "pembahasan": "Agar jumlah dua prima ganjil (25), salah satunya harus 2: $p=2, q=23$. Jadi $p \\times q = 46$."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Bilangan — Basis Bilangan",
+      "level": "L2",
+      "stimulus": "Bilangan desimal $29$ diubah menjadi basis biner (basis 2).",
+      "pertanyaan": "Bentuk binernya adalah ...",
+      "opsi": [
+        "$11011_2$",
+        "$11101_2$",
+        "$10111_2$",
+        "$11110_2$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$29 = 16 + 8 + 4 + 1 = 11101_2$."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Pemfaktoran",
+      "level": "L2",
+      "stimulus": "Hitung nilai $103^2 - 97^2$ tanpa mengkuadratkan secara manual.",
+      "pertanyaan": "Hasilnya adalah ...",
+      "opsi": [
+        "1.000",
+        "1.100",
+        "1.200",
+        "1.400"
+      ],
+      "kunci": "C",
+      "pembahasan": "$a^2-b^2=(a-b)(a+b)=(103-97)(103+97)=6\\times200=1.200$."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Sistem 3 Variabel",
+      "level": "L3",
+      "stimulus": "Diketahui $x + y = 10$, $y + z = 14$, dan $x + z = 12$.",
+      "pertanyaan": "Nilai dari $x + y + z$ adalah ...",
+      "opsi": [
+        "16",
+        "18",
+        "20",
+        "24"
+      ],
+      "kunci": "B",
+      "pembahasan": "Jumlahkan ketiganya: $2(x+y+z) = 36 \\Rightarrow x+y+z = 18$."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Deret Bilangan Ganjil",
+      "level": "L2",
+      "stimulus": "Hitung jumlah $1 + 3 + 5 + \\dots + 39$.",
+      "pertanyaan": "Hasil penjumlahan 20 bilangan ganjil pertama tersebut adalah ...",
+      "opsi": [
+        "360",
+        "380",
+        "400",
+        "420"
+      ],
+      "kunci": "C",
+      "pembahasan": "Jumlah $n$ bilangan ganjil pertama adalah $n^2 = 20^2 = 400$."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Fungsi",
+      "level": "L2",
+      "stimulus": "Diketahui $f(x) = ax + b$, dengan $f(1) = 5$ dan $f(3) = 11$.",
+      "pertanyaan": "Nilai dari $f(5)$ adalah ...",
+      "opsi": [
+        "15",
+        "17",
+        "19",
+        "21"
+      ],
+      "kunci": "B",
+      "pembahasan": "$2a = 6 \\Rightarrow a = 3, b = 2$. Jadi $f(5) = 3(5)+2 = 17$."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Pertidaksamaan",
+      "level": "L2",
+      "stimulus": "Banyak bilangan bulat $x$ yang memenuhi $-3 \\le 2x - 1 < 7$.",
+      "pertanyaan": "Banyak nilai bulat $x$ tersebut adalah ...",
+      "opsi": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "kunci": "C",
+      "pembahasan": "$-2 \\le 2x < 8 \\Rightarrow -1 \\le x < 4$. Nilai bulat: $-1,0,1,2,3$ (5 nilai)."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Aljabar — Rasio Usia",
+      "level": "L2",
+      "stimulus": "Selisih usia ayah dan anak adalah 24 tahun. Lima tahun lagi usia ayah 3 kali usia anak.",
+      "pertanyaan": "Usia anak sekarang adalah ...",
+      "opsi": [
+        "5 tahun",
+        "7 tahun",
+        "9 tahun",
+        "12 tahun"
+      ],
+      "kunci": "B",
+      "pembahasan": "Saat usia ayah $3k$ dan anak $k$: $2k=24 \\Rightarrow k=12$ (5 thn lagi). Sekarang $12-5=7$ tahun."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Jumlah Sudut Poligon",
+      "level": "L2",
+      "stimulus": "Sebuah segi-6 (heksagon) memiliki jumlah sudut dalam tertentu.",
+      "pertanyaan": "Total besar seluruh sudut dalam segi-6 adalah ...",
+      "opsi": [
+        "$540^{\\circ}$",
+        "$600^{\\circ}$",
+        "$720^{\\circ}$",
+        "$900^{\\circ}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$(n-2)\\times180^{\\circ} = 4\\times180^{\\circ} = 720^{\\circ}$."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Diagonal Persegi Panjang",
+      "level": "L2",
+      "stimulus": "Sebuah persegi panjang memiliki lebar $9\\text{ cm}$ dan diagonal $15\\text{ cm}$.",
+      "pertanyaan": "Luas persegi panjang tersebut adalah ...",
+      "opsi": [
+        "$90\\text{ cm}^2$",
+        "$108\\text{ cm}^2$",
+        "$120\\text{ cm}^2$",
+        "$135\\text{ cm}^2$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Panjang $= \\sqrt{15^2 - 9^2} = 12\\text{ cm}$. Luas $= 12 \\times 9 = 108\\text{ cm}^2$."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Lingkaran Dalam Persegi",
+      "level": "L3",
+      "stimulus": "Sebuah lingkaran tepat berada di dalam persegi bersisi $14\\text{ cm}$ (menyinggung keempat sisi persegi). Gunakan $\\pi = \\frac{22}{7}$.",
+      "pertanyaan": "Luas daerah persegi di luar lingkaran adalah ...",
+      "opsi": [
+        "$42\\text{ cm}^2$",
+        "$49\\text{ cm}^2$",
+        "$56\\text{ cm}^2$",
+        "$64\\text{ cm}^2$"
+      ],
+      "kunci": "A",
+      "pembahasan": "$L_{\\text{persegi}} = 196$, $L_{\\text{lingk}} = \\frac{22}{7}\\times7^2 = 154$. Selisih $= 196-154 = 42\\text{ cm}^2$."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Kesebangunan Segitiga",
+      "level": "L2",
+      "stimulus": "Dua segitiga sebangun memiliki perbandingan panjang alas $3 : 4$.",
+      "pertanyaan": "Jika luas segitiga kecil adalah $27\\text{ cm}^2$, luas segitiga besar adalah ...",
+      "opsi": [
+        "$36\\text{ cm}^2$",
+        "$42\\text{ cm}^2$",
+        "$48\\text{ cm}^2$",
+        "$54\\text{ cm}^2$"
+      ],
+      "kunci": "C",
+      "pembahasan": "Perbandingan luas $= 3^2 : 4^2 = 9 : 16$. Luas besar $= (16/9)\\times27 = 48\\text{ cm}^2$."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Luas Permukaan Kubus",
+      "level": "L2",
+      "stimulus": "Volume sebuah kubus adalah $343\\text{ cm}^3$.",
+      "pertanyaan": "Luas seluruh permukaan kubus tersebut adalah ...",
+      "opsi": [
+        "$196\\text{ cm}^2$",
+        "$245\\text{ cm}^2$",
+        "$294\\text{ cm}^2$",
+        "$343\\text{ cm}^2$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$s = \\sqrt[3]{343} = 7\\text{ cm}$. Luas permukaan $= 6 \\times 7^2 = 294\\text{ cm}^2$."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geometri — Titik Tengah",
+      "level": "L1",
+      "stimulus": "Diketahui titik $A(2, -4)$ dan $B(8, 6)$ pada bidang Kartesius.",
+      "pertanyaan": "Koordinat titik tengah ruas garis $AB$ adalah ...",
+      "opsi": [
+        "$(5, 1)$",
+        "$(4, 1)$",
+        "$(5, 2)$",
+        "$(6, 1)$"
+      ],
+      "kunci": "A",
+      "pembahasan": "$M = ((2+8)/2,\\; (-4+6)/2) = (5, 1)$."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Statistika — Rata-rata Gabungan",
+      "level": "L2",
+      "stimulus": "Rata-rata nilai 10 siswa adalah 72 dan rata-rata nilai 5 siswa lainnya adalah 84.",
+      "pertanyaan": "Rata-rata nilai ke-15 siswa tersebut adalah ...",
+      "opsi": [
+        "75",
+        "76",
+        "78",
+        "80"
+      ],
+      "kunci": "B",
+      "pembahasan": "$(10\\times72 + 5\\times84)/15 = (720 + 420)/15 = 1140/15 = 76$."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Statistika — Jangkauan",
+      "level": "L1",
+      "stimulus": "Data tinggi badan: $152, 160, 148, 171, 155, 163$.",
+      "pertanyaan": "Jangkauan (range) dari data tersebut adalah ...",
+      "opsi": [
+        "18",
+        "21",
+        "23",
+        "25"
+      ],
+      "kunci": "C",
+      "pembahasan": "Range $= 171 - 148 = 23$."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Statistika — Modus & Median",
+      "level": "L2",
+      "stimulus": "Data: $4, 6, 6, 7, 8, 9, 9, 9$.",
+      "pertanyaan": "Selisih antara modus dan median data tersebut adalah ...",
+      "opsi": [
+        "1",
+        "1,5",
+        "2",
+        "2,5"
+      ],
+      "kunci": "B",
+      "pembahasan": "Modus $= 9$. Median $= (7+8)/2 = 7,5$. Selisih $= 9 - 7,5 = 1,5$."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengukuran — Kecepatan & Berpapasan",
+      "level": "L3",
+      "stimulus": "Kota P dan Q berjarak $180\\text{ km}$. Andi berangkat dari P pukul 08.00 ($40\\text{ km/jam}$) dan Budi dari Q pukul 08.00 ($50\\text{ km/jam}$) saling mendekat.",
+      "pertanyaan": "Pukul berapa keduanya berpapasan?",
+      "opsi": [
+        "09.30",
+        "10.00",
+        "10.30",
+        "11.00"
+      ],
+      "kunci": "B",
+      "pembahasan": "Waktu $= 180/(40+50) = 2$ jam. Berpapasan pukul $08.00 + 2 = 10.00$."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengukuran — Konversi Waktu",
+      "level": "L1",
+      "stimulus": "Sebuah kereta menempuh perjalanan selama $2\\text{ jam } 45\\text{ menit}$.",
+      "pertanyaan": "Lama perjalanan dalam satuan detik adalah ...",
+      "opsi": [
+        "$8.100\\text{ s}$",
+        "$9.000\\text{ s}$",
+        "$9.900\\text{ s}$",
+        "$10.800\\text{ s}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$165\\text{ menit} \\times 60 = 9.900\\text{ s}$."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Statistika — Persentase Diagram",
+      "level": "L2",
+      "stimulus": "Dari 80 siswa, $35\\%$ memilih ekskul Basket, $25\\%$ Pramuka, dan sisanya Futsal.",
+      "pertanyaan": "Banyak siswa yang memilih ekskul Futsal adalah ...",
+      "opsi": [
+        "24 siswa",
+        "28 siswa",
+        "32 siswa",
+        "36 siswa"
+      ],
+      "kunci": "C",
+      "pembahasan": "Persentase Futsal $= 100\\% - 60\\% = 40\\%$. Banyak $= 40\\% \\times 80 = 32$ siswa."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kombinatorik — Bilangan 3 Angka",
+      "level": "L2",
+      "stimulus": "Dari angka $1, 2, 3, 4, 5$ akan disusun bilangan 3 angka berbeda.",
+      "pertanyaan": "Banyak bilangan berbeda yang dapat dibentuk adalah ...",
+      "opsi": [
+        "40",
+        "60",
+        "80",
+        "125"
+      ],
+      "kunci": "B",
+      "pembahasan": "$5 \\times 4 \\times 3 = 60$ bilangan."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kombinatorik — Pemilihan Pengurus",
+      "level": "L2",
+      "stimulus": "Dari 6 calon siswa akan dipilih 1 ketua dan 1 sekretaris.",
+      "pertanyaan": "Banyak susunan pengurus yang mungkin adalah ...",
+      "opsi": [
+        "15",
+        "24",
+        "30",
+        "36"
+      ],
+      "kunci": "C",
+      "pembahasan": "Permutasi $P(6,2) = 6 \\times 5 = 30$ susunan."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kombinatorik — Kombinasi",
+      "level": "L2",
+      "stimulus": "Dari 7 siswa akan dipilih 2 wakil untuk mengikuti lomba cerdas cermat.",
+      "pertanyaan": "Banyak cara memilih 2 wakil tersebut adalah ...",
+      "opsi": [
+        "14",
+        "21",
+        "28",
+        "42"
+      ],
+      "kunci": "B",
+      "pembahasan": "$C(7,2) = (7\\times6)/2 = 21$ cara."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kombinatorik — Diagonal Poligon",
+      "level": "L3",
+      "stimulus": "Sebuah segi-8 beraturan (oktagon).",
+      "pertanyaan": "Banyak seluruh diagonal yang dapat ditarik dari titik-titik sudutnya adalah ...",
+      "opsi": [
+        "16",
+        "20",
+        "24",
+        "28"
+      ],
+      "kunci": "B",
+      "pembahasan": "$\\frac{n(n-3)}{2} = \\frac{8 \\times 5}{2} = 20$ diagonal."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Peluang — Kartu/Nomor",
+      "level": "L2",
+      "stimulus": "Dari 20 kartu bernomor 1 sampai 20 diambil satu kartu secara acak.",
+      "pertanyaan": "Peluang terambil kartu bernomor kelipatan 4 adalah ...",
+      "opsi": [
+        "$\\frac{1}{5}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{3}{10}$",
+        "$\\frac{2}{5}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kelipatan 4: 4, 8, 12, 16, 20 (5 kartu). Peluang $= 5/20 = 1/4$."
+    },
+    {
+      "no": 30,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Peluang — Dua Dadu",
+      "level": "L2",
+      "stimulus": "Dua dadu bersisi 6 dilempar sekali bersamaan.",
+      "pertanyaan": "Peluang muncul mata dadu <strong>kembar</strong> adalah ...",
+      "opsi": [
+        "$\\frac{1}{12}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{1}{3}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Mata kembar: (1,1)...(6,6) = 6 dari 36 = $1/6$."
+    }
+  ]
+}

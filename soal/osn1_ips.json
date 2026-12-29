@@ -1,0 +1,515 @@
+{
+  "id": "osn1_ips",
+  "judul": "Penjaringan OSN 1 — IPS SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Letak Geografis",
+      "level": "L1",
+      "stimulus": "Indonesia terletak di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik.",
+      "pertanyaan": "Keuntungan strategis utama posisi silang tersebut adalah ...",
+      "opsi": [
+        "Menjadi jalur lalu lintas perdagangan dan pelayaran internasional",
+        "Tidak pernah mengalami hujan",
+        "Seluruh pulau terhubung daratan",
+        "Suhu udara selalu di bawah $0^{\\circ}\\text{C}$"
+      ],
+      "kunci": "A",
+      "pembahasan": "Posisi silang menjadikan Indonesia simpul perdagangan dunia."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Angin Muson",
+      "level": "L2",
+      "stimulus": "Pada bulan Oktober hingga April, angin muson bertiup dari Benua Asia menuju Australia melalui Samudra Hindia.",
+      "pertanyaan": "Musim yang umumnya terjadi di sebagian besar wilayah Indonesia adalah ...",
+      "opsi": [
+        "Musim kemarau",
+        "Musim hujan",
+        "Musim salju",
+        "Musim gugur"
+      ],
+      "kunci": "B",
+      "pembahasan": "Angin muson barat membawa banyak uap air sehingga memicu musim hujan."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Garis Kontur",
+      "level": "L2",
+      "stimulus": "Pada peta topografi, garis kontur di suatu sisi lereng tampak sangat rapat.",
+      "pertanyaan": "Kondisi fisik bentang alam yang digambarkan adalah ...",
+      "opsi": [
+        "Dataran sangat landai",
+        "Lereng sangat terjal / curam",
+        "Danau luas",
+        "Rawa pesisir"
+      ],
+      "kunci": "B",
+      "pembahasan": "Semakin rapat garis kontur, semakin curam kemiringan lerengnya."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Tenaga Endogen",
+      "level": "L1",
+      "stimulus": "Tenaga geologi yang berasal dari dalam Bumi dan membentuk pegunungan lipatan atau gunung api.",
+      "pertanyaan": "Tenaga tersebut dinamakan ...",
+      "opsi": [
+        "Tenaga eksogen",
+        "Tenaga endogen",
+        "Erosi",
+        "Pelapukan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Endogen berasal dari dalam Bumi (tektonisme, vulkanisme, seisme)."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Flora & Fauna Indonesia",
+      "level": "L2",
+      "stimulus": "Garis Weber dan Garis Wallace membagi persebaran fauna Indonesia menjadi tiga zona utama.",
+      "pertanyaan": "Hewan endemik khas zona <strong>peralihan (Wallacea)</strong> adalah ...",
+      "opsi": [
+        "Orangutan dan harimau sumatra",
+        "Komodo dan anoa",
+        "Cenderawasih dan kanguru pohon",
+        "Gajah dan badak bercula satu"
+      ],
+      "kunci": "B",
+      "pembahasan": "Komodo, anoa, babirusa, dan maleo merupakan fauna khas peralihan."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Negara ASEAN",
+      "level": "L1",
+      "stimulus": "Negara di Asia Tenggara yang terkenal sebagai pusat perdagangan maritim, jasa keuangan, dan tidak memiliki tambang besar.",
+      "pertanyaan": "Negara yang dimaksud adalah ...",
+      "opsi": [
+        "Singapura",
+        "Brunei Darussalam",
+        "Myanmar",
+        "Laos"
+      ],
+      "kunci": "A",
+      "pembahasan": "Singapura unggul di sektor perdagangan transit dan jasa keuangan."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Bonus Demografi",
+      "level": "L2",
+      "stimulus": "Indonesia diproyeksikan mengalami periode ketika jumlah penduduk usia produktif (15–64 tahun) jauh lebih besar daripada usia nonproduktif.",
+      "pertanyaan": "Fenomena kependudukan tersebut dikenal sebagai ...",
+      "opsi": [
+        "Ledakan urbanisasi",
+        "Bonus demografi",
+        "Transmigrasi",
+        "Depopulasi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Dominasi usia produktif menekan angka ketergantungan (bonus demografi)."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Geografi — Daur Air",
+      "level": "L1",
+      "stimulus": "Proses penguapan air dari permukaan tumbuhan melalui daun ke atmosfer.",
+      "pertanyaan": "Tahapan siklus hidrologi tersebut adalah ...",
+      "opsi": [
+        "Infiltrasi",
+        "Transpirasi",
+        "Kondensasi",
+        "Presipitasi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Penguapan air dari tumbuhan disebut transpirasi."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Faktor Interaksi Sosial",
+      "level": "L2",
+      "stimulus": "Seorang siswa SMP meniru gaya bicara dan cara berpakaian tokoh ilmuwan idolanya agar lebih semangat belajar.",
+      "pertanyaan": "Faktor pendorong interaksi sosial yang tampak adalah ...",
+      "opsi": [
+        "Imitasi",
+        "Konflik",
+        "Kontravensi",
+        "Akomodasi"
+      ],
+      "kunci": "A",
+      "pembahasan": "Imitasi adalah tindakan meniru sikap/penampilan orang lain."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Sosialisasi",
+      "level": "L1",
+      "stimulus": "Proses penanaman nilai dan norma sosial melalui lingkungan sekolah, organisasi OSIS, dan ekskul.",
+      "pertanyaan": "Jenis sosialisasi ini termasuk sosialisasi ...",
+      "opsi": [
+        "Primer",
+        "Sekunder",
+        "Koersif",
+        "Asobiatif"
+      ],
+      "kunci": "B",
+      "pembahasan": "Di luar keluarga (sekolah/teman/organisasi) disebut sosialisasi sekunder."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Stratifikasi Sosial",
+      "level": "L2",
+      "stimulus": "Pelapisan sosial masyarakat modern yang memungkinkan seseorang naik jabatan melalui pendidikan dan prestasi kerja.",
+      "pertanyaan": "Sifat stratifikasi sosial tersebut adalah ...",
+      "opsi": [
+        "Tertutup (kasta)",
+        "Terbuka",
+        "Campuran",
+        "Statis"
+      ],
+      "kunci": "B",
+      "pembahasan": "Stratifikasi terbuka memberi ruang mobilitas sosial vertikal berdasarkan usaha."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Lembaga Ekonomi & Pendidikan",
+      "level": "L1",
+      "stimulus": "Lembaga sosial yang berfungsi mewariskan ilmu pengetahuan, keterampilan, dan nilai kebangsaan secara terstruktur.",
+      "pertanyaan": "Lembaga tersebut adalah ...",
+      "opsi": [
+        "Lembaga hukum",
+        "Lembaga pendidikan",
+        "Lembaga keluarga",
+        "Lembaga politik"
+      ],
+      "kunci": "B",
+      "pembahasan": "Fungsi manifest pendidikan adalah transfer ilmu dan pembentukan karakter."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Asimilasi",
+      "level": "L2",
+      "stimulus": "Percampuran dua kebudayaan secara intensif dalam waktu lama hingga membentuk kebudayaan baru dan menghilangkan batas budaya asli.",
+      "pertanyaan": "Proses tersebut dinamakan ...",
+      "opsi": [
+        "Asimilasi",
+        "Segregasi",
+        "Kompetisi",
+        "Diskriminasi"
+      ],
+      "kunci": "A",
+      "pembahasan": "Asimilasi meleburkan unsur dua budaya menjadi budaya baru."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Perubahan Sosial",
+      "level": "L2",
+      "stimulus": "Penggunaan pembayaran non-tunai (QRIS) yang semakin meluas di kantin dan toko modern.",
+      "pertanyaan": "Contoh tersebut termasuk perubahan sosial berdasarkan kecepatan yang bersifat ...",
+      "opsi": [
+        "Revolusi mendadak",
+        "Evolusi bertahap / modernisasi",
+        "Kemunduran (regress)",
+        "Penolakan total"
+      ],
+      "kunci": "B",
+      "pembahasan": "Adopsi QRIS merupakan bagian dari modernisasi teknologi secara bertahap."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sosiologi — Pengendalian Sosial",
+      "level": "L1",
+      "stimulus": "Nasihat guru BK sebelum siswa melakukan pelanggaran tata tertib sekolah bertujuan mencegah perilaku menyimpang.",
+      "pertanyaan": "Sifat pengendalian sosial tersebut adalah ...",
+      "opsi": [
+        "Represif",
+        "Preventif",
+        "Koersif",
+        "Arogansi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tindakan pencegahan sebelum terjadi pelanggaran disebut preventif."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Zaman Logam",
+      "level": "L1",
+      "stimulus": "Peninggalan kebudayaan Dongson berupa gendang perunggu besar yang digunakan dalam upacara keagamaan pada masa praaksara.",
+      "pertanyaan": "Benda tersebut dikenal sebagai ...",
+      "opsi": [
+        "Menhir",
+        "Nekara",
+        "Sarkofagus",
+        "Kapak perimbas"
+      ],
+      "kunci": "B",
+      "pembahasan": "Nekara adalah gendang perunggu besar masa perundagian."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Kerajaan Kutai",
+      "level": "L1",
+      "stimulus": "Tujuh buah tiang batu bertulis (Yupa) yang menggunakan huruf Pallawa dan bahasa Sanskerta.",
+      "pertanyaan": "Prasasti Yupa merupakan bukti sejarah dari kerajaan ...",
+      "opsi": [
+        "Kutai",
+        "Tarumanagara",
+        "Mataram Kuno",
+        "Majapahit"
+      ],
+      "kunci": "A",
+      "pembahasan": "Kerajaan Kutai di Kalimantan Timur adalah kerajaan Hindu tertua di Indonesia."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Majapahit",
+      "level": "L1",
+      "stimulus": "Patih Kerajaan Majapahit yang mengucapkan Sumpah Palapa untuk menyatukan wilayah Nusantara.",
+      "pertanyaan": "Tokoh yang dimaksud adalah ...",
+      "opsi": [
+        "Hayam Wuruk",
+        "Gajah Mada",
+        "Raden Wijaya",
+        "Ken Arok"
+      ],
+      "kunci": "B",
+      "pembahasan": "Mahapatih Gajah Mada mengucapkan Sumpah Palapa pada masa pemerintahan Tribhuwana Tunggadewi."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Jalur Masuknya Islam",
+      "level": "L2",
+      "stimulus": "Sunan Kalijaga berdakwah menyebarkan agama Islam di Jawa dengan memanfaatkan pertunjukan wayang kulit.",
+      "pertanyaan": "Saluran penyebaran Islam yang digunakan adalah ...",
+      "opsi": [
+        "Perdagangan",
+        "Kesenian dan budaya",
+        "Peperangan",
+        "Perkawinan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Wayang kulit dan tembang merupakan saluran seni budaya."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Perlawanan Daerah",
+      "level": "L1",
+      "stimulus": "Pemimpin perlawanan rakyat Maluku terhadap monopoli perdagangan VOC/Belanda pada tahun 1817.",
+      "pertanyaan": "Tokoh pahlawan nasional tersebut adalah ...",
+      "opsi": [
+        "Pangeran Diponegoro",
+        "Thomas Matulessy (Pattimura)",
+        "Teuku Umar",
+        "Sultan Hasanuddin"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kapitan Pattimura memimpin perlawanan di Saparua, Maluku tahun 1817."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Pergerakan Nasional",
+      "level": "L2",
+      "stimulus": "Tiga Serangkai (Douwes Dekker, Cipto Mangunkusumo, Suwardi Suryaningrat) mendirikan organisasi politik pertama di Hindia Belanda.",
+      "pertanyaan": "Organisasi tersebut adalah ...",
+      "opsi": [
+        "Budi Utomo",
+        "Sarekat Islam",
+        "Indische Partij",
+        "Muhammadiyah"
+      ],
+      "kunci": "C",
+      "pembahasan": "Indische Partij didirikan tahun 1912 oleh Tiga Serangkai."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — BPUPKI",
+      "level": "L1",
+      "stimulus": "Perumusan dasar negara Pancasila disampaikan pada sidang pertama BPUPKI tanggal 29 Mei – 1 Juni 1945.",
+      "pertanyaan": "Tokoh yang berpidato pada 1 Juni 1945 mengusulkan istilah Pancasila adalah ...",
+      "opsi": [
+        "Ir. Soekarno",
+        "Drs. Moh. Hatta",
+        "Mr. Soepomo",
+        "Mohammad Yamin"
+      ],
+      "kunci": "A",
+      "pembahasan": "Ir. Soekarno menyampaikan pidato lahirnya Pancasila pada 1 Juni 1945."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Sejarah — Konferensi Asia Afrika",
+      "level": "L1",
+      "stimulus": "Konferensi Asia Afrika (KAA) tahun 1955 yang melahirkan Dasasila Bandung diselenggarakan di ...",
+      "opsi": [
+        "Jakarta",
+        "Gedung Merdeka, Bandung",
+        "Yogyakarta",
+        "Surabaya"
+      ],
+      "kunci": "B",
+      "pembahasan": "KAA berlangsung 18–24 April 1955 di Gedung Merdeka, Bandung."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Jenis Kebutuhan",
+      "level": "L1",
+      "stimulus": "Makanan pokok, pakaian layak, dan tempat tinggal merupakan kebutuhan dasar agar manusia dapat bertahan hidup.",
+      "pertanyaan": "Menurut intensitasnya, kebutuhan tersebut digolongkan sebagai kebutuhan ...",
+      "opsi": [
+        "Primer",
+        "Sekunder",
+        "Tersier",
+        "Rohani"
+      ],
+      "kunci": "A",
+      "pembahasan": "Kebutuhan paling mendasar untuk hidup disebut kebutuhan primer."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Hukum Penawaran",
+      "level": "L2",
+      "stimulus": "Jika harga jual suatu komoditas di pasar meningkat (ceteris paribus).",
+      "pertanyaan": "Respon produsen terhadap jumlah barang yang ditawarkan adalah ...",
+      "opsi": [
+        "Jumlah barang ditawarkan meningkat",
+        "Jumlah barang ditawarkan menurun",
+        "Produksi langsung dihentikan",
+        "Tidak ada barang di pasar"
+      ],
+      "kunci": "A",
+      "pembahasan": "Hukum penawaran: harga naik ⇒ jumlah yang ditawarkan naik."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Harga Keseimbangan",
+      "level": "L2",
+      "stimulus": "Titik pertemuan antara kurva permintaan dan kurva penawaran di suatu pasar.",
+      "pertanyaan": "Kondisi tersebut menghasilkan ...",
+      "opsi": [
+        "Inflasi",
+        "Harga keseimbangan (equilibrium)",
+        "Defisit anggaran",
+        "Monopoli"
+      ],
+      "kunci": "B",
+      "pembahasan": "Perpotongan kurva permintaan & penawaran menentukan harga dan kuantitas keseimbangan."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Fungsi Asli Uang",
+      "level": "L1",
+      "stimulus": "Seorang siswa membeli buku di koperasi sekolah menggunakan uang tunai Rp20.000,00.",
+      "pertanyaan": "Dalam transaksi ini, uang menjalankan fungsi aslinya sebagai ...",
+      "opsi": [
+        "Alat tukar (medium of exchange)",
+        "Alat penimbun kekayaan",
+        "Alat pemindah kekayaan",
+        "Hadiah"
+      ],
+      "kunci": "A",
+      "pembahasan": "Dua fungsi asli uang adalah alat tukar dan satuan hitung."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Koperasi",
+      "level": "L1",
+      "stimulus": "Prinsip dasar koperasi di Indonesia yang membedakannya dari perusahaan perseroan terbatas (PT) adalah ...",
+      "opsi": [
+        "Pemilik modal terbesar selalu paling berkuasa",
+        "Keanggotaan bersifat sukarela dan terbuka serta pembagian SHU sesuai jasa",
+        "Hanya mencari keuntungan bagi pemilik saham",
+        "Tidak melayani anggotanya"
+      ],
+      "kunci": "B",
+      "pembahasan": "Koperasi berlandaskan asas kekeluargaan dan pembagian SHU sesuai kontribusi anggota."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Pajak",
+      "level": "L1",
+      "stimulus": "Iuran wajib rakyat kepada negara berdasarkan undang-undang tanpa mendapat imbalan langsung.",
+      "pertanyaan": "Sumber pendapatan negara tersebut adalah ...",
+      "opsi": [
+        "Hibah",
+        "Pajak",
+        "Utang luar negeri",
+        "Denda pribadi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Definisi tersebut merupakan ciri utama pajak."
+    },
+    {
+      "no": 30,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Ekonomi — Ekonomi Kreatif",
+      "level": "L2",
+      "stimulus": "Kota Bandung terkenal dengan industri desain, kuliner, musik, dan fesyen yang mengandalkan ide dan kreativitas.",
+      "pertanyaan": "Sektor ekonomi berbasis gagasan dan inovasi tersebut disebut ...",
+      "opsi": [
+        "Ekonomi ekstraktif",
+        "Ekonomi kreatif",
+        "Ekonomi subsisten",
+        "Ekonomi barter"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ekonomi kreatif memanfaatkan kreativitas, keterampilan, dan talenta individu."
+    }
+  ]
+}

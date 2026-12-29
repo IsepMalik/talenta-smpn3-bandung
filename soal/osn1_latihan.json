@@ -1,0 +1,95 @@
+{
+  "id": "osn1_latihan",
+  "judul": "Penjaringan OSN 1 — Latihan Soal (5 Soal)",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN 1",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 1 — Pilihan Ganda OSN 1</div><p>Gunakan sesi latihan 5 menit ini untuk memastikan tampilan layar penuh (fullscreen) berjalan lancar.</p>",
+      "pertanyaan": "Satuan internasional (SI) untuk besaran <strong>gaya</strong> adalah ...",
+      "opsi": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Pascal"
+      ],
+      "kunci": "B",
+      "pembahasan": "Satuan SI untuk gaya adalah Newton (N)."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN 1",
+      "level": "L1",
+      "stimulus": "Latihan berhitung cepat sebelum ujian utama Matematika OSN.",
+      "pertanyaan": "Nilai dari $3^3 - 2^4$ adalah ...",
+      "opsi": [
+        "9",
+        "11",
+        "13",
+        "15"
+      ],
+      "kunci": "B",
+      "pembahasan": "$27 - 16 = 11$."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN 1",
+      "level": "L1",
+      "stimulus": "Latihan wawasan IPS singkat.",
+      "pertanyaan": "Garis lintang $0^{\\circ}$ yang membagi Bumi menjadi belahan utara dan selatan disebut ...",
+      "opsi": [
+        "Garis Bujur Utama",
+        "Garis Khatulistiwa (Ekuator)",
+        "Garis Balik Utara",
+        "Garis Tanggal Internasional"
+      ],
+      "kunci": "B",
+      "pembahasan": "Lintang $0^{\\circ}$ adalah garis khatulistiwa (ekuator)."
+    },
+    {
+      "no": 4,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN 1",
+      "level": "L1",
+      "stimulus": "Latihan soal multi-jawaban (centang semua yang benar).",
+      "pertanyaan": "Manakah yang termasuk perubahan fisika?",
+      "opsi": [
+        "Es mencair",
+        "Kayu terbakar",
+        "Air menguap",
+        "Besi berkarat"
+      ],
+      "kunci": [
+        "A",
+        "C"
+      ],
+      "pembahasan": "Es mencair dan air menguap tidak menghasilkan zat baru (perubahan fisika)."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Pengenalan CBT OSN 1",
+      "level": "L1",
+      "stimulus": "Latihan navigasi ujian.",
+      "pertanyaan": "Apa warna tombol nomor soal apabila ditandai sebagai <strong>Ragu-ragu</strong>?",
+      "opsi": [
+        "Merah",
+        "Hijau",
+        "Kuning",
+        "Hitam"
+      ],
+      "kunci": "C",
+      "pembahasan": "Nomor soal bertanda Ragu-ragu berwarna kuning."
+    }
+  ]
+}

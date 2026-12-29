@@ -1,0 +1,516 @@
+{
+  "id": "osn1_ipa",
+  "judul": "Penjaringan OSN 1 — IPA SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Massa Jenis",
+      "level": "L2",
+      "stimulus": "Sebuah kubus logam bermassa $400\\text{ gram}$ memiliki panjang sisi $5\\text{ cm}$.",
+      "pertanyaan": "Massa jenis kubus logam tersebut adalah ...",
+      "opsi": [
+        "$2,4\\text{ g/cm}^3$",
+        "$3,2\\text{ g/cm}^3$",
+        "$4,0\\text{ g/cm}^3$",
+        "$8,0\\text{ g/cm}^3$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$V = 5^3 = 125\\text{ cm}^3$. $\\rho = m/V = 400/125 = 3,2\\text{ g/cm}^3$."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — GLBB",
+      "level": "L2",
+      "stimulus": "Sebuah mobil bergerak dengan kecepatan awal $10\\text{ m/s}$ lalu dipercepat beraturan sebesar $2\\text{ m/s}^2$ selama $5\\text{ s}$.",
+      "pertanyaan": "Jarak yang ditempuh mobil selama $5\\text{ s}$ tersebut adalah ...",
+      "opsi": [
+        "$50\\text{ m}$",
+        "$65\\text{ m}$",
+        "$75\\text{ m}$",
+        "$100\\text{ m}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$s = v_0 t + \\frac{1}{2}at^2 = 10(5) + \\frac{1}{2}(2)(25) = 50 + 25 = 75\\text{ m}$."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Hukum Newton III",
+      "level": "L1",
+      "stimulus": "Seorang perenang mendorong dinding kolam ke belakang sehingga tubuhnya meluncur ke depan.",
+      "pertanyaan": "Peristiwa ini merupakan penerapan langsung dari ...",
+      "opsi": [
+        "Hukum Newton I",
+        "Hukum Newton II",
+        "Hukum Newton III",
+        "Hukum Archimedes"
+      ],
+      "kunci": "C",
+      "pembahasan": "Gaya aksi ke belakang menimbulkan gaya reaksi sama besar ke depan (Hukum Newton III)."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Usaha & Daya",
+      "level": "L2",
+      "stimulus": "Seseorang memindahkan kotak sejauh $8\\text{ m}$ dengan gaya dorong mendatar $150\\text{ N}$ dalam waktu $20\\text{ s}$.",
+      "pertanyaan": "Daya rata-rata yang dihasilkan orang tersebut adalah ...",
+      "opsi": [
+        "$40\\text{ W}$",
+        "$60\\text{ W}$",
+        "$80\\text{ W}$",
+        "$120\\text{ W}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$W = F \\cdot s = 150 \\times 8 = 1.200\\text{ J}$. $P = W/t = 1200/20 = 60\\text{ W}$."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Katrol",
+      "level": "L2",
+      "stimulus": "Sebuah beban $400\\text{ N}$ diangkat menggunakan sistem katrol majemuk yang memiliki keuntungan mekanis $KM = 4$.",
+      "pertanyaan": "Gaya kuasa minimal yang dibutuhkan untuk mengangkat beban adalah ...",
+      "opsi": [
+        "$50\\text{ N}$",
+        "$100\\text{ N}$",
+        "$160\\text{ N}$",
+        "$200\\text{ N}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$F = W/KM = 400/4 = 100\\text{ N}$."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Hukum Archimedes",
+      "level": "L2",
+      "stimulus": "Sebuah benda bervolume $0,002\\text{ m}^3$ tercelup seluruhnya di dalam air ($\\rho = 1.000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$).",
+      "pertanyaan": "Besar gaya ke atas (gaya apung) yang dialami benda adalah ...",
+      "opsi": [
+        "$10\\text{ N}$",
+        "$20\\text{ N}$",
+        "$40\\text{ N}$",
+        "$200\\text{ N}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$F_A = \\rho g V = 1000 \\times 10 \\times 0,002 = 20\\text{ N}$."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Tekanan Zat Padat",
+      "level": "L2",
+      "stimulus": "Balok bermassa $6\\text{ kg}$ ($g = 10\\text{ m/s}^2$) diletakkan di lantai dengan luas alas $0,03\\text{ m}^2$.",
+      "pertanyaan": "Tekanan yang diberikan balok terhadap lantai adalah ...",
+      "opsi": [
+        "$200\\text{ Pa}$",
+        "$600\\text{ Pa}$",
+        "$1.800\\text{ Pa}$",
+        "$2.000\\text{ Pa}$"
+      ],
+      "kunci": "D",
+      "pembahasan": "$F = 60\\text{ N}$. $P = F/A = 60/0,03 = 2.000\\text{ Pa}$."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Getaran Bandul",
+      "level": "L1",
+      "stimulus": "Sebuah bandul sederhana melakukan 30 getaran penuh dalam waktu $15\\text{ s}$.",
+      "pertanyaan": "Periode getaran bandul tersebut adalah ...",
+      "opsi": [
+        "$0,5\\text{ s}$",
+        "$1,0\\text{ s}$",
+        "$2,0\\text{ s}$",
+        "$3,0\\text{ s}$"
+      ],
+      "kunci": "A",
+      "pembahasan": "$T = t/n = 15/30 = 0,5\\text{ s}$."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Frekuensi Bunyi",
+      "level": "L1",
+      "stimulus": "Rentang frekuensi bunyi yang mampu didengar oleh telinga manusia normal disebut audiosonik.",
+      "pertanyaan": "Batas frekuensi audiosonik tersebut adalah ...",
+      "opsi": [
+        "$< 20\\text{ Hz}$",
+        "$20\\text{ Hz} - 20.000\\text{ Hz}$",
+        "$> 20.000\\text{ Hz}$",
+        "$100\\text{ Hz} - 10.000\\text{ Hz}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Audiosonik berada pada rentang $20\\text{ Hz}$ hingga $20.000\\text{ Hz}$."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Lensa & Mata",
+      "level": "L2",
+      "stimulus": "Seseorang mengalami rabun jauh (miopi) sehingga bayangan benda jauh jatuh di depan retina.",
+      "pertanyaan": "Jenis lensa kacamata yang tepat untuk menolong penderita miopi adalah ...",
+      "opsi": [
+        "Lensa cembung (positif)",
+        "Lensa cekung (negatif)",
+        "Lensa silinder",
+        "Cermin datar"
+      ],
+      "kunci": "B",
+      "pembahasan": "Miopi dibantu dengan lensa cekung (negatif/divergen) agar bayangan jatuh tepat di retina."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Rangkaian Seri DC",
+      "level": "L2",
+      "stimulus": "Tiga resistor masing-masing $4\\,\\Omega$, $6\\,\\Omega$, dan $10\\,\\Omega$ disusun seri dan diberi tegangan $40\\text{ V}$.",
+      "pertanyaan": "Kuat arus listrik yang mengalir dalam rangkaian adalah ...",
+      "opsi": [
+        "$1\\text{ A}$",
+        "$2\\text{ A}$",
+        "$4\\text{ A}$",
+        "$5\\text{ A}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$R_s = 4+6+10 = 20\\,\\Omega$. $I = V/R_s = 40/20 = 2\\text{ A}$."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Kemagnetan",
+      "level": "L1",
+      "stimulus": "Proses pembuatan magnet dengan mengalirkan arus listrik searah pada kumparan kawat berinti besi disebut ...",
+      "opsi": [
+        "Induksi",
+        "Menggosok",
+        "Elektromagnet",
+        "Konveksi"
+      ],
+      "kunci": "C",
+      "pembahasan": "Magnet yang dihasilkan dari kumparan berarus listrik disebut elektromagnet."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Kalor Jenis & Suhu",
+      "level": "L2",
+      "stimulus": "Suhu suatu ruangan terukur $25^{\\circ}\\text{C}$ pada termometer Celsius.",
+      "pertanyaan": "Berapakah suhu ruangan tersebut pada skala <strong>Kelvin</strong>?",
+      "opsi": [
+        "$248\\text{ K}$",
+        "$273\\text{ K}$",
+        "$298\\text{ K}$",
+        "$318\\text{ K}$"
+      ],
+      "kunci": "C",
+      "pembahasan": "$T(\\text{K}) = 25 + 273 = 298\\text{ K}$."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Fisika — Pemuaian Panjang",
+      "level": "L3",
+      "stimulus": "Sebatang besi panjangnya $10\\text{ m}$ ($\\alpha = 1,2 \\times 10^{-5}/^{\\circ}\\text{C}$) dipanaskan hingga mengalami kenaikan suhu $50^{\\circ}\\text{C}$.",
+      "pertanyaan": "Pertambahan panjang batang besi tersebut adalah ...",
+      "opsi": [
+        "$0,003\\text{ m}$",
+        "$0,006\\text{ m}$",
+        "$0,012\\text{ m}$",
+        "$0,06\\text{ m}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "$\\Delta L = L_0 \\alpha \\Delta T = 10 \\times 1,2\\times10^{-5} \\times 50 = 0,006\\text{ m}$."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kimia — Unsur, Senyawa & Campuran",
+      "level": "L1",
+      "stimulus": "Perhatikan zat-zat berikut: oksigen ($\\text{O}_2$), air ($\\text{H}_2\\text{O}$), udara, garam dapur ($\\text{NaCl}$).",
+      "pertanyaan": "Zat yang termasuk <strong>senyawa</strong> adalah ...",
+      "opsi": [
+        "Oksigen dan udara",
+        "Air dan garam dapur",
+        "Udara dan garam dapur",
+        "Oksigen dan air"
+      ],
+      "kunci": "B",
+      "pembahasan": "Air ($\\text{H}_2\\text{O}$) dan garam dapur ($\\text{NaCl}$) tersusun atas dua unsur atau lebih secara kimia (senyawa)."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kimia — Asam, Basa & Garam",
+      "level": "L1",
+      "stimulus": "Larutan jeruk nipis dicelupkan kertas lakmus biru dan lakmus merah.",
+      "pertanyaan": "Perubahan warna kertas lakmus yang benar adalah ...",
+      "opsi": [
+        "Biru menjadi merah, merah tetap merah",
+        "Merah menjadi biru, biru tetap biru",
+        "Keduanya menjadi hijau",
+        "Tidak ada yang berubah"
+      ],
+      "kunci": "A",
+      "pembahasan": "Jeruk nipis bersifat asam sehingga memerahkan lakmus biru."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Kimia — Perpindahan Kalor",
+      "level": "L1",
+      "stimulus": "Panas matahari dapat sampai ke permukaan Bumi melalui ruang hampa udara.",
+      "pertanyaan": "Mekanisme perpindahan kalor tersebut adalah ...",
+      "opsi": [
+        "Konduksi",
+        "Konveksi",
+        "Radiasi",
+        "Evaporasi"
+      ],
+      "kunci": "C",
+      "pembahasan": "Radiasi memindahkan kalor tanpa memerlukan medium perantara."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "IPBA — Lapisan Atmosfer",
+      "level": "L1",
+      "stimulus": "Lapisan ozon ($\\text{O}_3$) berfungsi menyerap sebagian besar radiasi ultraviolet berbahaya dari Matahari.",
+      "pertanyaan": "Lapisan ozon tersebut berada di lapisan atmosfer ...",
+      "opsi": [
+        "Troposfer",
+        "Stratosfer",
+        "Mesosfer",
+        "Termosfer"
+      ],
+      "kunci": "B",
+      "pembahasan": "Lapisan ozon terdapat di dalam stratosfer."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "IPBA — Fase Bulan",
+      "level": "L1",
+      "stimulus": "Gerhana bulan total hanya dapat terjadi pada fase bulan tertentu.",
+      "pertanyaan": "Fase bulan saat terjadi gerhana bulan adalah ...",
+      "opsi": [
+        "Bulan baru",
+        "Bulan sabit",
+        "Bulan purnama",
+        "Kuartal pertama"
+      ],
+      "kunci": "C",
+      "pembahasan": "Gerhana bulan terjadi saat Bumi di antara Matahari dan Bulan (fase purnama)."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Organel Sel",
+      "level": "L1",
+      "stimulus": "Sel eukariotik memiliki organel bermembran ganda yang berperan menghasilkan ATP melalui respirasi seluler.",
+      "pertanyaan": "Organel sel yang dijuluki <em>powerhouse of the cell</em> tersebut adalah ...",
+      "opsi": [
+        "Lisosom",
+        "Mitokondria",
+        "Vakuola",
+        "Badan Golgi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Mitokondria menghasilkan energi (ATP) melalui respirasi aerob."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Tata Nama Ilmiah",
+      "level": "L1",
+      "stimulus": "Menurut sistem binomial nomenklatur, nama ilmiah padi adalah <em>Oryza sativa</em>.",
+      "pertanyaan": "Kata <strong><em>Oryza</em></strong> pada nama ilmiah tersebut menunjukkan takson ...",
+      "opsi": [
+        "Spesies",
+        "Genus",
+        "Familia",
+        "Ordo"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kata pertama diawali huruf kapital menunjukkan nama genus."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Simbiosis",
+      "level": "L1",
+      "stimulus": "Hubungan antara ikan remora yang memakan sisa makanan di sekitar tubuh ikan hiu tanpa merugikan hiu.",
+      "pertanyaan": "Pola interaksi tersebut termasuk simbiosis ...",
+      "opsi": [
+        "Mutualisme",
+        "Komensalisme",
+        "Parasitisme",
+        "Kompetisi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Remora untung dan hiu tidak dirugikan maupun diuntungkan (komensalisme)."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Gerak Tumbuhan",
+      "level": "L2",
+      "stimulus": "Ujung batang tanaman yang diletakkan di dekat jendela tumbuh membelok ke arah datangnya cahaya matahari.",
+      "pertanyaan": "Gerak tumbuhan tersebut dinamakan ...",
+      "opsi": [
+        "Geotropisme positif",
+        "Fototropisme positif",
+        "Tigmonasti",
+        "Hidrotropisme"
+      ],
+      "kunci": "B",
+      "pembahasan": "Gerak tumbuh menuju arah cahaya disebut fototropisme positif."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Stomata & Transpirasi",
+      "level": "L1",
+      "stimulus": "Pertukaran gas $\\text{CO}_2$ dan $\\text{O}_2$ serta penguapan air (transpirasi) pada daun terutama berlangsung melalui celah mikroskopis.",
+      "pertanyaan": "Struktur daun yang dimaksud adalah ...",
+      "opsi": [
+        "Xilem",
+        "Stomata",
+        "Kambium",
+        "Kutikula"
+      ],
+      "kunci": "B",
+      "pembahasan": "Stomata adalah pori epidermis daun yang dijaga sel penjaga untuk pertukaran gas."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Sistem Pernapasan",
+      "level": "L1",
+      "stimulus": "Di dalam paru-paru terdapat gelembung-gelembung udara berdinding tipis tempat pertukaran oksigen dan karbon dioksida.",
+      "pertanyaan": "Bagian paru-paru tersebut adalah ...",
+      "opsi": [
+        "Trakea",
+        "Bronkus",
+        "Alveolus",
+        "Laring"
+      ],
+      "kunci": "C",
+      "pembahasan": "Difusi $\\text{O}_2$ dan $\\text{CO}_2$ berlangsung pada alveolus."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Sistem Gerak Manusia",
+      "level": "L1",
+      "stimulus": "Sendi yang memungkinkan gerakan ke segala arah, misalnya hubungan tulang lengan atas dengan gelang bahu.",
+      "pertanyaan": "Jenis sendi tersebut adalah ...",
+      "opsi": [
+        "Sendi engsel",
+        "Sendi peluru",
+        "Sendi putar",
+        "Sendi pelana"
+      ],
+      "kunci": "B",
+      "pembahasan": "Sendi peluru memungkinkan gerak bebas ke segala arah."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Sistem Koordinasi (Hormon)",
+      "level": "L2",
+      "stimulus": "Hormon yang dihasilkan pankreas untuk menurunkan kadar gula darah dengan mengubah glukosa menjadi glikogen.",
+      "pertanyaan": "Hormon tersebut adalah ...",
+      "opsi": [
+        "Adrenalin",
+        "Insulin",
+        "Tiroksin",
+        "Estrogen"
+      ],
+      "kunci": "B",
+      "pembahasan": "Insulin mengatur penurunan kadar glukosa darah; kekurangannya memicu diabetes melitus."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Pencemaran Lingkungan",
+      "level": "L2",
+      "stimulus": "Meningkatnya gas $\\text{CO}_2$, metana, dan $\\text{N}_2\\text{O}$ di atmosfer menyebabkan panas terperangkap di dekat permukaan Bumi.",
+      "pertanyaan": "Fenomena lingkungan ini disebut ...",
+      "opsi": [
+        "Hujan asam",
+        "Efek rumah kaca & pemanasan global",
+        "Eutrofikasi",
+        "Bioakumulasi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Gas rumah kaca menahan radiasi inframerah sehingga suhu global meningkat."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Genetika (Rasio Genotipe)",
+      "level": "L3",
+      "stimulus": "Persilangan antara tanaman tinggi heterozigot ($Tt$) dengan tanaman pendek homozigot resesif ($tt$).",
+      "pertanyaan": "Perbandingan fenotipe keturunan Tinggi : Pendek adalah ...",
+      "opsi": [
+        "$1 : 1$",
+        "$3 : 1$",
+        "$2 : 1$",
+        "$1 : 3$"
+      ],
+      "kunci": "A",
+      "pembahasan": "$Tt \\times tt \\rightarrow 1\\,Tt$ (tinggi) : $1\\,tt$ (pendek) = $1 : 1$."
+    },
+    {
+      "no": 30,
+      "tipe": "PG",
+      "indikator_rapor": "-",
+      "elemen": "Biologi — Bioteknologi Modern",
+      "level": "L2",
+      "stimulus": "Pembuatan hormon insulin manusia secara massal menggunakan bakteri <em>E. coli</em> yang disisipi gen insulin.",
+      "pertanyaan": "Teknik bioteknologi modern tersebut dikenal sebagai ...",
+      "opsi": [
+        "Fermentasi",
+        "Rekayasa genetika (DNA rekombinan)",
+        "Hidroponik",
+        "Kultur jaringan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Penyisipan gen antarspesies termasuk teknik rekayasa genetika / DNA rekombinan."
+    }
+  ]
+}
