@@ -1,0 +1,600 @@
+{
+  "id": "osn3_ipa",
+  "judul": "Penjaringan OSN 3 - IPA SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Pesawat Sederhana",
+      "indikator_soal": "Menghitung gaya dorong minimum pada bidang miring licin.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Bidang Miring</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 198' width='420' height='198' role='img' aria-label='Skema bidang miring' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><polygon points='70,165 340,165 340,75' fill='#e2e8f0' stroke='#334155' stroke-width='2.5'/><rect x='175' y='110' width='42' height='26' fill='#ef4444' transform='rotate(-18.4 196 123)' rx='3'/><text x='205' y='182' text-anchor='middle' font-size='11' font-weight='bold'>s = 6 m (panjang lintasan miring)</text><text x='348' y='125' font-size='11' font-weight='bold'>h = 1,5 m</text><text x='150' y='88' text-anchor='middle' font-size='11' fill='#1d4ed8' font-weight='bold'>F = ? (beban w = 800 N)</text><text x='210' y='24' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Bidang Miring Licin (Gesekan Diabaikan)</text></svg></div>",
+      "pertanyaan": "Jika berat beban $w = 800$ N, panjang lintasan $s = 6$ m, dan tinggi $h = 1,5$ m, maka gaya minimum $F$ dan keuntungan mekanisnya adalah ...",
+      "opsi": [
+        "200 N dan KM = 4",
+        "200 N dan KM = 2",
+        "400 N dan KM = 2",
+        "150 N dan KM = 5"
+      ],
+      "kunci": "A",
+      "pembahasan": "$KM = s/h = 6/1,5 = 4$. Maka $F = w/KM = 800/4 = 200$ N."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Fluida (Pascal)",
+      "indikator_soal": "Menghitung gaya angkat maksimum pada dongkrak hidrolik.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Prinsip Hukum Pascal</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 198' width='420' height='198' role='img' aria-label='Skema hukum Pascal' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><path d='M 80 65 L 80 155 Q 80 175 100 175 L 320 175 Q 340 175 340 155 L 340 65 L 250 65 L 250 135 L 130 135 L 130 65 Z' fill='#bae6fd' stroke='#0284c7' stroke-width='2.5'/><rect x='77' y='52' width='56' height='16' fill='#475569' rx='2'/><rect x='247' y='52' width='96' height='16' fill='#475569' rx='2'/><text x='105' y='44' text-anchor='middle' font-size='10' font-weight='bold'>F1 = 50 N</text><text x='105' y='105' text-anchor='middle' font-size='10' font-weight='bold'>A1 = 20 cm²</text><text x='295' y='44' text-anchor='middle' font-size='10' font-weight='bold'>F2 = ?</text><text x='295' y='105' text-anchor='middle' font-size='10' font-weight='bold'>A2 = 400 cm²</text><text x='210' y='22' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Skema Dongkrak Hidrolik (Hukum Pascal)</text></svg></div>",
+      "pertanyaan": "Gaya angkat $F_2$ yang dihasilkan pada penampang besar ($A_2 = 400\\text{ cm}^2$) adalah ...",
+      "opsi": [
+        "500 N",
+        "800 N",
+        "1.000 N",
+        "2.000 N"
+      ],
+      "kunci": "C",
+      "pembahasan": "$F_1/A_1 = F_2/A_2 \\Rightarrow F_2 = 50 \\times (400/20) = 50 \\times 20 = 1.000$ N."
+    },
+    {
+      "no": 3,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Fluida (Archimedes)",
+      "indikator_soal": "Menganalisis posisi benda (terapung, melayang, tenggelam) dari tabel massa jenis.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Tabel Massa Jenis Benda di dalam Air ($\\rho_{\\text{air}} = 1,0\\text{ g/cm}^3$)</div><table><tr><th>Benda</th><th>Massa (g)</th><th>Volume (cm³)</th></tr><tr><td>K</td><td>40</td><td>50</td></tr><tr><td>L</td><td>80</td><td>80</td></tr><tr><td>M</td><td>120</td><td>60</td></tr></table>",
+      "pertanyaan": "Tentukan kebenaran pernyataan posisi benda saat dicelupkan ke air!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Benda K terapung karena $\\rho_K = 0,8\\text{ g/cm}^3 < \\rho_{\\text{air}}$.",
+        "Benda L melayang di dalam air karena $\\rho_L = 1,0\\text{ g/cm}^3$.",
+        "Benda M juga akan terapung di permukaan air."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "$\\rho_K = 40/50 = 0,8$ (terapung, Benar); $\\rho_L = 80/80 = 1,0$ (melayang, Benar); $\\rho_M = 120/60 = 2,0 > 1,0$ (tenggelam, Salah)."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Bunyi (Sonar)",
+      "indikator_soal": "Menghitung kedalaman laut menggunakan prinsip pemantulan bunyi.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Pengukuran Kedalaman Laut</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 198' width='420' height='198' role='img' aria-label='Skema sonar kedalaman laut' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><defs><marker id='as' markerWidth='8' markerHeight='6' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#2563eb'/></marker></defs><rect x='50' y='75' width='55' height='55' rx='8' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='77' y='107' text-anchor='middle' font-size='11' font-weight='bold'>Kapal</text><rect x='50' y='158' width='320' height='22' fill='#cbd5e1' stroke='#475569'/><text x='210' y='173' text-anchor='middle' font-size='10' font-weight='bold'>Dasar Laut (Pantulan Sonar)</text><line x1='105' y1='105' x2='205' y2='156' stroke='#2563eb' stroke-width='2.5' marker-end='url(#as)'/><line x1='215' y1='156' x2='315' y2='105' stroke='#dc2626' stroke-width='2.5' stroke-dasharray='5,3'/><text x='210' y='52' text-anchor='middle' font-size='11' font-weight='bold' fill='#0f172a'>Selang waktu bunyi pantul t = 0,8 s | v = 1.500 m/s</text><text x='210' y='24' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Pengukuran Kedalaman Laut dengan Sonar</text></svg></div>",
+      "pertanyaan": "Kedalaman dasar laut di bawah kapal tersebut adalah ...",
+      "opsi": [
+        "300 m",
+        "600 m",
+        "1.200 m",
+        "1.500 m"
+      ],
+      "kunci": "B",
+      "pembahasan": "$d = \\frac{v \\times t}{2} = \\frac{1.500 \\times 0,8}{2} = 600$ m."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Optika",
+      "indikator_soal": "Menentukan jarak bayangan dan sifat bayangan pada cermin cekung.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Cermin Cekung</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 190' width='420' height='190' role='img' aria-label='Diagram cermin cekung' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><line x1='35' y1='105' x2='385' y2='105' stroke='#64748b' stroke-width='1.5' stroke-dasharray='5,3'/><path d='M 330 35 Q 355 105 330 175' fill='none' stroke='#0284c7' stroke-width='4'/><circle cx='250' cy='105' r='3.5' fill='#0f172a'/><text x='250' y='122' text-anchor='middle' font-size='10'>F (f = 12 cm)</text><circle cx='170' cy='105' r='3.5' fill='#0f172a'/><text x='170' y='122' text-anchor='middle' font-size='10'>R (24 cm)</text><line x1='110' y1='105' x2='110' y2='55' stroke='#dc2626' stroke-width='3'/><polygon points='110,48 105,60 115,60' fill='#dc2626'/><text x='110' y='40' text-anchor='middle' font-size='10' fill='#dc2626'>Benda (s = 36 cm)</text><text x='210' y='22' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Cermin Cekung (Ruang III)</text></svg></div>",
+      "pertanyaan": "Jarak bayangan $s'$ dan sifat bayangan yang terbentuk adalah ...",
+      "opsi": [
+        "18 cm; nyata, terbalik, diperkecil",
+        "18 cm; maya, tegak, diperbesar",
+        "24 cm; nyata, terbalik, sama besar",
+        "36 cm; nyata, terbalik, sama besar"
+      ],
+      "kunci": "A",
+      "pembahasan": "$1/s' = 1/12 - 1/36 = 2/36 = 1/18 \\Rightarrow s' = 18$ cm (nyata, terbalik). $M = 18/36 = 0,5$ (diperkecil)."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Gerak & GLBB",
+      "indikator_soal": "Menghitung jarak tempuh benda yang mengalami percepatan tetap.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Gerak Lurus Berubah Beraturan</div><p>Sebuah mobil mula-mula diam ($v_0 = 0$) kemudian dipercepat secara tetap dengan percepatan $a = 3\\text{ m/s}^2$ selama $6$ sekon.</p>",
+      "pertanyaan": "Jarak yang ditempuh mobil selama 6 sekon tersebut adalah ...",
+      "opsi": [
+        "18 m",
+        "36 m",
+        "54 m",
+        "108 m"
+      ],
+      "kunci": "C",
+      "pembahasan": "$s = v_0 t + \\frac{1}{2}at^2 = 0 + \\frac{1}{2}(3)(36) = 54$ m."
+    },
+    {
+      "no": 7,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Usaha & Daya",
+      "indikator_soal": "Menganalisis kondisi terjadinya usaha dalam fisika.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Konsep Usaha ($W = F \\cdot s$)</div><p>Dalam fisika, usaha bernilai nol jika tidak ada perpindahan atau gaya tegak lurus arah perpindahan.</p>",
+      "pertanyaan": "Manakah peristiwa yang melakukan <strong>usaha tidak nol</strong>? (pilih semua yang benar)",
+      "opsi": [
+        "Seseorang mendorong meja hingga bergeser 2 m",
+        "Seseorang mendorong dinding tembok kokoh sekuat tenaga namun tidak bergerak",
+        "Siswa mengangkat tas dari lantai ke atas meja",
+        "Pekerja berjalan mendatar sambil memanggul karung di bahu"
+      ],
+      "kunci": [
+        0,
+        2
+      ],
+      "pembahasan": "Mendorong meja bergeser dan mengangkat tas memiliki perpindahan searah gaya ($W > 0$). Dinding tidak bergerak ($s=0$) dan memanggul mendatar ($F \\perp s$) berarti $W=0$."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Listrik Statis",
+      "indikator_soal": "Menentukan perubahan gaya Coulomb jika jarak kedua muatan diubah.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Hukum Coulomb</div><p>Dua muatan titik $q_1$ dan $q_2$ pada jarak $r$ saling tolak-menolak dengan gaya $F = 36$ N.</p>",
+      "pertanyaan": "Jika jarak antara kedua muatan diperbesar menjadi $3r$, maka gaya Coulomb barunya adalah ...",
+      "opsi": [
+        "4 N",
+        "9 N",
+        "12 N",
+        "18 N"
+      ],
+      "kunci": "A",
+      "pembahasan": "$F \\propto 1/r^2$. Jarak $3\\times$ lebih besar → gaya menjadi $1/3^2 = 1/9$ kali semula: $36 / 9 = 4$ N."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Rangkaian Listrik",
+      "indikator_soal": "Menghitung daya listrik yang diserap sebuah lampu.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Spesifikasi Lampu</div><p>Sebuah pemanas listrik memiliki hambatan $R = 40\\text{ }\\Omega$ dan dihubungkan ke sumber tegangan $V = 200$ V.</p>",
+      "pertanyaan": "Kuat arus dan daya listrik pemanas tersebut adalah ...",
+      "opsi": [
+        "5 A dan 1.000 W",
+        "5 A dan 500 W",
+        "4 A dan 800 W",
+        "10 A dan 2.000 W"
+      ],
+      "kunci": "A",
+      "pembahasan": "$I = V/R = 200/40 = 5$ A. Daya $P = V \\cdot I = 200 \\times 5 = 1.000$ W."
+    },
+    {
+      "no": 10,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Kemagnetan",
+      "indikator_soal": "Menganalisis cara membuat magnet dan sifat induksi elektromagnetik.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Sifat Magnet dan Elektromagnet</div><p>Paku besi dapat dijadikan magnet sementara menggunakan lilitan kawat berarus DC (elektromagnet).</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan terkait kemagnetan berikut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Kekuatan elektromagnet bertambah jika jumlah lilitan kawat diperbanyak.",
+        "Kutub utara magnet selalu tolak-menolak dengan kutub selatan magnet lain.",
+        "Induksi elektromagnetik dapat menghasilkan arus listrik dengan menggerakkan magnet di dalam kumparan."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Menambah lilitan memperkuat elektromagnet (Benar). Kutub berbeda tarik-menarik (Salah). Gerak relatif magnet-kumparan memicu GGL induksi (Benar)."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Kimia - Asas Black",
+      "indikator_soal": "Menghitung suhu akhir campuran dua zat air berbeda suhu.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Asas Black (Pencampuran Air)</div><p>200 g air bersuhu $80^\\circ$C dicampur dengan 600 g air bersuhu $20^\\circ$C dalam wadah terisolasi (kalor jenis sama).</p>",
+      "pertanyaan": "Suhu akhir campuran pada kesetimbangan termal adalah ...",
+      "opsi": [
+        "30°C",
+        "35°C",
+        "40°C",
+        "50°C"
+      ],
+      "kunci": "B",
+      "pembahasan": "$200(80 - T_c) = 600(T_c - 20) \\Rightarrow 80 - T_c = 3T_c - 60 \\Rightarrow 4T_c = 140 \\Rightarrow T_c = 35^\\circ$C."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Kimia - Pemisahan Campuran",
+      "indikator_soal": "Memilih metode pemisahan campuran yang paling sesuai.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teknik Pemisahan di Laboratorium</div><p>Seorang siswa ingin memisahkan air murni dari air laut berdasarkan perbedaan titik didih.</p>",
+      "pertanyaan": "Metode pemisahan campuran yang paling tepat digunakan adalah ...",
+      "opsi": [
+        "Filtrasi (penyaringan)",
+        "Distilasi (penyulingan)",
+        "Kromatografi",
+        "Dekantasi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Distilasi memisahkan komponen berdasarkan perbedaan titik didih (air menguap pada $100^\\circ$C lalu mengembun kembali)."
+    },
+    {
+      "no": 13,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Kimia - Unsur Senyawa Campuran",
+      "indikator_soal": "Mengelompokkan contoh unsur, senyawa, dan campuran.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Klasifikasi Materi</div><p>Materi dibagi menjadi zat tunggal (unsur &amp; senyawa) dan campuran (homogen &amp; heterogen).</p>",
+      "pertanyaan": "Manakah yang termasuk <strong>senyawa</strong>? (pilih semua yang benar)",
+      "opsi": [
+        "Air murni ($H_2O$)",
+        "Gas oksigen ($O_2$)",
+        "Garam dapur ($NaCl$)",
+        "Karbon dioksida ($CO_2$)"
+      ],
+      "kunci": [
+        0,
+        2,
+        3
+      ],
+      "pembahasan": "$H_2O$, $NaCl$, dan $CO_2$ tersusun atas 2 atau lebih unsur berbeda secara kimia (senyawa). $O_2$ hanya 1 jenis unsur (oksigen)."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "IPBA - Gerhana & Fase Bulan",
+      "indikator_soal": "Membedakan posisi Bulan pada gerhana Matahari dan gerhana Bulan.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Posisi Benda Langit</div><p>Gerhana terjadi ketika Matahari, Bumi, dan Bulan berada hampir pada satu garis lurus.</p>",
+      "pertanyaan": "Gerhana <strong>Bulan total</strong> hanya dapat terjadi pada saat fase ...",
+      "opsi": [
+        "Bulan baru",
+        "Bulan sabit",
+        "Kuartir pertama",
+        "Bulan purnama"
+      ],
+      "kunci": "D",
+      "pembahasan": "Saat gerhana Bulan, Bumi berada di antara Matahari dan Bulan, yang hanya mungkin terjadi saat fase Bulan purnama."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "IPBA - Dinamika Bumi",
+      "indikator_soal": "Menganalisis fenomena pemanasan global dan gas rumah kaca.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Data Emisi Gas Rumah Kaca</div><p>Peningkatan konsentrasi $CO_2$, metana ($CH_4$), dan dinitrogen oksida ($N_2O$) di atmosfer menyebabkan efek rumah kaca berlebih.</p>",
+      "pertanyaan": "Dampak langsung jangka panjang pemanasan global terhadap ekosistem pesisir adalah ...",
+      "opsi": [
+        "Penurunan suhu permukaan laut secara drastis",
+        "Kenaikan permukaan air laut akibat mencairnya es kutub dan pemuaian termal air laut",
+        "Berhentinya siklus hidrologi global",
+        "Penebalan lapisan ozon kutub"
+      ],
+      "kunci": "B",
+      "pembahasan": "Pemanasan global mencairkan gletser/es kutub dan memuaikan air laut sehingga permukaan laut naik."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Ekologi",
+      "indikator_soal": "Menafsirkan kurva pertumbuhan logistik dan daya dukung lingkungan.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Dinamika Populasi</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 200' width='420' height='200' role='img' aria-label='Kurva daya dukung ekosistem' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><line x1='55' y1='170' x2='385' y2='170' stroke='#334155' stroke-width='2'/><line x1='55' y1='25' x2='55' y2='170' stroke='#334155' stroke-width='2'/><polyline points='65,150 125,135 185,105 245,70 305,60 365,60' fill='none' stroke='#16a34a' stroke-width='3'/><line x1='55' y1='58' x2='380' y2='58' stroke='#dc2626' stroke-width='1.5' stroke-dasharray='5,3'/><text x='325' y='50' text-anchor='middle' font-size='10' fill='#dc2626' font-weight='bold'>Daya dukung (K)</text><text x='220' y='18' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Kurva Pertumbuhan Populasi Ikan di Danau</text><text x='220' y='190' text-anchor='middle' font-size='11'>Waktu (bulan)</text></svg></div>",
+      "pertanyaan": "Mengapa laju pertumbuhan populasi ikan melambat dan mendatar saat mendekati garis putus-putus (K)?",
+      "opsi": [
+        "Sumber makanan dan ruang hidup mulai terbatas sehingga kelahiran seimbang dengan kematian",
+        "Semua ikan bermigrasi ke darat",
+        "Predator menghilang sepenuhnya dari danau",
+        "Oksigen terlarut meningkat tanpa batas"
+      ],
+      "kunci": "A",
+      "pembahasan": "Garis K adalah daya dukung lingkungan (*carrying capacity*); saat sumber daya terbatas, populasi stabil di sekitar K."
+    },
+    {
+      "no": 17,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Simbiosis",
+      "indikator_soal": "Mengidentifikasi jenis simbiosis pada interaksi makhluk hidup.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Interaksi Antarspesies</div><p>Setiap organisme dalam ekosistem saling berinteraksi baik saling menguntungkan maupun merugikan.</p>",
+      "pertanyaan": "Manakah contoh <strong>simbiosis mutualisme</strong>? (pilih semua yang benar)",
+      "opsi": [
+        "Lebah dan bunga yang dibantu penyerbukannya",
+        "Tali puteri yang menempel pada tanaman teh-tehan",
+        "Bakteri <em>Rhizobium</em> pada bintil akar kacang-kacangan",
+        "Ikan remora dan ikan hiu"
+      ],
+      "kunci": [
+        0,
+        2
+      ],
+      "pembahasan": "Lebah–bunga dan *Rhizobium*–kacang sama-sama saling menguntungkan (mutualisme). Tali puteri = parasitisme; remora–hiu = komensalisme."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Sel & Transport",
+      "indikator_soal": "Membedakan proses osmosis dan difusi pada sel.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Percobaan Irisan Kentang</div><p>Irisan kentang bermassa awal 10,0 g direndam dalam larutan garam pekat selama 30 menit, lalu massanya turun menjadi 8,4 g.</p>",
+      "pertanyaan": "Peristiwa tersebut terjadi akibat ...",
+      "opsi": [
+        "Osmosis: air keluar dari sel kentang menuju larutan garam yang lebih pekat",
+        "Osmosis: air masuk ke dalam sel kentang sehingga sel membengkak",
+        "Fotosintesis di dalam larutan garam",
+        "Pembelahan sel secara cepat"
+      ],
+      "kunci": "A",
+      "pembahasan": "Air berpindah dari konsentrasi pelarut tinggi (sel kentang) ke larutan hipertonis (garam pekat) melalui membran semipermeabel (osmosis)."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Fotosintesis",
+      "indikator_soal": "Menafsirkan hasil uji Sachs pada daun.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Uji Amilum Daun (Percobaan Sachs)</div><table><tr><th>Bagian Daun</th><th>Perlakuan</th><th>Warna setelah ditetesi Iodium (Lugol)</th></tr><tr><td>A</td><td>Terbuka terkena cahaya</td><td>Biru kehitaman</td></tr><tr><td>B</td><td>Ditutup kertas aluminium</td><td>Pucat / kecokelatan</td></tr></table>",
+      "pertanyaan": "Kesimpulan yang tepat dari tabel hasil percobaan Sachs adalah ...",
+      "opsi": [
+        "Fotosintesis menghasilkan amilum dan membutuhkan cahaya matahari",
+        "Fotosintesis berlangsung optimal di tempat gelap",
+        "Lugol berfungsi melarutkan klorofil daun",
+        "Bagian B mengandung lebih banyak glukosa"
+      ],
+      "kunci": "A",
+      "pembahasan": "Lugol berubah biru kehitaman jika ada amilum; hanya bagian yang terkena cahaya yang menghasilkan amilum."
+    },
+    {
+      "no": 20,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Sistem Gerak",
+      "indikator_soal": "Membedakan otot polos, otot lurik, dan otot jantung.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Tiga Jenis Jaringan Otot</div><p>Tubuh manusia memiliki otot rangka (lurik), otot polos, dan otot jantung.</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang ciri ketiga jenis otot tersebut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Otot lurik melekat pada rangka dan bekerja di bawah kesadaran (volunter).",
+        "Otot polos memiliki bentuk gelendong dan bekerja tanpa kesadaran (involunter).",
+        "Otot jantung tidak bercabang dan memiliki banyak inti di tepi."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Otot lurik sadar (Benar), otot polos gelendong tak sadar (Benar). Otot jantung justru **bercabang** dengan inti di tengah (Salah)."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Sistem Saraf",
+      "indikator_soal": "Menentukan jalur impuls gerak refleks.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Respons Cepat Saat Terkena Panas</div><p>Saat jari tanpa sengaja menyentuh panci panas, tangan segera menarik diri bahkan sebelum otak menyadari rasa sakit.</p>",
+      "pertanyaan": "Urutan jalur impuls gerak refleks yang benar adalah ...",
+      "opsi": [
+        "Reseptor → saraf sensorik → sumsum tulang belakang → saraf motorik → efektor",
+        "Reseptor → otak → sumsum tulang belakang → efektor",
+        "Efektor → saraf motorik → otak → reseptor",
+        "Reseptor → saraf motorik → sumsum tulang belakang → saraf sensorik → efektor"
+      ],
+      "kunci": "A",
+      "pembahasan": "Gerak refleks diproses cepat di sumsum tulang belakang (konektor) tanpa melewati otak terlebih dahulu."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Sistem Reproduksi",
+      "indikator_soal": "Membedakan pembelahan mitosis dan meiosis.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Pembelahan Sel</div><p>Mitosis dan meiosis adalah dua mekanisme utama pembelahan sel pada organisme eukariotik.</p>",
+      "pertanyaan": "Perbedaan yang tepat antara mitosis dan meiosis adalah ...",
+      "opsi": [
+        "Mitosis menghasilkan 2 sel anakan diploid (identik induk); meiosis menghasilkan 4 sel anakan haploid (gamet)",
+        "Mitosis hanya terjadi pada organ kelamin; meiosis terjadi pada kulit",
+        "Meiosis menghasilkan 2 sel anakan yang identik induk",
+        "Mitosis mengurangi jumlah kromosom menjadi setengahnya"
+      ],
+      "kunci": "A",
+      "pembahasan": "Mitosis untuk pertumbuhan/perbaikan sel (2 sel 2n), sedangkan meiosis untuk pembentukan gamet (4 sel n)."
+    },
+    {
+      "no": 23,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Sistem Ekskresi",
+      "indikator_soal": "Mengidentifikasi organ ekskresi beserta zat sisa yang dikeluarkan.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Alat Ekskresi Manusia</div><p>Ekskresi mengeluarkan zat sisa metabolisme agar tidak meracuni tubuh.</p>",
+      "pertanyaan": "Pasangan organ ekskresi dan zat sisa utamanya yang BENAR adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Ginjal — urine (urea, air, garam)",
+        "Paru-paru — $CO_2$ dan uap air",
+        "Hati — empedu (bilirubin)",
+        "Kulit — feses sisa pencernaan"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Kulit mengeluarkan keringat, bukan feses (feses adalah defekasi melalui usus besar/anus)."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Genetika",
+      "indikator_soal": "Menentukan peluang anak bergolongan darah tertentu pada sistem ABO.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Pewarisan Golongan Darah ABO</div><p>Ayah bergolongan darah A heterozigot ($I^A I^O$) menikah dengan ibu bergolongan darah B heterozigot ($I^B I^O$).</p>",
+      "pertanyaan": "Kemungkinan golongan darah anak-anak mereka adalah ...",
+      "opsi": [
+        "Hanya A dan B",
+        "Hanya AB dan O",
+        "A, B, AB, dan O (masing-masing 25%)",
+        "75% A dan 25% O"
+      ],
+      "kunci": "C",
+      "pembahasan": "$I^A I^O \\times I^B I^O \\to I^A I^B$ (AB), $I^A I^O$ (A), $I^B I^O$ (B), $I^O I^O$ (O) — peluang masing-masing $1/4 = 25\\%$."
+    },
+    {
+      "no": 25,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Bioteknologi Modern",
+      "indikator_soal": "Menganalisis aplikasi rekayasa genetika dan dampak lingkungan.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Rekayasa Genetika</div><p>Bioteknologi modern memanfaatkan DNA rekombinan untuk menghasilkan insulin manusia oleh bakteri <em>E. coli</em> serta tanaman transgenik tahan hama.</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan terkait bioteknologi modern berikut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Insulin rekombinan membantu penderita diabetes melitus secara massal dan lebih murni.",
+        "Kultur jaringan tumbuhan menghasilkan bibit yang seragam secara genetik dalam waktu singkat.",
+        "Bioteknologi modern sama sekali tidak memiliki risiko ekologi terhadap keanekaragaman hayati."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Insulin rekombinan & kultur jaringan benar. Risiko ekologi (seperti erosi genetik/gulma super) tetap harus dikaji (Salah)."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Kalor & Pemuaian",
+      "indikator_soal": "Menghitung pertambahan panjang batang logam saat dipanaskan.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Pemuaian Panjang Logam</div><p>Sebatang baja sepanjang $2$ m bersuhu $20^\\circ$C dipanaskan hingga $120^\\circ$C. Koefisien muai panjang baja $\\alpha = 1,2 \\times 10^{-5}\\text{/}^\\circ\\text{C}$.</p>",
+      "pertanyaan": "Pertambahan panjang batang baja tersebut adalah ...",
+      "opsi": [
+        "1,2 mm",
+        "2,4 mm",
+        "3,6 mm",
+        "4,8 mm"
+      ],
+      "kunci": "B",
+      "pembahasan": "$\\Delta L = L_0 \\alpha \\Delta T = 2 \\times 1,2 \\times 10^{-5} \\times 100 = 2,4 \\times 10^{-3}$ m $= 2,4$ mm."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Getaran",
+      "indikator_soal": "Menghitung periode dan frekuensi bandul sederhana.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Percobaan Ayunan Bandul</div><table><tr><th>Percobaan</th><th>Jumlah Ayunan (n)</th><th>Waktu (t)</th></tr><tr><td>1</td><td>20</td><td>10 s</td></tr><tr><td>2</td><td>40</td><td>20 s</td></tr></table>",
+      "pertanyaan": "Periode ($T$) dan frekuensi ($f$) bandul tersebut secara berurutan adalah ...",
+      "opsi": [
+        "0,5 s dan 2 Hz",
+        "2 s dan 0,5 Hz",
+        "1 s dan 1 Hz",
+        "0,25 s dan 4 Hz"
+      ],
+      "kunci": "A",
+      "pembahasan": "$T = t/n = 10/20 = 0,5$ s. Frekuensi $f = 1/T = 2$ Hz."
+    },
+    {
+      "no": 28,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Klasifikasi Hewan",
+      "indikator_soal": "Membedakan kelas vertebrata berdasarkan suhu tubuh dan penutup tubuh.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Klasifikasi Vertebrata</div><p>Hewan bertulang belakang (vertebrata) dikelompokkan menjadi Pisces, Amphibia, Reptilia, Aves, dan Mammalia.</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang ciri hewan vertebrata berikut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Aves dan Mammalia termasuk hewan berdarah panas (homoioterm).",
+        "Paus dan lumba-lumba termasuk kelompok ikan (Pisces) karena hidup di laut.",
+        "Amphibia dewasa dapat bernapas menggunakan paru-paru dan kulit."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Aves & Mammalia homoioterm (Benar). Paus & lumba-lumba adalah **Mammalia** (Salah). Amphibia bernapas paru-paru & kulit lembap (Benar)."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Pencemaran Lingkungan",
+      "indikator_soal": "Menganalisis fenomena eutrofikasi pada ekosistem perairan.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Ledakan Alga di Sungai</div><p>Limbah pupuk pertanian kaya nitrat ($NO_3^-$) dan fosfat ($PO_4^{3-}$) mengalir ke danau hingga memicu pertumbuhan alga yang sangat cepat di permukaan.</p>",
+      "pertanyaan": "Dampak lanjutan dari eutrofikasi tersebut terhadap ikan di danau adalah ...",
+      "opsi": [
+        "Oksigen terlarut meningkat tajam sehingga ikan berkembang pesat",
+        "Alga mati membusuk dan menguras oksigen terlarut sehingga banyak ikan mati",
+        "Cahaya matahari menembus lebih dalam ke dasar danau",
+        "Air danau menjadi lebih jernih dan steril"
+      ],
+      "kunci": "B",
+      "pembahasan": "Dekomposisi alga yang mati menyerap oksigen terlarut (DO turun drastis) sehingga menyebabkan kematian biota air."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Pengukuran",
+      "indikator_soal": "Menentukan pasangan besaran turunan, satuan SI, dan alat ukur.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Besaran dan Satuan SI</div><p>Gunakan standar Sistem Internasional (SI) untuk mengecek ketepatan pasangan berikut.</p>",
+      "pertanyaan": "Pasangan besaran turunan dan satuan SI yang BENAR adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Gaya — Newton (N)",
+        "Tekanan — Pascal (Pa)",
+        "Energi / Usaha — Watt (W)",
+        "Kecepatan — meter per sekon (m/s)"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Satuan SI energi/usaha adalah **Joule (J)**, sedangkan Watt (W) adalah satuan **daya**."
+    }
+  ]
+}

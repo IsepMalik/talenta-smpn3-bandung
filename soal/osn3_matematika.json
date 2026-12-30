@@ -1,0 +1,602 @@
+{
+  "id": "osn3_matematika",
+  "judul": "Penjaringan OSN 3 - Matematika SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Bilangan - Modulo",
+      "indikator_soal": "Menentukan sisa pembagian bilangan berpangkat besar.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Aritmetika Modulo</div><p>Perhatikan sisa pembagian $2^1, 2^2, 2^3, 2^4, \\dots$ oleh $7$.</p>",
+      "pertanyaan": "Sisa pembagian $2^{100}$ oleh $7$ adalah ...",
+      "opsi": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "kunci": "B",
+      "pembahasan": "$2^3 = 8 \\equiv 1 \\pmod 7$. Jadi $2^{100} = (2^3)^{33} \\cdot 2^1 \\equiv 1^{33} \\cdot 2 = 2 \\pmod 7$."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Bilangan - KPK",
+      "indikator_soal": "Menentukan waktu menyala bersamaan menggunakan KPK.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Lampu Hias Taman</div><p>Lampu merah berkedip tiap 6 detik, kuning tiap 8 detik, dan hijau tiap 12 detik. Ketiganya menyala bersama pada pukul 19.00.00.</p>",
+      "pertanyaan": "Pada detik keberapa ketiganya kembali menyala bersamaan untuk yang pertama kali?",
+      "opsi": [
+        "18 detik",
+        "24 detik",
+        "36 detik",
+        "48 detik"
+      ],
+      "kunci": "B",
+      "pembahasan": "$\\text{KPK}(6, 8, 12) = 24$ detik."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Bilangan - Basis Bilangan",
+      "indikator_soal": "Mengonversi bilangan basis 2 (biner) ke basis 10 (desimal).",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Sistem Bilangan Biner</div><p>Dalam sistem komputer, bilangan biner $10110_2$ menggunakan basis 2.</p>",
+      "pertanyaan": "Nilai desimal dari bilangan biner $10110_2$ adalah ...",
+      "opsi": [
+        "18",
+        "20",
+        "22",
+        "26"
+      ],
+      "kunci": "C",
+      "pembahasan": "$1\\cdot 16 + 0\\cdot 8 + 1\\cdot 4 + 1\\cdot 2 + 0\\cdot 1 = 16 + 4 + 2 = 22$."
+    },
+    {
+      "no": 4,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Bilangan - Prima & Kuadrat",
+      "indikator_soal": "Mengidentifikasi sifat bilangan prima dan kuadrat sempurna.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Sifat Bilangan Bulat</div><p>Uji setiap pernyataan matematika di bawah ini.</p>",
+      "pertanyaan": "Pernyataan yang BENAR adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Satu-satunya bilangan prima genap adalah 2.",
+        "Jumlah dua bilangan ganjil selalu genap.",
+        "Hasil kali dua bilangan prima selalu berupa bilangan prima.",
+        "Bilangan 169 merupakan kuadrat sempurna ($13^2$)."
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Hasil kali dua bilangan prima adalah bilangan **komposit** (memiliki >2 faktor), bukan prima."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Bilangan - Deret Teleskopik",
+      "indikator_soal": "Menghitung jumlah pecahan bertingkat (teleskopik).",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Penjumlahan Teleskopik</div><p>Hitung nilai dari $\\frac{1}{1\\times 2} + \\frac{1}{2\\times 3} + \\frac{1}{3\\times 4} + \\dots + \\frac{1}{9\\times 10}$.</p>",
+      "pertanyaan": "Hasil penjumlahan tersebut adalah ...",
+      "opsi": [
+        "$\\frac{8}{9}$",
+        "$\\frac{9}{10}$",
+        "$\\frac{10}{11}$",
+        "$\\frac{1}{10}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Gunakan $\\frac{1}{n(n+1)} = \\frac{1}{n} - \\frac{1}{n+1}$. Saling mencoret menyisakan $1 - \\frac{1}{10} = \\frac{9}{10}$."
+    },
+    {
+      "no": 6,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Bilangan - Akar & Pangkat",
+      "indikator_soal": "Mengevaluasi sifat operasi pangkat bulat.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Operasi Eksponen</div><p>Periksa kesamaan eksponen berikut untuk $a \\neq 0$.</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan eksponen berikut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Nilai dari $5^0 + 5^{-1} = 1,2$.",
+        "Nilai dari $(2^3)^2 = 64$.",
+        "Nilai dari $3^2 + 3^3 = 3^5$."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "$1 + 0,2 = 1,2$ (Benar). $2^6 = 64$ (Benar). $9 + 27 = 36 \\neq 243$ (Salah)."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Aljabar - Persamaan Kuadrat",
+      "indikator_soal": "Menentukan jumlah dan hasil kali akar persamaan kuadrat.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Akar Persamaan Kuadrat</div><p>Diberikan persamaan kuadrat $x^2 - 7x + 12 = 0$ dengan akar-akar $x_1$ dan $x_2$.</p>",
+      "pertanyaan": "Nilai dari $x_1^2 + x_2^2$ adalah ...",
+      "opsi": [
+        "21",
+        "25",
+        "37",
+        "49"
+      ],
+      "kunci": "B",
+      "pembahasan": "$x_1+x_2=7$, $x_1 x_2=12$. Jadi $x_1^2+x_2^2 = (x_1+x_2)^2 - 2x_1 x_2 = 49 - 24 = 25$."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Aljabar - Grafik Garis",
+      "indikator_soal": "Menentukan gradien dan persamaan garis dari grafik Kartesius.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Grafik Garis Lurus</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 190' width='420' height='190' role='img' aria-label='Grafik garis lurus' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><g stroke='#e2e8f0' stroke-width='1'><line x1='80' y1='40' x2='340' y2='40'/><line x1='80' y1='80' x2='340' y2='80'/><line x1='80' y1='120' x2='340' y2='120'/><line x1='80' y1='160' x2='340' y2='160'/><line x1='120' y1='30' x2='120' y2='175'/><line x1='180' y1='30' x2='180' y2='175'/><line x1='240' y1='30' x2='240' y2='175'/><line x1='300' y1='30' x2='300' y2='175'/></g><line x1='80' y1='120' x2='340' y2='120' stroke='#334155' stroke-width='2'/><line x1='180' y1='30' x2='180' y2='175' stroke='#334155' stroke-width='2'/><line x1='100' y1='160' x2='320' y2='50' stroke='#dc2626' stroke-width='3'/><circle cx='180' cy='120' r='0'/><circle cx='120' cy='150' r='4' fill='#0f172a'/><circle cx='240' cy='90' r='4' fill='#0f172a'/><text x='246' y='84' font-size='10' font-weight='bold'>(2, 3)</text><circle cx='180' cy='120' r='4' fill='#15803d'/><text x='186' y='136' font-size='10' font-weight='bold'>(0, 0)</text><text x='210' y='18' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Grafik Garis Lurus melalui (0, 0) dan (2, 3)</text></svg></div>",
+      "pertanyaan": "Persamaan garis lurus yang melalui titik $(0,0)$ dan $(2,3)$ pada grafik adalah ...",
+      "opsi": [
+        "$y = \\frac{2}{3}x$",
+        "$y = \\frac{3}{2}x$",
+        "$y = 2x + 3$",
+        "$y = -\\frac{3}{2}x$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Gradien $m = (3-0)/(2-0) = 3/2$. Melalui $(0,0) \\Rightarrow c = 0$, sehingga $y = \\frac{3}{2}x$."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Aljabar - Deret Geometri",
+      "indikator_soal": "Menentukan suku ke-n barisan geometri kontekstual.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Pembelahan Bakteri</div><p>Satu bakteri membelah diri menjadi 2 setiap 20 menit. Pada pukul 08.00 terdapat 5 bakteri.</p>",
+      "pertanyaan": "Banyak bakteri pada pukul 10.00 (setelah 2 jam) adalah ...",
+      "opsi": [
+        "160 bakteri",
+        "240 bakteri",
+        "320 bakteri",
+        "640 bakteri"
+      ],
+      "kunci": "C",
+      "pembahasan": "2 jam = 120 menit = 6 kali pembelahan. $N = 5 \\times 2^6 = 5 \\times 64 = 320$ bakteri."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Aljabar - Perbandingan Senilai",
+      "indikator_soal": "Menyelesaikan masalah kecepatan, jarak, dan waktu berpapasan.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Berpapasan di Jalan</div><p>Kota A dan Kota B berjarak 180 km. Motor dari A melaju 50 km/jam dan motor dari B melaju 40 km/jam, berangkat bersamaan pukul 07.00.</p>",
+      "pertanyaan": "Pada pukul berapa kedua motor tersebut berpapasan?",
+      "opsi": [
+        "08.30",
+        "09.00",
+        "09.30",
+        "10.00"
+      ],
+      "kunci": "B",
+      "pembahasan": "$t = \\frac{180}{50 + 40} = \\frac{180}{90} = 2$ jam. Berpapasan pukul $07.00 + 2 = 09.00$."
+    },
+    {
+      "no": 11,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Aljabar - Faktorisasi",
+      "indikator_soal": "Memfaktorkan bentuk kuadrat dan selisih kuadrat.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Faktorisasi Aljabar</div><p>Periksa hasil pemfaktoran bentuk aljabar berikut.</p>",
+      "pertanyaan": "Pemfaktoran yang BENAR adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "$x^2 - 9 = (x - 3)(x + 3)$",
+        "$x^2 + 5x + 6 = (x + 2)(x + 3)$",
+        "$x^2 - 4x + 4 = (x + 2)^2$",
+        "$2x^2 + 6x = 2x(x + 3)$"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "$x^2 - 4x + 4 = (x - 2)^2$, bukan $(x + 2)^2$."
+    },
+    {
+      "no": 12,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Aljabar - Sistem Persamaan",
+      "indikator_soal": "Memeriksa penyelesaian SPLDV secara substitusi.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Sistem Persamaan Linear</div><p>Diketahui sistem persamaan $x + y = 10$ dan $x - y = 4$.</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan terkait penyelesaian sistem tersebut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Nilai $x = 7$ dan $y = 3$.",
+        "Nilai hasil kali $x \\cdot y = 21$.",
+        "Nilai dari $x^2 - y^2 = 44$."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "$2x = 14 \\Rightarrow x=7, y=3$ (Benar). $xy = 21$ (Benar). $x^2 - y^2 = 49 - 9 = 40$, bukan 44 (Salah)."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Geometri - Luas Gabungan",
+      "indikator_soal": "Menghitung luas daerah terarsir gabungan persegi panjang dan lingkaran.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Luas Daerah Terarsir</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 198' width='420' height='198' role='img' aria-label='Luas gabungan persegi panjang dan lingkaran' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><rect x='70' y='45' width='280' height='120' fill='#eff6ff' stroke='#1d4ed8' stroke-width='2.5'/><circle cx='130' cy='105' r='45' fill='#fff' stroke='#dc2626' stroke-width='2'/><circle cx='280' cy='105' r='45' fill='#fff' stroke='#dc2626' stroke-width='2'/><text x='210' y='32' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Persegi Panjang (28 cm × 14 cm) dengan 2 Lingkaran (r = 7 cm)</text><text x='210' y='184' text-anchor='middle' font-size='10' fill='#334155'>Hitung luas daerah biru di luar kedua lingkaran (π = 22/7)</text></svg></div>",
+      "pertanyaan": "Luas daerah biru di luar kedua lingkaran ($\\pi = \\frac{22}{7}$) adalah ...",
+      "opsi": [
+        "84 cm²",
+        "92 cm²",
+        "112 cm²",
+        "154 cm²"
+      ],
+      "kunci": "A",
+      "pembahasan": "$L_{\\text{pp}} = 28\\times 14 = 392$. $L_{2\\circ} = 2 \\times \\frac{22}{7}\\times 49 = 308$. Selisih $= 392 - 308 = 84\\text{ cm}^2$."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Geometri - Juring Lingkaran",
+      "indikator_soal": "Menghitung luas juring dan panjang busur lingkaran.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Juring Lingkaran</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 190' width='420' height='190' role='img' aria-label='Juring lingkaran 120 derajat' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><circle cx='210' cy='105' r='68' fill='#f1f5f9' stroke='#1e3a8a' stroke-width='2'/><path d='M 210 105 L 278 105 A 68 68 0 0 0 176 46 Z' fill='#fde047' stroke='#b45309' stroke-width='2'/><text x='228' y='78' font-size='12' font-weight='bold' fill='#92400e'>120°</text><text x='244' y='121' font-size='11' font-weight='bold'>r = 21 cm</text><text x='210' y='20' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Juring Lingkaran Bersudut Pusat 120°</text></svg></div>",
+      "pertanyaan": "Jika sudut pusat $120^\\circ$ dan $r = 21$ cm ($\\pi = \\frac{22}{7}$), maka luas juring dan panjang busurnya adalah ...",
+      "opsi": [
+        "462 cm² dan 44 cm",
+        "462 cm² dan 22 cm",
+        "231 cm² dan 44 cm",
+        "154 cm² dan 44 cm"
+      ],
+      "kunci": "A",
+      "pembahasan": "Rasio sudut $= 120/360 = 1/3$. Luas $= \\frac{1}{3}\\times \\frac{22}{7}\\times 441 = 462\\text{ cm}^2$. Busur $= \\frac{1}{3}\\times 2\\times \\frac{22}{7}\\times 21 = 44$ cm."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Geometri - Bangun Ruang (Prisma)",
+      "indikator_soal": "Menghitung volume prisma tegak segitiga siku-siku.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Volume Prisma Segitiga</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 190' width='420' height='190' role='img' aria-label='Prisma tegak segitiga' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><polygon points='80,150 170,150 125,80' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2.5'/><polygon points='240,150 330,150 285,80' fill='#bfdbfe' stroke='#1d4ed8' stroke-width='2.5'/><line x1='80' y1='150' x2='240' y2='150' stroke='#1d4ed8' stroke-width='2' stroke-dasharray='4,2'/><line x1='170' y1='150' x2='330' y2='150' stroke='#1d4ed8' stroke-width='2'/><line x1='125' y1='80' x2='285' y2='80' stroke='#1d4ed8' stroke-width='2'/><text x='125' y='168' text-anchor='middle' font-size='10' font-weight='bold'>alas = 8 cm, t_segitiga = 6 cm</text><text x='245' y='168' text-anchor='middle' font-size='10' font-weight='bold'>t_prisma = 15 cm</text><text x='210' y='24' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Prisma Tegak Segitiga</text></svg></div>",
+      "pertanyaan": "Volume prisma segitiga tersebut adalah ...",
+      "opsi": [
+        "240 cm³",
+        "360 cm³",
+        "480 cm³",
+        "720 cm³"
+      ],
+      "kunci": "B",
+      "pembahasan": "$L_{\\text{alas}} = \\frac{1}{2} \\times 8 \\times 6 = 24\\text{ cm}^2$. Volume $= 24 \\times 15 = 360\\text{ cm}^3$."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Geometri - Kerucut & Tabung",
+      "indikator_soal": "Membandingkan volume kerucut dan tabung berjari-jari dan tinggi sama.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Kerucut di dalam Tabung</div><p>Sebuah kerucut ditempatkan tepat di dalam tabung dengan alas dan tinggi yang persis sama. Volume tabung adalah $540\\text{ cm}^3$.</p>",
+      "pertanyaan": "Volume ruang kosong di <strong>luar kerucut namun di dalam tabung</strong> adalah ...",
+      "opsi": [
+        "180 cm³",
+        "270 cm³",
+        "360 cm³",
+        "405 cm³"
+      ],
+      "kunci": "C",
+      "pembahasan": "$V_{\\text{kerucut}} = \\frac{1}{3}V_{\\text{tabung}} = 180$. Ruang kosong $= 540 - 180 = 360\\text{ cm}^3$."
+    },
+    {
+      "no": 17,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Geometri - Sifat Bangun Datar",
+      "indikator_soal": "Mengidentifikasi sifat belah ketupat dan persegi panjang.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Sifat-Sifat Segiempat</div><p>Tinjau sifat diagonal dan sisi dari berbagai bangun datar segiempat.</p>",
+      "pertanyaan": "Sifat yang selalu dimiliki oleh <strong>belah ketupat</strong> adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Keempat sisinya sama panjang",
+        "Kedua diagonalnya berpotongan tegak lurus ($90^\\circ$)",
+        "Keempat sudutnya selalu $90^\\circ$",
+        "Diagonalnya saling membagi dua sama panjang"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Belah ketupat tidak harus memiliki sudut $90^\\circ$ (itu hanya terjadi jika ia berupa persegi)."
+    },
+    {
+      "no": 18,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Geometri - Sudut Berpelurus & Penyiku",
+      "indikator_soal": "Menentukan sudut penyiku, pelurus, dan bertolak belakang.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Hubungan Antarsudut</div><p>Diketahui sudut $A$ sebesar $35^\\circ$.</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang sudut $A$ tersebut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Sudut penyiku (komplemen) dari $A$ adalah $55^\\circ$.",
+        "Sudut pelurus (suplemen) dari $A$ adalah $145^\\circ$.",
+        "Sudut yang bertolak belakang dengan $A$ sebesar $145^\\circ$."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Penyiku: $90-35=55^\\circ$ (Benar). Pelurus: $180-35=145^\\circ$ (Benar). Bertolak belakang sama besar ($35^\\circ$), bukan $145^\\circ$ (Salah)."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Statistika - Diagram Lingkaran",
+      "indikator_soal": "Menghitung banyak siswa dari diagram lingkaran.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Survey Minat Siswa</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 190' width='420' height='190' role='img' aria-label='Diagram lingkaran minat ekstrakurikuler' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><text x='210' y='18' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Minat Ekstrakurikuler (Total 120 Siswa)</text><circle cx='140' cy='108' r='62' fill='#e2e8f0'/><path d='M140,108 L140,46 A62,62 0 0,1 202,108 Z' fill='#2563eb'/><path d='M140,108 L202,108 A62,62 0 0,1 140,170 Z' fill='#16a34a'/><path d='M140,108 L140,170 A62,62 0 0,1 78,108 Z' fill='#f59e0b'/><path d='M140,108 L78,108 A62,62 0 0,1 140,46 Z' fill='#dc2626'/><rect x='235' y='58' width='12' height='12' fill='#2563eb'/><text x='254' y='69' font-size='11'>Robotika (25%)</text><rect x='235' y='83' width='12' height='12' fill='#16a34a'/><text x='254' y='94' font-size='11'>Futsal (25%)</text><rect x='235' y='108' width='12' height='12' fill='#f59e0b'/><text x='254' y='119' font-size='11'>Pramuka (25%)</text><rect x='235' y='133' width='12' height='12' fill='#dc2626'/><text x='254' y='144' font-size='11'>Basket (25%)</text><text x='168' y='82' font-size='10' fill='#fff' font-weight='bold'>90°</text><text x='168' y='138' font-size='10' fill='#fff' font-weight='bold'>90°</text><text x='98' y='138' font-size='10' fill='#fff' font-weight='bold'>90°</text><text x='98' y='82' font-size='10' fill='#fff' font-weight='bold'>90°</text></svg></div>",
+      "pertanyaan": "Berdasarkan diagram lingkaran (total 120 siswa), jumlah seluruh siswa yang memilih <strong>Robotika atau Basket</strong> adalah ...",
+      "opsi": [
+        "30 siswa",
+        "45 siswa",
+        "60 siswa",
+        "75 siswa"
+      ],
+      "kunci": "C",
+      "pembahasan": "Robotika ($25\\%$) + Basket ($25\\%$) = $50\\%$. Jadi $50\\% \\times 120 = 60$ siswa."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Statistika - Mean Data",
+      "indikator_soal": "Menentukan nilai yang hilang dari rata-rata sekumpulan data.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Rata-Rata Lima Nilai</div><p>Lima nilai ulangan IPA siswa adalah $78, 84, 90, 82,$ dan $x$. Rata-rata kelima nilai tersebut adalah $84$.</p>",
+      "pertanyaan": "Nilai $x$ adalah ...",
+      "opsi": [
+        "82",
+        "84",
+        "86",
+        "88"
+      ],
+      "kunci": "C",
+      "pembahasan": "Total $= 5 \\times 84 = 420$. $78+84+90+82 = 334$. Jadi $x = 420 - 334 = 86$."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Statistika - Kuartil",
+      "indikator_soal": "Menentukan median dan kuartil bawah dari data tunggal berurut.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Data Skor Lomba</div><table><tr><th>Urutan Skor</th><td>12, 14, 15, 18, 20, 22, 25, 28, 30</td></tr></table>",
+      "pertanyaan": "Nilai kuartil bawah ($Q_1$) dan median ($Q_2$) berturut-turut adalah ...",
+      "opsi": [
+        "14,5 dan 20",
+        "14 dan 20",
+        "15 dan 22",
+        "14,5 dan 22"
+      ],
+      "kunci": "A",
+      "pembahasan": "9 data: $Q_2$ = data ke-5 = 20. Setengah bawah: $\\{12,14,15,18\\} \\Rightarrow Q_1 = (14+15)/2 = 14,5$."
+    },
+    {
+      "no": 22,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Statistika - Ukuran Pemusatan",
+      "indikator_soal": "Mengevaluasi mean, median, dan modus data nilai.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Nilai Kuis 7 Siswa</div><p>Data terurut: $6, 7, 7, 8, 8, 8, 12$.</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang data tersebut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Modus dan median data sama-sama bernilai 8.",
+        "Rata-rata (mean) data bernilai 8.",
+        "Jangkauan (range) data bernilai 5."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Modus = 8, median = 8 (Benar). Total = 56, mean = $56/7 = 8$ (Benar). Range = $12 - 6 = 6$, bukan 5 (Salah)."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Pengukuran - Kecepatan Rata-Rata",
+      "indikator_soal": "Menghitung kecepatan rata-rata perjalanan pergi-pulang.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Perjalanan Pergi–Pulang</div><p>Rudi bersepeda dari rumah ke sekolah (jarak 6 km) dengan kecepatan 12 km/jam, lalu pulang melewati rute sama dengan kecepatan 24 km/jam.</p>",
+      "pertanyaan": "Kecepatan rata-rata seluruh perjalanan pergi–pulang Rudi adalah ...",
+      "opsi": [
+        "15 km/jam",
+        "16 km/jam",
+        "18 km/jam",
+        "20 km/jam"
+      ],
+      "kunci": "B",
+      "pembahasan": "Total jarak = 12 km. Waktu pergi = $6/12 = 0,5$ jam; pulang = $6/24 = 0,25$ jam. Total waktu = $0,75$ jam. $v_{\\text{rata}} = 12/0,75 = 16$ km/jam."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Pengukuran - Skala & Luas",
+      "indikator_soal": "Menghitung luas sebenarnya dari peta berskala.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Denah Lapangan Sekolah</div><p>Pada denah berskala $1 : 200$, sebuah taman berbentuk persegi panjang berukuran $5$ cm $\\times$ $4$ cm.</p>",
+      "pertanyaan": "Luas sebenarnya taman sekolah tersebut adalah ...",
+      "opsi": [
+        "40 m²",
+        "80 m²",
+        "160 m²",
+        "400 m²"
+      ],
+      "kunci": "B",
+      "pembahasan": "Panjang asli $= 5 \\times 200\\text{ cm} = 10$ m; lebar asli $= 4 \\times 200\\text{ cm} = 8$ m. Luas $= 10 \\times 8 = 80\\text{ m}^2$."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Kombinatorik - Kombinasi",
+      "indikator_soal": "Menghitung banyak cara memilih tim perwakilan.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Seleksi Tim Cerdas Cermat</div><p>Dari 7 siswa berprestasi akan dipilih 3 siswa untuk membentuk satu tim perwakilan sekolah.</p>",
+      "pertanyaan": "Banyak susunan tim berbeda yang dapat dibentuk adalah ...",
+      "opsi": [
+        "21 tim",
+        "35 tim",
+        "42 tim",
+        "210 tim"
+      ],
+      "kunci": "B",
+      "pembahasan": "$C(7, 3) = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35$ tim."
+    },
+    {
+      "no": 26,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Kombinatorik - Peluang Dadu",
+      "indikator_soal": "Menganalisis peluang kejadian pada pelemparan 1 dadu bersisi 6.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Pelemparan Sebuah Dadu</div><p>Sebuah dadu seimbang bernomor 1 sampai 6 dilempar sekali.</p>",
+      "pertanyaan": "Pernyataan peluang yang BENAR adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Peluang muncul mata dadu prima adalah $\\frac{1}{2}$",
+        "Peluang muncul mata dadu lebih dari 4 adalah $\\frac{1}{3}$",
+        "Peluang muncul mata dadu genap adalah $\\frac{1}{3}$",
+        "Peluang muncul mata dadu faktor dari 6 adalah $\\frac{2}{3}$"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Prima: {2,3,5} = 3/6 = 1/2 (Benar). >4: {5,6} = 2/6 = 1/3 (Benar). Genap: {2,4,6} = 1/2 bukan 1/3 (Salah). Faktor 6: {1,2,3,6} = 4/6 = 2/3 (Benar)."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Kombinatorik - Frekuensi Harapan",
+      "indikator_soal": "Menghitung frekuensi harapan kejadian.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Uji Coba Koin</div><p>Dua koin seimbang dilempar bersamaan sebanyak 120 kali.</p>",
+      "pertanyaan": "Frekuensi harapan munculnya <strong>tepat 1 Angka dan 1 Gambar</strong> adalah ...",
+      "opsi": [
+        "30 kali",
+        "45 kali",
+        "60 kali",
+        "90 kali"
+      ],
+      "kunci": "C",
+      "pembahasan": "Ruang sampel = {AA, AG, GA, GG}. $P(1A1G) = 2/4 = 1/2$. $F_h = 120 \\times 1/2 = 60$ kali."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Kombinatorik - Prinsip Sarang Merpati",
+      "indikator_soal": "Menentukan jumlah pengambilan minimum agar pasti mendapat warna sama.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Laci Kaus Kaki</div><p>Di dalam laci gelap terdapat 6 kaus kaki hitam, 5 putih, dan 4 biru yang tercampur acak.</p>",
+      "pertanyaan": "Minimal berapa buah kaus kaki yang harus diambil tanpa melihat agar <strong>pasti</strong> mendapatkan sepasang (2 buah) berwarna sama?",
+      "opsi": [
+        "2 buah",
+        "3 buah",
+        "4 buah",
+        "7 buah"
+      ],
+      "kunci": "C",
+      "pembahasan": "Prinsip Sarang Merpati (Pigeonhole): ada 3 warna; pengambilan ke-4 pasti mengulang salah satu warna."
+    },
+    {
+      "no": 29,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Kombinatorik - Permutasi & Faktor",
+      "indikator_soal": "Menghitung banyak susunan huruf kata sederhana.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Penyusunan Huruf</div><p>Diberikan kata <strong>MATA</strong> (4 huruf dengan huruf A muncul 2 kali).</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang susunan huruf kata tersebut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Banyak susunan huruf berbeda dari kata MATA adalah 12.",
+        "Jika 4 huruf semuanya berbeda, banyak susunannya adalah $4! = 24$.",
+        "Banyak susunan huruf berbeda dari kata OSN adalah 3."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "$4!/2! = 12$ (Benar). $4! = 24$ (Benar). Kata OSN (3 huruf beda) = $3! = 6$, bukan 3 (Salah)."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-MTK",
+      "elemen": "Kombinatorik - Inklusi Eksklusi",
+      "indikator_soal": "Menghitung banyak bilangan kelipatan 2 atau 3 menggunakan diagram Venn / inklusi-eksklusi.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Kelipatan dari 1 sampai 30</div><p>Tinjau himpunan bilangan bulat dari $1$ sampai $30$.</p>",
+      "pertanyaan": "Pernyataan yang BENAR tentang bilangan dari 1 sampai 30 adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Banyak kelipatan 2 adalah 15 bilangan",
+        "Banyak kelipatan 3 adalah 10 bilangan",
+        "Banyak kelipatan 6 (keduanya) adalah 5 bilangan",
+        "Banyak kelipatan 2 atau 3 adalah 25 bilangan"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Inklusi-eksklusi: $|A \\cup B| = 15 + 10 - 5 = 20$ bilangan, bukan 25."
+    }
+  ]
+}
