@@ -1,0 +1,107 @@
+{
+  "id": "osn2_latihan",
+  "judul": "Latihan Soal OSN 2 SMP",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "Latihan",
+      "elemen": "Latihan - Bilangan",
+      "indikator_soal": "Memahami pengerjaan soal PG pada sesi latihan OSN 2.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 1 — Pilihan Ganda (Tidak Dinilai)</div><p>Sesi latihan berdurasi <strong>5 menit (5 soal)</strong> untuk membiasakan cara menjawab PG, PGK Multi-Jawaban, PGK Kategori (Benar/Salah), dan fitur <strong>Ragu-ragu</strong>.</p>",
+      "pertanyaan": "Jika $x = 5$, maka nilai dari $3x^2 - 4x + 2$ adalah ...",
+      "opsi": [
+        "55",
+        "57",
+        "60",
+        "65"
+      ],
+      "kunci": "B",
+      "pembahasan": "Substitusikan $x = 5$: $3(25) - 4(5) + 2 = 75 - 20 + 2 = 57$."
+    },
+    {
+      "no": 2,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "Latihan",
+      "elemen": "Latihan - IPA",
+      "indikator_soal": "Memilih lebih dari satu jawaban benar pada soal PGK MCMA.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 2 — PGK Multi-Jawaban</div><p>Pada soal kotak centang (<em>checkbox</em>), pilih <strong>semua</strong> jawaban yang benar.</p>",
+      "pertanyaan": "Manakah yang termasuk besaran pokok dalam Sistem Internasional (SI)?",
+      "opsi": [
+        "Panjang",
+        "Kecepatan",
+        "Waktu",
+        "Massa jenis"
+      ],
+      "kunci": [
+        0,
+        2
+      ],
+      "pembahasan": "Besaran pokok SI meliputi panjang (m), massa (kg), waktu (s), suhu (K), kuat arus (A), intensitas cahaya (cd), dan jumlah zat (mol). Kecepatan dan massa jenis adalah besaran turunan."
+    },
+    {
+      "no": 3,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "Latihan",
+      "elemen": "Latihan - IPS",
+      "indikator_soal": "Menentukan Benar atau Salah pada tiap pernyataan tabel.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 3 — Kategori Benar/Salah</div><p>Klik <strong>Benar</strong> atau <strong>Salah</strong> pada setiap baris pernyataan.</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang letak geografis Indonesia berikut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Indonesia terletak di antara Benua Asia dan Benua Australia.",
+        "Garis khatulistiwa melintasi Pulau Jawa bagian selatan.",
+        "Indonesia berada di antara Samudra Hindia dan Samudra Pasifik."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Indonesia diapit Benua Asia–Australia (Benar) dan Samudra Hindia–Pasifik (Benar). Garis khatulistiwa melintasi Sumatra, Kalimantan, Sulawesi, dan Papua, bukan Jawa bagian selatan (Salah)."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "Latihan",
+      "elemen": "Latihan - Grafik",
+      "indikator_soal": "Membaca informasi sederhana dari diagram batang.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 4 — Membaca Grafik Sederhana</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 400 210' width='400' height='210' role='img' aria-label='Diagram batang jumlah peserta klub OSN' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><line x1='55' y1='175' x2='380' y2='175' stroke='#334155' stroke-width='2'/><line x1='55' y1='25' x2='55' y2='175' stroke='#334155' stroke-width='2'/><text x='215' y='18' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Jumlah Peserta Klub OSN</text><rect x='85' y='95' width='55' height='80' fill='#2563eb' rx='3'/><text x='112' y='88' text-anchor='middle' font-size='11' fill='#0f172a'>20</text><text x='112' y='193' text-anchor='middle' font-size='11'>IPA</text><rect x='185' y='55' width='55' height='120' fill='#16a34a' rx='3'/><text x='212' y='48' text-anchor='middle' font-size='11' fill='#0f172a'>30</text><text x='212' y='193' text-anchor='middle' font-size='11'>Matematika</text><rect x='285' y='75' width='55' height='100' fill='#ea580c' rx='3'/><text x='312' y='68' text-anchor='middle' font-size='11' fill='#0f172a'>25</text><text x='312' y='193' text-anchor='middle' font-size='11'>IPS</text></svg></div>",
+      "pertanyaan": "Berapakah total seluruh peserta klub OSN berdasarkan diagram batang tersebut?",
+      "opsi": [
+        "65 siswa",
+        "70 siswa",
+        "75 siswa",
+        "80 siswa"
+      ],
+      "kunci": "C",
+      "pembahasan": "Total peserta = $20 + 30 + 25 = 75$ siswa."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "Latihan",
+      "elemen": "Latihan - Navigasi",
+      "indikator_soal": "Memahami fungsi tombol Ragu-ragu dan Daftar Soal.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Latihan 5 — Fitur Navigasi Ujian</div><p>Gunakan tombol <strong>Ragu-ragu</strong> untuk menandai soal yang masih ingin diperiksa kembali sebelum waktu habis.</p>",
+      "pertanyaan": "Apa yang terjadi saat waktu ujian utama mencapai 00:00:00?",
+      "opsi": [
+        "Semua jawaban otomatis terhapus",
+        "Jawaban terakhir otomatis terkirim ke server",
+        "Siswa harus mengulang dari nomor 1",
+        "Soal berubah menjadi acak"
+      ],
+      "kunci": "B",
+      "pembahasan": "Saat timer habis, sistem langsung mengunci ujian dan mengirimkan jawaban terakhir secara otomatis."
+    }
+  ]
+}

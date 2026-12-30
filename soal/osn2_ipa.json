@@ -1,0 +1,607 @@
+{
+  "id": "osn2_ipa",
+  "judul": "Penjaringan OSN 2 - IPA SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Pengukuran",
+      "indikator_soal": "Menentukan massa jenis benda dari data pengukuran volume dan massa.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Tabel Data Percobaan Pengukuran Benda Logam</div><table><tr><th>Benda</th><th>Massa (g)</th><th>Volume awal air (mL)</th><th>Volume akhir air (mL)</th></tr><tr><td>P</td><td>156</td><td>50</td><td>70</td></tr><tr><td>Q</td><td>135</td><td>40</td><td>90</td></tr><tr><td>R</td><td>216</td><td>60</td><td>80</td></tr></table>",
+      "pertanyaan": "Berdasarkan tabel, massa jenis benda P dan urutan massa jenis dari terbesar ke terkecil adalah ...",
+      "opsi": [
+        "$7,8\\text{ g/cm}^3$; R – P – Q",
+        "$7,8\\text{ g/cm}^3$; P – R – Q",
+        "$3,1\\text{ g/cm}^3$; Q – P – R",
+        "$10,8\\text{ g/cm}^3$; R – Q – P"
+      ],
+      "kunci": "A",
+      "pembahasan": "$\\rho_P = 156/(70-50)=156/20=7,8\\text{ g/cm}^3$. $\\rho_Q = 135/50=2,7\\text{ g/cm}^3$. $\\rho_R = 216/20=10,8\\text{ g/cm}^3$. Urutan terbesar: R – P – Q."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Gerak",
+      "indikator_soal": "Menghitung jarak tempuh total dari grafik kecepatan terhadap waktu.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Grafik Gerak Sebuah Mobil</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 222' width='420' height='222' role='img' aria-label='Grafik kecepatan terhadap waktu' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><line x1='55' y1='180' x2='390' y2='180' stroke='#334155' stroke-width='2'/><line x1='55' y1='25' x2='55' y2='180' stroke='#334155' stroke-width='2'/><g stroke='#e2e8f0' stroke-width='1'><line x1='55' y1='140' x2='380' y2='140'/><line x1='55' y1='100' x2='380' y2='100'/><line x1='55' y1='60' x2='380' y2='60'/><line x1='135' y1='30' x2='135' y2='180'/><line x1='215' y1='30' x2='215' y2='180'/><line x1='295' y1='30' x2='295' y2='180'/><line x1='375' y1='30' x2='375' y2='180'/></g><polyline points='55,180 135,100 295,100 375,180' fill='none' stroke='#2563eb' stroke-width='3'/><circle cx='135' cy='100' r='4' fill='#1d4ed8'/><circle cx='295' cy='100' r='4' fill='#1d4ed8'/><text x='220' y='18' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Grafik Kecepatan (v) terhadap Waktu (t)</text><text x='47' y='183' text-anchor='end' font-size='10'>0</text><text x='47' y='143' text-anchor='end' font-size='10'>5</text><text x='47' y='103' text-anchor='end' font-size='10'>10</text><text x='47' y='63' text-anchor='end' font-size='10'>15</text><text x='135' y='196' text-anchor='middle' font-size='10'>4</text><text x='215' y='196' text-anchor='middle' font-size='10'>8</text><text x='295' y='196' text-anchor='middle' font-size='10'>12</text><text x='375' y='196' text-anchor='middle' font-size='10'>16</text><text x='220' y='213' text-anchor='middle' font-size='11' fill='#334155'>Waktu t (sekon)</text><text x='16' y='105' text-anchor='middle' font-size='11' fill='#334155' transform='rotate(-90 16 105)'>v (m/s)</text></svg></div>",
+      "pertanyaan": "Jarak total yang ditempuh mobil selama 16 sekon berdasarkan grafik $v$-$t$ tersebut adalah ...",
+      "opsi": [
+        "80 m",
+        "100 m",
+        "120 m",
+        "160 m"
+      ],
+      "kunci": "C",
+      "pembahasan": "Jarak = luas trapesium = $\\frac{1}{2} \\times (a + b) \\times t = \\frac{1}{2} \\times (16 + 8) \\times 10 = 120$ m."
+    },
+    {
+      "no": 3,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Gerak",
+      "indikator_soal": "Menganalisis percepatan dan jenis gerak pada tiap segmen grafik v-t.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Analisis Grafik Kecepatan terhadap Waktu</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 222' width='420' height='222' role='img' aria-label='Grafik kecepatan terhadap waktu' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><line x1='55' y1='180' x2='390' y2='180' stroke='#334155' stroke-width='2'/><line x1='55' y1='25' x2='55' y2='180' stroke='#334155' stroke-width='2'/><g stroke='#e2e8f0' stroke-width='1'><line x1='55' y1='140' x2='380' y2='140'/><line x1='55' y1='100' x2='380' y2='100'/><line x1='55' y1='60' x2='380' y2='60'/><line x1='135' y1='30' x2='135' y2='180'/><line x1='215' y1='30' x2='215' y2='180'/><line x1='295' y1='30' x2='295' y2='180'/><line x1='375' y1='30' x2='375' y2='180'/></g><polyline points='55,180 135,100 295,100 375,180' fill='none' stroke='#2563eb' stroke-width='3'/><circle cx='135' cy='100' r='4' fill='#1d4ed8'/><circle cx='295' cy='100' r='4' fill='#1d4ed8'/><text x='220' y='18' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Grafik Kecepatan (v) terhadap Waktu (t)</text><text x='47' y='183' text-anchor='end' font-size='10'>0</text><text x='47' y='143' text-anchor='end' font-size='10'>5</text><text x='47' y='103' text-anchor='end' font-size='10'>10</text><text x='47' y='63' text-anchor='end' font-size='10'>15</text><text x='135' y='196' text-anchor='middle' font-size='10'>4</text><text x='215' y='196' text-anchor='middle' font-size='10'>8</text><text x='295' y='196' text-anchor='middle' font-size='10'>12</text><text x='375' y='196' text-anchor='middle' font-size='10'>16</text><text x='220' y='213' text-anchor='middle' font-size='11' fill='#334155'>Waktu t (sekon)</text><text x='16' y='105' text-anchor='middle' font-size='11' fill='#334155' transform='rotate(-90 16 105)'>v (m/s)</text></svg></div>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang gerak mobil pada grafik di atas!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Pada selang $t = 0$ s sampai $4$ s, mobil mengalami percepatan sebesar $2,5\\text{ m/s}^2$.",
+        "Pada selang $t = 4$ s sampai $12$ s, mobil dalam keadaan diam.",
+        "Pada selang $t = 12$ s sampai $16$ s, mobil mengalami perlambatan sebesar $-2,5\\text{ m/s}^2$."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "$0$–$4$ s: $a = (10-0)/4 = 2,5\\text{ m/s}^2$ (Benar). $4$–$12$ s: GLB kecepatan tetap $10$ m/s, bukan diam (Salah). $12$–$16$ s: $a = (0-10)/4 = -2,5\\text{ m/s}^2$ (Benar)."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Pesawat Sederhana",
+      "indikator_soal": "Menghitung gaya kuasa minimum dan keuntungan mekanis tuas.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Sistem Tuas Setimbang</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 202' width='420' height='202' role='img' aria-label='Skema tuas jenis pertama' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><polygon points='210,120 190,165 230,165' fill='#64748b'/><line x1='60' y1='120' x2='360' y2='120' stroke='#0f172a' stroke-width='6'/><rect x='75' y='82' width='44' height='38' fill='#ef4444' rx='3'/><text x='97' y='105' text-anchor='middle' font-size='11' font-weight='bold' fill='#fff'>w = 600 N</text><line x1='340' y1='120' x2='340' y2='165' stroke='#2563eb' stroke-width='3'/><polygon points='340,172 334,158 346,158' fill='#2563eb'/><text x='340' y='188' text-anchor='middle' font-size='11' font-weight='bold' fill='#1d4ed8'>F = ?</text><line x1='97' y1='138' x2='210' y2='138' stroke='#334155' stroke-width='1.5' stroke-dasharray='4,2'/><text x='153' y='152' text-anchor='middle' font-size='11' fill='#0f172a'>Lb = 0,5 m</text><line x1='210' y1='138' x2='340' y2='138' stroke='#334155' stroke-width='1.5' stroke-dasharray='4,2'/><text x='275' y='152' text-anchor='middle' font-size='11' fill='#0f172a'>Lk = 1,5 m</text><text x='210' y='28' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Skema Tuas Jenis I dalam Keadaan Setimbang</text></svg></div>",
+      "pertanyaan": "Agar tuas berada dalam keadaan setimbang, besar gaya kuasa $F$ yang diperlukan adalah ...",
+      "opsi": [
+        "150 N",
+        "200 N",
+        "300 N",
+        "400 N"
+      ],
+      "kunci": "B",
+      "pembahasan": "Syarat setimbang: $w \\times L_b = F \\times L_k \\Rightarrow 600 \\times 0,5 = F \\times 1,5 \\Rightarrow F = 300/1,5 = 200$ N."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Listrik DC",
+      "indikator_soal": "Menghitung hambatan pengganti dan arus total rangkaian campuran.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Rangkaian Listrik Campuran</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 200' width='420' height='200' role='img' aria-label='Rangkaian listrik campuran DC' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><rect x='70' y='50' width='280' height='120' fill='none' stroke='#334155' stroke-width='2.5'/><rect x='130' y='38' width='60' height='24' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='160' y='54' text-anchor='middle' font-size='11' font-weight='bold'>R1 = 6 Ω</text><rect x='230' y='38' width='60' height='24' fill='#dbeafe' stroke='#1d4ed8' stroke-width='2'/><text x='260' y='54' text-anchor='middle' font-size='11' font-weight='bold'>R2 = 6 Ω</text><line x1='210' y1='50' x2='210' y2='95' stroke='#334155' stroke-width='2'/><line x1='120' y1='50' x2='120' y2='95' stroke='#334155' stroke-width='2'/><line x1='120' y1='95' x2='210' y2='95' stroke='#334155' stroke-width='2'/><rect x='135' y='83' width='60' height='24' fill='#dcfce7' stroke='#15803d' stroke-width='2'/><text x='165' y='99' text-anchor='middle' font-size='11' font-weight='bold'>R3 = 6 Ω</text><rect x='175' y='158' width='70' height='24' fill='#fef3c7' stroke='#b45309' stroke-width='2'/><text x='210' y='174' text-anchor='middle' font-size='11' font-weight='bold'>V = 12 V</text><text x='210' y='24' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Rangkaian Campuran DC (R1 paralel R3, lalu seri R2)</text></svg></div>",
+      "pertanyaan": "Hambatan pengganti total dan kuat arus utama yang mengalir dari baterai adalah ...",
+      "opsi": [
+        "$9\\text{ }\\Omega$ dan $1,33$ A",
+        "$12\\text{ }\\Omega$ dan $1,00$ A",
+        "$18\\text{ }\\Omega$ dan $0,67$ A",
+        "$6\\text{ }\\Omega$ dan $2,00$ A"
+      ],
+      "kunci": "A",
+      "pembahasan": "$R_1 \\parallel R_3 = (6\\times 6)/(6+6) = 3\\text{ }\\Omega$. Seri dengan $R_2$: $R_{\\text{total}} = 3 + 6 = 9\\text{ }\\Omega$. Arus $I = V/R = 12/9 = 1,33$ A."
+    },
+    {
+      "no": 6,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Fluida",
+      "indikator_soal": "Menganalisis faktor yang memengaruhi tekanan hidrostatis dan gaya Archimedes.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Percobaan Fluida Statis</div><p>Tiga benda identik bermassa jenis berbeda dicelupkan ke dalam air tawar ($\\rho = 1.000\\text{ kg/m}^3$) dan larutan garam ($\\rho = 1.200\\text{ kg/m}^3$).</p>",
+      "pertanyaan": "Pernyataan yang BENAR tentang tekanan hidrostatis dan gaya apung adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Tekanan hidrostatis berbanding lurus dengan kedalaman zat cair.",
+        "Gaya apung tidak dipengaruhi massa jenis zat cair.",
+        "Benda yang sama mengalami gaya apung lebih besar di larutan garam daripada di air tawar.",
+        "Tekanan hidrostatis di dasar wadah berbentuk kerucut lebih besar daripada wadah silinder pada kedalaman sama."
+      ],
+      "kunci": [
+        0,
+        2
+      ],
+      "pembahasan": "$P_h = \\rho g h$ (sebanding dengan kedalaman, tidak bergantung bentuk wadah). $F_A = \\rho_{\\text{cair}} g V_{\\text{tercelup}}$, sehingga lebih besar di larutan garam."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Gelombang",
+      "indikator_soal": "Menghitung panjang gelombang dan cepat rambat gelombang transversal.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Gelombang pada Tali</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 190' width='420' height='190' role='img' aria-label='Grafik gelombang transversal' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><line x1='40' y1='100' x2='390' y2='100' stroke='#64748b' stroke-width='1.5'/><path d='M 40 100 Q 75 35 110 100 T 180 100 T 250 100 T 320 100 T 390 100' fill='none' stroke='#2563eb' stroke-width='3'/><line x1='40' y1='155' x2='250' y2='155' stroke='#0f172a' stroke-width='1.5' stroke-dasharray='4,2'/><text x='145' y='172' text-anchor='middle' font-size='11' font-weight='bold'>Jarak = 60 cm (1,5 gelombang)</text><text x='210' y='24' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Gelombang Transversal pada Tali (Periode T = 0,5 s)</text><text x='75' y='45' text-anchor='middle' font-size='10' fill='#1d4ed8'>A = 8 cm</text></svg></div>",
+      "pertanyaan": "Jika jarak $60$ cm ditempuh oleh $1,5$ gelombang dan periode $T = 0,5$ s, maka cepat rambat gelombang tersebut adalah ...",
+      "opsi": [
+        "40 cm/s",
+        "60 cm/s",
+        "80 cm/s",
+        "120 cm/s"
+      ],
+      "kunci": "C",
+      "pembahasan": "$1,5\\lambda = 60\\text{ cm} \\Rightarrow \\lambda = 40$ cm. Cepat rambat $v = \\lambda / T = 40 / 0,5 = 80$ cm/s."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Optika",
+      "indikator_soal": "Menentukan jarak bayangan dan sifat bayangan pada lensa cembung.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Pembentukan Bayangan Lensa Cembung</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 210' width='420' height='210' role='img' aria-label='Diagram lensa cembung' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><line x1='30' y1='110' x2='390' y2='110' stroke='#64748b' stroke-width='1.5' stroke-dasharray='5,3'/><ellipse cx='210' cy='110' rx='10' ry='75' fill='#bae6fd' stroke='#0284c7' stroke-width='2'/><circle cx='140' cy='110' r='3.5' fill='#0f172a'/><text x='140' y='128' text-anchor='middle' font-size='10'>F1</text><circle cx='70' cy='110' r='3.5' fill='#0f172a'/><text x='70' y='128' text-anchor='middle' font-size='10'>2F1</text><circle cx='280' cy='110' r='3.5' fill='#0f172a'/><text x='280' y='128' text-anchor='middle' font-size='10'>F2</text><circle cx='350' cy='110' r='3.5' fill='#0f172a'/><text x='350' y='128' text-anchor='middle' font-size='10'>2F2</text><line x1='95' y1='110' x2='95' y2='62' stroke='#dc2626' stroke-width='3'/><polygon points='95,55 90,67 100,67' fill='#dc2626'/><text x='95' y='48' text-anchor='middle' font-size='10' fill='#dc2626'>Benda (s = 30 cm)</text><text x='210' y='22' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Lensa Cembung (f = 20 cm)</text><text x='210' y='198' text-anchor='middle' font-size='10' fill='#334155'>Ruang benda berada antara F1 dan 2F1 (Ruang II)</text></svg></div>",
+      "pertanyaan": "Jarak bayangan $s'$ dan sifat bayangan yang terbentuk adalah ...",
+      "opsi": [
+        "$60$ cm; nyata, terbalik, diperbesar",
+        "$60$ cm; maya, tegak, diperbesar",
+        "$12$ cm; nyata, terbalik, diperkecil",
+        "$30$ cm; nyata, terbalik, sama besar"
+      ],
+      "kunci": "A",
+      "pembahasan": "$1/s' = 1/f - 1/s = 1/20 - 1/30 = 1/60 \\Rightarrow s' = 60$ cm ($+$ = nyata, terbalik). Perbesaran $M = 60/30 = 2\\times$ (diperbesar)."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Energi",
+      "indikator_soal": "Menghitung energi kinetik dan hukum kekekalan energi mekanik.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Benda Jatuh Bebas</div><p>Sebuah bola bermassa $0,5$ kg dijatuhkan tanpa kecepatan awal dari ketinggian $20$ m ($g = 10\\text{ m/s}^2$, gesekan udara diabaikan).</p>",
+      "pertanyaan": "Besar energi kinetik bola saat berada pada ketinggian $5$ m di atas tanah adalah ...",
+      "opsi": [
+        "25 J",
+        "50 J",
+        "75 J",
+        "100 J"
+      ],
+      "kunci": "C",
+      "pembahasan": "$E_M = mgh_0 = 0,5 \\times 10 \\times 20 = 100$ J. Di $h = 5$ m, $E_P = 0,5 \\times 10 \\times 5 = 25$ J, maka $E_K = 100 - 25 = 75$ J."
+    },
+    {
+      "no": 10,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Kimia - Zat & Kalor",
+      "indikator_soal": "Menganalisis perubahan wujud dan kalor pada grafik pemanasan es.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Grafik Pemanasan Es menjadi Uap</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 210' width='420' height='210' role='img' aria-label='Grafik pemanasan es menjadi uap' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><line x1='55' y1='175' x2='385' y2='175' stroke='#334155' stroke-width='2'/><line x1='55' y1='25' x2='55' y2='175' stroke='#334155' stroke-width='2'/><polyline points='55,155 115,125 205,125 305,55 375,55' fill='none' stroke='#dc2626' stroke-width='3'/><text x='85' y='133' font-size='10' font-weight='bold'>AB</text><text x='160' y='118' font-size='10' font-weight='bold'>BC (0°C)</text><text x='245' y='88' font-size='10' font-weight='bold'>CD</text><text x='340' y='48' font-size='10' font-weight='bold'>DE (100°C)</text><text x='47' y='158' text-anchor='end' font-size='10'>-10</text><text x='47' y='128' text-anchor='end' font-size='10'>0</text><text x='47' y='58' text-anchor='end' font-size='10'>100</text><text x='220' y='18' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Grafik Pemanasan 500 g Es menjadi Uap Air</text><text x='220' y='198' text-anchor='middle' font-size='11'>Kalor yang diberikan (Q)</text></svg></div>",
+      "pertanyaan": "Tentukan kebenaran pernyataan terkait grafik pemanasan tersebut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Pada segmen BC, suhu tidak naik karena kalor digunakan untuk meleburkan es.",
+        "Pada segmen CD, wujud zat seluruhnya berupa gas.",
+        "Pada segmen DE, kalor yang diperlukan dihitung menggunakan rumus $Q = m \\cdot U$."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "BC adalah peleburan es ($0^\\circ$C tetap, Benar). CD adalah pemanasan air cair, bukan gas (Salah). DE adalah pendidihan/penguapan air ($Q = m \\cdot U$, Benar)."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Kimia - Zat & Kalor",
+      "indikator_soal": "Menghitung kalor untuk menaikkan suhu air menggunakan kalor jenis.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Pemanasan Air</div><p>Air bermassa $2$ kg dipanaskan dari suhu $25^\\circ$C menjadi $75^\\circ$C. Diketahui kalor jenis air $c = 4.200\\text{ J/(kg}^\\circ\\text{C)}$.</p>",
+      "pertanyaan": "Kalor yang diserap air selama pemanasan adalah ...",
+      "opsi": [
+        "210 kJ",
+        "420 kJ",
+        "504 kJ",
+        "630 kJ"
+      ],
+      "kunci": "B",
+      "pembahasan": "$Q = m c \\Delta T = 2 \\times 4.200 \\times (75-25) = 420.000$ J $= 420$ kJ."
+    },
+    {
+      "no": 12,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Kimia - Perubahan Materi",
+      "indikator_soal": "Membedakan perubahan fisika dan perubahan kimia.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Daftar Peristiwa Sehari-hari</div><p>Amati beberapa peristiwa perubahan materi di lingkungan rumah dan laboratorium.</p>",
+      "pertanyaan": "Manakah peristiwa yang termasuk <strong>perubahan kimia</strong>? (pilih semua yang benar)",
+      "opsi": [
+        "Pembakaran kayu menjadi arang",
+        "Penguapan alkohol di udara terbuka",
+        "Perkaratan paku besi di tempat lembap",
+        "Pelelehan lilin saat dipanaskan"
+      ],
+      "kunci": [
+        0,
+        2
+      ],
+      "pembahasan": "Perubahan kimia menghasilkan zat baru: kayu terbakar (arang/gas) dan besi berkarat ($\\text{Fe}_2\\text{O}_3$). Penguapan dan pelelehan hanya berubah wujud (fisika)."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Listrik Statis & Magnet",
+      "indikator_soal": "Menghitung tegangan sekunder transformator ideal.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Data Transformator Ideal</div><table><tr><th>Besaran</th><th>Kumparan Primer</th><th>Kumparan Sekunder</th></tr><tr><td>Jumlah lilitan</td><td>1.000</td><td>250</td></tr><tr><td>Tegangan</td><td>220 V</td><td>?</td></tr></table>",
+      "pertanyaan": "Besar tegangan keluaran pada kumparan sekunder dan jenis transformator tersebut adalah ...",
+      "opsi": [
+        "55 V, step-down",
+        "55 V, step-up",
+        "880 V, step-down",
+        "880 V, step-up"
+      ],
+      "kunci": "A",
+      "pembahasan": "$V_s = V_p \\times (N_s/N_p) = 220 \\times (250/1.000) = 55$ V. Karena $V_s < V_p$, disebut trafo *step-down*."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Energi Listrik",
+      "indikator_soal": "Menghitung biaya pemakaian energi listrik bulanan.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Rekening Listrik Rumah Tangga</div><table><tr><th>Alat</th><th>Jumlah</th><th>Daya</th><th>Lama/hari</th></tr><tr><td>Lampu LED</td><td>4</td><td>10 W</td><td>10 jam</td></tr><tr><td>TV</td><td>1</td><td>100 W</td><td>6 jam</td></tr></table>",
+      "pertanyaan": "Jika tarif listrik Rp1.500/kWh, biaya pemakaian kedua alat tersebut selama 30 hari adalah ...",
+      "opsi": [
+        "Rp30.000",
+        "Rp45.000",
+        "Rp60.000",
+        "Rp90.000"
+      ],
+      "kunci": "B",
+      "pembahasan": "Energi/hari: lampu $= 4\\times 10\\times 10 = 400$ Wh; TV $= 600$ Wh. Total $= 1.000$ Wh $= 1$ kWh/hari. Selama 30 hari $= 30$ kWh $\\times$ Rp1.500 $= $ Rp45.000."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "IPBA - Tata Surya",
+      "indikator_soal": "Menganalisis penyebab terjadinya pergantian musim dan gerhana.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Fenomena Bumi dan Bulan</div><p>Sumbu rotasi Bumi miring sebesar $23,5^\\circ$ terhadap garis tegak lurus bidang ekliptika saat berevolusi mengelilingi Matahari.</p>",
+      "pertanyaan": "Akibat utama kemiringan sumbu rotasi Bumi disertai revolusi terhadap Matahari adalah ...",
+      "opsi": [
+        "Pergantian siang dan malam",
+        "Gerak semu harian Matahari",
+        "Perbedaan lamanya siang dan malam serta pergantian musim",
+        "Pembelokan arah angin pasat"
+      ],
+      "kunci": "C",
+      "pembahasan": "Kemiringan $23,5^\\circ$ saat revolusi menyebabkan perbedaan durasi siang–malam dan pergantian musim di belahan Bumi utara dan selatan."
+    },
+    {
+      "no": 16,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "IPBA - Atmosfer",
+      "indikator_soal": "Mengidentifikasi fungsi lapisan atmosfer Bumi.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Lapisan Atmosfer Bumi</div><p>Atmosfer terdiri atas troposfer, stratosfer, mesosfer, termosfer, dan eksosfer.</p>",
+      "pertanyaan": "Pernyataan yang tepat tentang lapisan atmosfer adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Peristiwa cuaca seperti hujan dan awan terjadi di troposfer.",
+        "Lapisan ozon ($O_3$) utama berada di stratosfer.",
+        "Meteor terbakar habis terutama di lapisan troposfer.",
+        "Aurora terjadi di lapisan termosfer/ionosfer."
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Cuaca di troposfer (Benar), ozon di stratosfer (Benar), meteor terbakar di mesosfer (Salah), aurora di termosfer (Benar)."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Ekologi",
+      "indikator_soal": "Memprediksi dampak perubahan populasi pada jaring-jaring makanan.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Interaksi Ekosistem Sawah</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 192' width='420' height='192' role='img' aria-label='Jaring-jaring makanan ekosistem sawah' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><defs><marker id='arr' markerWidth='8' markerHeight='6' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#334155'/></marker></defs><text x='210' y='22' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Jaring-Jaring Makanan Ekosistem Sawah</text><rect x='30' y='92' width='68' height='30' rx='6' fill='#dcfce7' stroke='#16a34a'/><text x='64' y='111' text-anchor='middle' font-size='11' font-weight='bold'>Padi</text><rect x='138' y='48' width='74' height='28' rx='6' fill='#fef3c7' stroke='#d97706'/><text x='175' y='66' text-anchor='middle' font-size='11'>Tikus</text><rect x='138' y='94' width='74' height='28' rx='6' fill='#fef3c7' stroke='#d97706'/><text x='175' y='112' text-anchor='middle' font-size='11'>Belalang</text><rect x='138' y='140' width='74' height='28' rx='6' fill='#fef3c7' stroke='#d97706'/><text x='175' y='158' text-anchor='middle' font-size='11'>Pipit</text><rect x='252' y='72' width='64' height='28' rx='6' fill='#fee2e2' stroke='#dc2626'/><text x='284' y='90' text-anchor='middle' font-size='11'>Ular</text><rect x='252' y='124' width='64' height='28' rx='6' fill='#e0e7ff' stroke='#4338ca'/><text x='284' y='142' text-anchor='middle' font-size='11'>Katak</text><rect x='342' y='94' width='58' height='30' rx='6' fill='#f3e8ff' stroke='#7e22ce'/><text x='371' y='113' text-anchor='middle' font-size='11' font-weight='bold'>Elang</text><line x1='98' y1='102' x2='136' y2='66' stroke='#334155' marker-end='url(#arr)'/><line x1='98' y1='108' x2='136' y2='108' stroke='#334155' marker-end='url(#arr)'/><line x1='98' y1='114' x2='136' y2='152' stroke='#334155' marker-end='url(#arr)'/><line x1='212' y1='62' x2='250' y2='82' stroke='#334155' marker-end='url(#arr)'/><line x1='212' y1='108' x2='250' y2='136' stroke='#334155' marker-end='url(#arr)'/><line x1='212' y1='154' x2='340' y2='116' stroke='#334155' marker-end='url(#arr)'/><line x1='284' y1='124' x2='284' y2='102' stroke='#334155' marker-end='url(#arr)'/><line x1='316' y1='86' x2='340' y2='104' stroke='#334155' marker-end='url(#arr)'/></svg></div>",
+      "pertanyaan": "Jika populasi <strong>ular</strong> di sawah dibasmi habis, dampak paling cepat yang terjadi adalah ...",
+      "opsi": [
+        "Populasi tikus dan katak menurun drastis",
+        "Populasi tikus dan katak meningkat sehingga populasi padi terancam turun",
+        "Populasi elang meningkat pesat karena bebas pesaing",
+        "Populasi belalang meningkat pesat karena katak punah"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ular memangsa tikus dan katak. Jika ular hilang, tikus dan katak meningkat sehingga padi (makanan tikus) berkurang."
+    },
+    {
+      "no": 18,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Ekologi",
+      "indikator_soal": "Menentukan tingkat trofik organisme dalam jaring-jaring makanan.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Tingkat Trofik Sawah</div><div style='text-align:center;margin:8px 0'><svg viewBox='0 0 420 192' width='420' height='192' role='img' aria-label='Jaring-jaring makanan ekosistem sawah' style='max-width:100%;height:auto;background:#ffffff;border:1px solid #d5e0ec;border-radius:8px'><defs><marker id='arr' markerWidth='8' markerHeight='6' refX='7' refY='3' orient='auto'><polygon points='0 0, 8 3, 0 6' fill='#334155'/></marker></defs><text x='210' y='22' text-anchor='middle' font-size='12' font-weight='bold' fill='#0f172a'>Jaring-Jaring Makanan Ekosistem Sawah</text><rect x='30' y='92' width='68' height='30' rx='6' fill='#dcfce7' stroke='#16a34a'/><text x='64' y='111' text-anchor='middle' font-size='11' font-weight='bold'>Padi</text><rect x='138' y='48' width='74' height='28' rx='6' fill='#fef3c7' stroke='#d97706'/><text x='175' y='66' text-anchor='middle' font-size='11'>Tikus</text><rect x='138' y='94' width='74' height='28' rx='6' fill='#fef3c7' stroke='#d97706'/><text x='175' y='112' text-anchor='middle' font-size='11'>Belalang</text><rect x='138' y='140' width='74' height='28' rx='6' fill='#fef3c7' stroke='#d97706'/><text x='175' y='158' text-anchor='middle' font-size='11'>Pipit</text><rect x='252' y='72' width='64' height='28' rx='6' fill='#fee2e2' stroke='#dc2626'/><text x='284' y='90' text-anchor='middle' font-size='11'>Ular</text><rect x='252' y='124' width='64' height='28' rx='6' fill='#e0e7ff' stroke='#4338ca'/><text x='284' y='142' text-anchor='middle' font-size='11'>Katak</text><rect x='342' y='94' width='58' height='30' rx='6' fill='#f3e8ff' stroke='#7e22ce'/><text x='371' y='113' text-anchor='middle' font-size='11' font-weight='bold'>Elang</text><line x1='98' y1='102' x2='136' y2='66' stroke='#334155' marker-end='url(#arr)'/><line x1='98' y1='108' x2='136' y2='108' stroke='#334155' marker-end='url(#arr)'/><line x1='98' y1='114' x2='136' y2='152' stroke='#334155' marker-end='url(#arr)'/><line x1='212' y1='62' x2='250' y2='82' stroke='#334155' marker-end='url(#arr)'/><line x1='212' y1='108' x2='250' y2='136' stroke='#334155' marker-end='url(#arr)'/><line x1='212' y1='154' x2='340' y2='116' stroke='#334155' marker-end='url(#arr)'/><line x1='284' y1='124' x2='284' y2='102' stroke='#334155' marker-end='url(#arr)'/><line x1='316' y1='86' x2='340' y2='104' stroke='#334155' marker-end='url(#arr)'/></svg></div>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang peran organisme pada gambar!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Padi berperan sebagai produsen (tingkat trofik I).",
+        "Katak dapat berperan sebagai konsumen sekunder (tingkat trofik III).",
+        "Ular hanya menerima energi langsung dari tumbuhan padi."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Padi adalah produsen (Benar). Rantai Padi → Belalang → Katak menempatkan katak sebagai konsumen II/trofik III (Benar). Ular makan tikus/katak, bukan padi (Salah)."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Organisasi Kehidupan",
+      "indikator_soal": "Membedakan struktur organel sel tumbuhan dan sel hewan.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Perbandingan Organel Sel</div><table><tr><th>Organel</th><th>Sel X</th><th>Sel Y</th></tr><tr><td>Dinding sel</td><td>Ada</td><td>Tidak ada</td></tr><tr><td>Kloroplas</td><td>Ada</td><td>Tidak ada</td></tr><tr><td>Mitokondria</td><td>Ada</td><td>Ada</td></tr><tr><td>Sentriol</td><td>Tidak ada</td><td>Ada</td></tr></table>",
+      "pertanyaan": "Berdasarkan tabel, Sel X dan fungsi utama mitokondria secara berurutan adalah ...",
+      "opsi": [
+        "Sel hewan; sintesis protein",
+        "Sel tumbuhan; respirasi seluler penghasil ATP",
+        "Sel tumbuhan; pengangkutan zat keluar sel",
+        "Sel bakteri; fotosintesis"
+      ],
+      "kunci": "B",
+      "pembahasan": "Dinding sel dan kloroplas menandakan Sel X adalah sel tumbuhan. Mitokondria berfungsi untuk respirasi seluler menghasilkan energi (ATP)."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Klasifikasi",
+      "indikator_soal": "Menggunakan kunci determinasi untuk mengidentifikasi makhluk hidup.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Kunci Determinasi Tumbuhan</div><ol><li>a. Berpembuluh → 2; b. Tidak berpembuluh → Lumut</li><li>a. Menghasilkan spora → Paku; b. Menghasilkan biji → 3</li><li>a. Biji terbuka → Gymnospermae; b. Biji tertutup → 4</li><li>a. Berkeping satu → Monokotil; b. Berkeping dua → Dikotil</li></ol>",
+      "pertanyaan": "Urutan identifikasi yang tepat untuk tanaman <strong>mangga</strong> adalah ...",
+      "opsi": [
+        "1a – 2a",
+        "1a – 2b – 3a",
+        "1a – 2b – 3b – 4a",
+        "1a – 2b – 3b – 4b"
+      ],
+      "kunci": "D",
+      "pembahasan": "Mangga adalah tumbuhan berpembuluh (1a), berbiji (2b), biji tertutup (3b), dan berkeping dua/dikotil (4b)."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Struktur Tumbuhan",
+      "indikator_soal": "Menjelaskan jaringan pengangkut dan mekanisme fotosintesis.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Penampang Batang Dikotil</div><p>Pada batang dikotil, kambium terletak di antara dua jaringan pengangkut yang tersusun melingkar teratur.</p>",
+      "pertanyaan": "Pasangan jaringan dan fungsinya yang benar adalah ...",
+      "opsi": [
+        "Xilem mengangkut air & mineral dari akar ke daun; floem mengangkut hasil fotosintesis dari daun ke seluruh tubuh",
+        "Xilem mengangkut glukosa dari daun; floem mengangkut air dari akar",
+        "Kambium berfungsi melindungi daun dari penguapan",
+        "Stomata berfungsi menyerap air dari dalam tanah"
+      ],
+      "kunci": "A",
+      "pembahasan": "Xilem (bagian dalam) mengangkut air dan unsur hara dari akar ke daun, sedangkan floem (bagian luar) mengedarkan hasil fotosintesis."
+    },
+    {
+      "no": 22,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Sistem Pencernaan",
+      "indikator_soal": "Mengidentifikasi enzim pencernaan beserta organ penghasil dan fungsinya.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Proses Pencernaan Kimiawi</div><p>Enzim pencernaan memecah molekul makanan kompleks menjadi molekul sederhana agar dapat diserap usus halus.</p>",
+      "pertanyaan": "Pasangan enzim dan fungsinya yang BENAR adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Ptialin (amilase mulut): memecah amilum menjadi maltosa",
+        "Pepsin (lambung): memecah lemak menjadi asam lemak",
+        "Lipase (pankreas): memecah lemak menjadi asam lemak dan gliserol",
+        "Tripsin (pankreas): memecah protein menjadi peptida"
+      ],
+      "kunci": [
+        0,
+        2,
+        3
+      ],
+      "pembahasan": "Pepsin memecah protein menjadi pepton, bukan lemak. Ptialin, lipase, dan trypsin tepat sesuai fungsinya."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Sistem Pernapasan",
+      "indikator_soal": "Membedakan mekanisme inspirasi dan ekspirasi pernapasan perut.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Mekanisme Pernapasan Manusia</div><p>Saat seorang siswa menarik napas dalam-dalam (inspirasi pernapasan perut), terjadi perubahan pada otot diafragma dan tekanan rongga dada.</p>",
+      "pertanyaan": "Peristiwa yang terjadi saat inspirasi pernapasan perut adalah ...",
+      "opsi": [
+        "Diafragma berelaksasi (melengkung), tekanan rongga dada membesar",
+        "Diafragma berkontraksi (mendatar), volume rongga dada membesar, tekanan mengecil",
+        "Otot antar tulang rusuk mengendur, udara keluar",
+        "Volume paru-paru mengecil sehingga oksigen berdifusi masuk"
+      ],
+      "kunci": "B",
+      "pembahasan": "Inspirasi perut: diafragma berkontraksi → mendatar → volume rongga dada membesar → tekanan mengecil → udara masuk."
+    },
+    {
+      "no": 24,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Sistem Peredaran Darah",
+      "indikator_soal": "Menganalisis fungsi komponen darah dan pembuluh darah.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Tabel Uji Darah Sederhana</div><table><tr><th>Komponen</th><th>Jumlah normal (/mm³)</th><th>Ciri utama</th></tr><tr><td>Eritrosit</td><td>4,5–5,5 juta</td><td>Mengandung hemoglobin</td></tr><tr><td>Leukosit</td><td>5.000–10.000</td><td>Memiliki inti sel</td></tr><tr><td>Trombosit</td><td>200.000–400.000</td><td>Fragmen sel tanpa inti</td></tr></table>",
+      "pertanyaan": "Tentukan kebenaran pernyataan terkait sistem peredaran darah berikut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Arteri selalu membawa darah yang kaya oksigen ($O_2$).",
+        "Kekurangan eritrosit atau hemoglobin dapat menyebabkan anemia.",
+        "Trombosit berperan dalam proses pembekuan darah saat terjadi luka."
+      ],
+      "kunci": [
+        1,
+        0,
+        0
+      ],
+      "pembahasan": "Arteri pulmonalis membawa darah kaya $CO_2$ menuju paru-paru (Salah). Anemia akibat kurang eritrosit/Hb (Benar). Trombosit berperan dalam pembekuan darah (Benar)."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Sistem Ekskresi",
+      "indikator_soal": "Menghubungkan proses pembentukan urine dengan bagian nefron.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Proses Pembentukan Urine di Ginjal</div><p>Urine terbentuk melalui tiga tahapan berurutan: filtrasi, reabsorpsi, dan augmentasi.</p>",
+      "pertanyaan": "Tahap reabsorpsi zat yang masih berguna (seperti glukosa dan asam amino) berlangsung di bagian ...",
+      "opsi": [
+        "Glomerulus",
+        "Tubulus kontortus proksimal",
+        "Tubulus pengumpul (kolektivus)",
+        "Ureter"
+      ],
+      "kunci": "B",
+      "pembahasan": "Filtrasi di glomerulus, reabsorpsi utama (glukosa, asam amino, air) di tubulus kontortus proksimal, augmentasi di tubulus distal."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Pewarisan Sifat",
+      "indikator_soal": "Menghitung rasio fenotipe persilangan monohibrid dominansi penuh.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Persilangan Mendel</div><p>Tanaman kacang ercis berbiji bulat (<strong>BB</strong>) disilangkan dengan berbiji kisut (<strong>bb</strong>), menghasilkan F1 seluruhnya bulat (Bb). Kemudian F1 disilangkan sesamanya menghasilkan 160 tanaman F2.</p>",
+      "pertanyaan": "Jumlah tanaman F2 yang diperkirakan memiliki fenotipe <strong>berbiji bulat</strong> adalah ...",
+      "opsi": [
+        "40 tanaman",
+        "80 tanaman",
+        "120 tanaman",
+        "160 tanaman"
+      ],
+      "kunci": "C",
+      "pembahasan": "F1 × F1: Bb × Bb → 1 BB : 2 Bb : 1 bb. Rasio bulat : kisut = 3 : 1. Jadi $3/4 \\times 160 = 120$ tanaman bulat."
+    },
+    {
+      "no": 27,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Pewarisan Sifat",
+      "indikator_soal": "Menentukan rasio genotipe dan fenotipe persilangan dihibrid.",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Persilangan Dihibrid (BbKk × BbKk)</div><p>B = bulat (dominan terhadap b = kisut); K = kuning (dominan terhadap k = hijau). Persilangan sesama heterozigot menghasilkan 16 kombinasi.</p>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang keturunan F2 berikut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Rasio fenotipe F2 adalah $9 : 3 : 3 : 1$.",
+        "Jumlah kombinasi genotipe bulat-hijau (BBkk atau Bbkk) adalah 3 dari 16.",
+        "Peluang munculnya individu kisut-hijau (bbkk) adalah $3/16$."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Dihibrid klasik BbKk × BbKk: rasio $9:3:3:1$ (Benar), bulat-hijau = $3/16$ (Benar), kisut-hijau (bbkk) = $1/16$ bukan $3/16$ (Salah)."
+    },
+    {
+      "no": 28,
+      "tipe": "PGK_MCMA",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Biologi - Bioteknologi",
+      "indikator_soal": "Mengidentifikasi mikroorganisme pada produk bioteknologi konvensional.",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Produk Bioteknologi Pangan</div><p>Bioteknologi konvensional memanfaatkan fermentasi oleh jamur atau bakteri untuk meningkatkan nilai gizi pangan.</p>",
+      "pertanyaan": "Pasangan produk dan mikroorganisme yang TEPAT adalah ... (pilih semua yang benar)",
+      "opsi": [
+        "Tempe — <em>Rhizopus oryzae</em>",
+        "Yoghurt — <em>Lactobacillus bulgaricus</em>",
+        "Tapai singkong — <em>Saccharomyces cerevisiae</em>",
+        "Kecap — <em>Acetobacter xylinum</em>"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Kecap dibuat menggunakan <em>Aspergillus wentii</em>, sedangkan <em>Acetobacter xylinum</em> digunakan untuk <em>nata de coco</em>."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Fisika - Hukum Newton",
+      "indikator_soal": "Menghitung percepatan benda akibat beberapa gaya yang bekerja.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Gaya pada Balok</div><p>Sebuah balok bermassa $4$ kg di atas lantai licin ditarik ke kanan dengan gaya $F_1 = 26$ N dan $F_2 = 10$ N, serta ke kiri dengan gaya $F_3 = 16$ N.</p>",
+      "pertanyaan": "Besar dan arah percepatan balok tersebut adalah ...",
+      "opsi": [
+        "$5\\text{ m/s}^2$ ke kanan",
+        "$5\\text{ m/s}^2$ ke kiri",
+        "$10\\text{ m/s}^2$ ke kanan",
+        "$3\\text{ m/s}^2$ ke kanan"
+      ],
+      "kunci": "A",
+      "pembahasan": "$\\Sigma F = 26 + 10 - 16 = 20$ N ke kanan. $a = \\Sigma F / m = 20 / 4 = 5\\text{ m/s}^2$ ke kanan."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_KATEGORI",
+      "indikator_rapor": "OSN-IPA",
+      "elemen": "Kimia - Asam Basa & Campuran",
+      "indikator_soal": "Menentukan sifat larutan berdasarkan hasil uji kertas lakmus dan pH.",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Hasil Uji Indikator Larutan</div><table><tr><th>Larutan</th><th>Lakmus Merah</th><th>Lakmus Biru</th><th>pH</th></tr><tr><td>X</td><td>Merah</td><td>Merah</td><td>3</td></tr><tr><td>Y</td><td>Biru</td><td>Biru</td><td>11</td></tr><tr><td>Z</td><td>Merah</td><td>Biru</td><td>7</td></tr></table>",
+      "pertanyaan": "Tentukan kebenaran pernyataan tentang ketiga larutan tersebut!",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Larutan X bersifat asam, contohnya air jeruk atau cuka.",
+        "Larutan Y bersifat basa sehingga dapat menetralkan larutan X.",
+        "Larutan Z bersifat asam lemah."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "X (pH 3) asam (Benar). Y (pH 11) basa dan bereaksi netralisasi dengan asam (Benar). Z (pH 7) netral, bukan asam lemah (Salah)."
+    }
+  ]
+}
