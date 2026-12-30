@@ -1,0 +1,587 @@
+{
+  "id": "to4_bindo",
+  "judul": "TO TKA 4 - Bahasa Indonesia (Literasi) SMP",
+  "durasi_menit": 60,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menemukan jumlah panel surya yang dipasang pada Teks 1.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Taman Energi Surya Mini di Atap Sekolah</div><p>Untuk mengurangi ketergantungan pada listrik konvensional, sebuah sekolah menengah di Jawa Barat memasang 12 panel surya di atap gedung laboratorium IPA. Panel tersebut mengubah energi cahaya matahari menjadi energi listrik searah yang kemudian diubah oleh inverter menjadi listrik bolak-balik sesuai kebutuhan perangkat kelas. Pada cuaca cerah, sistem ini mampu menghasilkan daya sekitar 3,6 kilowatt.</p><p>Energi listrik yang dihasilkan digunakan untuk menyalakan lampu koridor, kipas angin ruang perpustakaan, serta pengisian daya perangkat komputer laboratorium. Selain menghemat tagihan listrik sekolah hingga 25 persen setiap bulan, instalasi tersebut juga dimanfaatkan guru IPA sebagai sarana pembelajaran langsung mengenai energi terbarukan bagi siswa.</p>",
+      "pertanyaan": "Berapa banyak panel surya yang dipasang di atap gedung laboratorium IPA menurut Teks 1?",
+      "opsi": [
+        "6 panel",
+        "10 panel",
+        "12 panel",
+        "25 panel"
+      ],
+      "kunci": "C",
+      "pembahasan": "Kalimat pertama Teks 1 secara tersurat menyebut pemasangan 12 panel surya."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menemukan fungsi alat inverter berdasarkan Teks 1.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Taman Energi Surya Mini di Atap Sekolah</div><p>Untuk mengurangi ketergantungan pada listrik konvensional, sebuah sekolah menengah di Jawa Barat memasang 12 panel surya di atap gedung laboratorium IPA. Panel tersebut mengubah energi cahaya matahari menjadi energi listrik searah yang kemudian diubah oleh inverter menjadi listrik bolak-balik sesuai kebutuhan perangkat kelas. Pada cuaca cerah, sistem ini mampu menghasilkan daya sekitar 3,6 kilowatt.</p><p>Energi listrik yang dihasilkan digunakan untuk menyalakan lampu koridor, kipas angin ruang perpustakaan, serta pengisian daya perangkat komputer laboratorium. Selain menghemat tagihan listrik sekolah hingga 25 persen setiap bulan, instalasi tersebut juga dimanfaatkan guru IPA sebagai sarana pembelajaran langsung mengenai energi terbarukan bagi siswa.</p>",
+      "pertanyaan": "Fungsi alat <em>inverter</em> pada sistem panel surya di Teks 1 adalah ....",
+      "opsi": [
+        "Menyimpan air hujan untuk mendinginkan atap",
+        "Mengubah listrik searah menjadi listrik bolak-balik",
+        "Memutus seluruh aliran listrik saat cuaca cerah",
+        "Menghitung jumlah siswa di perpustakaan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Teks 1 menjelaskan inverter mengubah listrik searah dari panel menjadi listrik bolak-balik untuk perangkat kelas."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Ide Pokok",
+      "indikator_soal": "Menyimpulkan ide pokok paragraf kedua Teks 1.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Taman Energi Surya Mini di Atap Sekolah</div><p>Untuk mengurangi ketergantungan pada listrik konvensional, sebuah sekolah menengah di Jawa Barat memasang 12 panel surya di atap gedung laboratorium IPA. Panel tersebut mengubah energi cahaya matahari menjadi energi listrik searah yang kemudian diubah oleh inverter menjadi listrik bolak-balik sesuai kebutuhan perangkat kelas. Pada cuaca cerah, sistem ini mampu menghasilkan daya sekitar 3,6 kilowatt.</p><p>Energi listrik yang dihasilkan digunakan untuk menyalakan lampu koridor, kipas angin ruang perpustakaan, serta pengisian daya perangkat komputer laboratorium. Selain menghemat tagihan listrik sekolah hingga 25 persen setiap bulan, instalasi tersebut juga dimanfaatkan guru IPA sebagai sarana pembelajaran langsung mengenai energi terbarukan bagi siswa.</p>",
+      "pertanyaan": "Ide pokok paragraf kedua Teks 1 adalah ....",
+      "opsi": [
+        "Harga pembelian panel surya di pasar nasional",
+        "Pemanfaatan listrik panel surya untuk fasilitas sekolah dan pembelajaran IPA",
+        "Jenis lampu terbaik untuk lapangan olahraga",
+        "Cara memperbaiki komputer yang rusak"
+      ],
+      "kunci": "B",
+      "pembahasan": "Paragraf kedua membahas penggunaan listrik surya (lampu, kipas, komputer), penghematan 25%, dan manfaat sebagai sarana belajar."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menemukan persentase penghematan tagihan listrik bulanan pada Teks 1.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Taman Energi Surya Mini di Atap Sekolah</div><p>Untuk mengurangi ketergantungan pada listrik konvensional, sebuah sekolah menengah di Jawa Barat memasang 12 panel surya di atap gedung laboratorium IPA. Panel tersebut mengubah energi cahaya matahari menjadi energi listrik searah yang kemudian diubah oleh inverter menjadi listrik bolak-balik sesuai kebutuhan perangkat kelas. Pada cuaca cerah, sistem ini mampu menghasilkan daya sekitar 3,6 kilowatt.</p><p>Energi listrik yang dihasilkan digunakan untuk menyalakan lampu koridor, kipas angin ruang perpustakaan, serta pengisian daya perangkat komputer laboratorium. Selain menghemat tagihan listrik sekolah hingga 25 persen setiap bulan, instalasi tersebut juga dimanfaatkan guru IPA sebagai sarana pembelajaran langsung mengenai energi terbarukan bagi siswa.</p>",
+      "pertanyaan": "Penghematan tagihan listrik sekolah per bulan setelah memasang panel surya mencapai hingga ....",
+      "opsi": [
+        "12 persen",
+        "15 persen",
+        "25 persen",
+        "50 persen"
+      ],
+      "kunci": "C",
+      "pembahasan": "Paragraf kedua menyebut penghematan hingga 25 persen setiap bulan."
+    },
+    {
+      "no": 5,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Informasi - Evaluasi",
+      "indikator_soal": "Menilai kebenaran pernyataan berdasarkan Teks 1.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Taman Energi Surya Mini di Atap Sekolah</div><p>Untuk mengurangi ketergantungan pada listrik konvensional, sebuah sekolah menengah di Jawa Barat memasang 12 panel surya di atap gedung laboratorium IPA. Panel tersebut mengubah energi cahaya matahari menjadi energi listrik searah yang kemudian diubah oleh inverter menjadi listrik bolak-balik sesuai kebutuhan perangkat kelas. Pada cuaca cerah, sistem ini mampu menghasilkan daya sekitar 3,6 kilowatt.</p><p>Energi listrik yang dihasilkan digunakan untuk menyalakan lampu koridor, kipas angin ruang perpustakaan, serta pengisian daya perangkat komputer laboratorium. Selain menghemat tagihan listrik sekolah hingga 25 persen setiap bulan, instalasi tersebut juga dimanfaatkan guru IPA sebagai sarana pembelajaran langsung mengenai energi terbarukan bagi siswa.</p>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan informasi pada Teks 1.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Daya yang dihasilkan panel surya pada cuaca cerah sekitar 3,6 kilowatt.",
+        "Panel surya tersebut hanya bisa digunakan pada malam hari tanpa cahaya matahari.",
+        "Sistem panel surya juga dimanfaatkan guru sebagai media pembelajaran energi terbarukan."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Daya 3,6 kW saat cerah (Benar). Panel surya butuh cahaya matahari sehingga opsi 2 Salah. Sarana pembelajaran IPA (Benar)."
+    },
+    {
+      "no": 6,
+      "tipe": "PGK_MCMA",
+      "elemen": "Teks Informasi - Rekomendasi",
+      "indikator_soal": "Menentukan perangkat yang ditenagai oleh panel surya sesuai Teks 1.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Taman Energi Surya Mini di Atap Sekolah</div><p>Untuk mengurangi ketergantungan pada listrik konvensional, sebuah sekolah menengah di Jawa Barat memasang 12 panel surya di atap gedung laboratorium IPA. Panel tersebut mengubah energi cahaya matahari menjadi energi listrik searah yang kemudian diubah oleh inverter menjadi listrik bolak-balik sesuai kebutuhan perangkat kelas. Pada cuaca cerah, sistem ini mampu menghasilkan daya sekitar 3,6 kilowatt.</p><p>Energi listrik yang dihasilkan digunakan untuk menyalakan lampu koridor, kipas angin ruang perpustakaan, serta pengisian daya perangkat komputer laboratorium. Selain menghemat tagihan listrik sekolah hingga 25 persen setiap bulan, instalasi tersebut juga dimanfaatkan guru IPA sebagai sarana pembelajaran langsung mengenai energi terbarukan bagi siswa.</p>",
+      "pertanyaan": "Perangkat sekolah yang memanfaatkan energi listrik dari panel surya menurut Teks 1 adalah .... (Pilih semua jawaban benar)",
+      "opsi": [
+        "Lampu koridor",
+        "Kipas angin ruang perpustakaan",
+        "Pengisian daya komputer laboratorium",
+        "Mesin pemanas kolam renang"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Teks 1 secara tersurat menyebut lampu koridor, kipas angin perpustakaan, dan pengisian daya komputer laboratorium."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menemukan alasan jejak digital sulit dihapus sepenuhnya pada Teks 2.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Etika Digital dan Jejak Informasi Remaja</div><p>Setiap komentar, foto, maupun tautan yang diunggah seseorang ke internet meninggalkan jejak digital yang sulit dihapus sepenuhnya. Meskipun sebuah unggahan sudah dihapus dari akun pribadi, tangkapan layar dari pengguna lain masih dapat terus beredar di ruang maya. Oleh sebab itu, remaja perlu menerapkan prinsip saring sebelum <em>sharing</em> agar tidak menyesal di kemudian hari.</p><p>Pakar literasi digital menyarankan tiga langkah sederhana sebelum mengunggah sesuatu: memastikan kebenaran informasi, mempertimbangkan apakah unggahan tersebut bermanfaat, serta menilai apakah kata-kata yang digunakan tidak menyakiti perasaan orang lain. Kebiasaan berinternet secara santun akan membantu menjaga reputasi pribadi saat melamar beasiswa maupun pekerjaan di masa depan.</p>",
+      "pertanyaan": "Mengapa unggahan yang sudah dihapus dari akun pribadi masih bisa beredar di internet?",
+      "opsi": [
+        "Karena tangkapan layar dari pengguna lain masih dapat beredar",
+        "Karena komputer tidak memiliki tombol hapus",
+        "Karena semua akun selalu dibuka oleh guru",
+        "Karena jaringan internet memutar ulang semua foto secara acak"
+      ],
+      "kunci": "A",
+      "pembahasan": "Paragraf pertama Teks 2 secara tersurat menjelaskan tangkapan layar dari pengguna lain masih dapat terus beredar."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Inferensi",
+      "indikator_soal": "Menyimpulkan dampak positif kebiasaan berinternet santun pada Teks 2.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Etika Digital dan Jejak Informasi Remaja</div><p>Setiap komentar, foto, maupun tautan yang diunggah seseorang ke internet meninggalkan jejak digital yang sulit dihapus sepenuhnya. Meskipun sebuah unggahan sudah dihapus dari akun pribadi, tangkapan layar dari pengguna lain masih dapat terus beredar di ruang maya. Oleh sebab itu, remaja perlu menerapkan prinsip saring sebelum <em>sharing</em> agar tidak menyesal di kemudian hari.</p><p>Pakar literasi digital menyarankan tiga langkah sederhana sebelum mengunggah sesuatu: memastikan kebenaran informasi, mempertimbangkan apakah unggahan tersebut bermanfaat, serta menilai apakah kata-kata yang digunakan tidak menyakiti perasaan orang lain. Kebiasaan berinternet secara santun akan membantu menjaga reputasi pribadi saat melamar beasiswa maupun pekerjaan di masa depan.</p>",
+      "pertanyaan": "Dampak jangka panjang dari menjaga jejak digital yang santun menurut Teks 2 adalah ....",
+      "opsi": [
+        "Menjamin tidak pernah menggunakan gawai lagi",
+        "Membantu menjaga reputasi pribadi saat melamar beasiswa atau pekerjaan",
+        "Membuat kuota internet menjadi gratis selamanya",
+        "Menghapus seluruh komentar orang lain di dunia maya"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kalimat terakhir paragraf kedua menyatakan reputasi pribadi terjaga saat melamar beasiswa maupun pekerjaan di masa depan."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Istilah Teknis",
+      "indikator_soal": "Menentukan makna istilah 'jejak digital' pada Teks 2.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Etika Digital dan Jejak Informasi Remaja</div><p>Setiap komentar, foto, maupun tautan yang diunggah seseorang ke internet meninggalkan jejak digital yang sulit dihapus sepenuhnya. Meskipun sebuah unggahan sudah dihapus dari akun pribadi, tangkapan layar dari pengguna lain masih dapat terus beredar di ruang maya. Oleh sebab itu, remaja perlu menerapkan prinsip saring sebelum <em>sharing</em> agar tidak menyesal di kemudian hari.</p><p>Pakar literasi digital menyarankan tiga langkah sederhana sebelum mengunggah sesuatu: memastikan kebenaran informasi, mempertimbangkan apakah unggahan tersebut bermanfaat, serta menilai apakah kata-kata yang digunakan tidak menyakiti perasaan orang lain. Kebiasaan berinternet secara santun akan membantu menjaga reputasi pribadi saat melamar beasiswa maupun pekerjaan di masa depan.</p>",
+      "pertanyaan": "Makna frasa <em>jejak digital</em> dalam Teks 2 adalah ....",
+      "opsi": [
+        "Bekas jari tangan pada layar telepon genggam",
+        "Rekam jejak aktivitas berupa komentar, foto, atau tautan yang ditinggalkan di internet",
+        "Kata sandi rahasia milik penyedia jaringan",
+        "Kecepatan unduh dokumen pada perangkat laptop"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kalimat pertama mendefinisikan jejak digital sebagai komentar, foto, dan tautan yang diunggah seseorang ke internet."
+    },
+    {
+      "no": 10,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Informasi - Evaluasi",
+      "indikator_soal": "Menilai penerapan prinsip saring sebelum sharing sesuai Teks 2.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Etika Digital dan Jejak Informasi Remaja</div><p>Setiap komentar, foto, maupun tautan yang diunggah seseorang ke internet meninggalkan jejak digital yang sulit dihapus sepenuhnya. Meskipun sebuah unggahan sudah dihapus dari akun pribadi, tangkapan layar dari pengguna lain masih dapat terus beredar di ruang maya. Oleh sebab itu, remaja perlu menerapkan prinsip saring sebelum <em>sharing</em> agar tidak menyesal di kemudian hari.</p><p>Pakar literasi digital menyarankan tiga langkah sederhana sebelum mengunggah sesuatu: memastikan kebenaran informasi, mempertimbangkan apakah unggahan tersebut bermanfaat, serta menilai apakah kata-kata yang digunakan tidak menyakiti perasaan orang lain. Kebiasaan berinternet secara santun akan membantu menjaga reputasi pribadi saat melamar beasiswa maupun pekerjaan di masa depan.</p>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan tiga langkah yang disarankan pakar pada Teks 2.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Pengguna disarankan memastikan kebenaran informasi sebelum mengunggahnya.",
+        "Pengguna bebas menuliskan komentar yang menyakiti selama memakai akun anonim.",
+        "Pengguna perlu menilai apakah unggahan tersebut bermanfaat."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Memastikan kebenaran dan manfaat benar. Komentar yang menyakiti perasaan orang lain bertentangan dengan langkah ketiga Teks 2 (Salah)."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Menentukan ruang dan pembina ekstrakurikuler Robotika pada Teks 3.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Jadwal Ekstrakurikuler Literasi & Sains</div><table><tr><th>Ekstrakurikuler</th><th>Hari & Jam</th><th>Ruang</th><th>Pembina</th></tr><tr><td>Jurnalistik</td><td>Selasa, 15.00 WIB</td><td>Perpustakaan</td><td>Bu Ratna</td></tr><tr><td>Robotika</td><td>Rabu, 15.00 WIB</td><td>Lab. Komputer</td><td>Pak Dedi</td></tr><tr><td>KIR IPA</td><td>Kamis, 15.00 WIB</td><td>Lab. IPA</td><td>Bu Sari</td></tr><tr><td>Debat Bahasa</td><td>Jumat, 14.00 WIB</td><td>Ruang Multimedia</td><td>Pak Arif</td></tr></table><p>Setiap siswa diperbolehkan mengikuti maksimal 2 ekstrakurikuler akademik dengan syarat jadwal tidak bentrok.</p>",
+      "pertanyaan": "Berdasarkan Teks 3, ekstrakurikuler **Robotika** dilaksanakan di ruang ....",
+      "opsi": [
+        "Perpustakaan",
+        "Lab. Komputer",
+        "Lab. IPA",
+        "Ruang Multimedia"
+      ],
+      "kunci": "B",
+      "pembahasan": "Baris kedua tabel mencantumkan Robotika di Lab. Komputer dengan pembina Pak Dedi."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Menentukan jadwal ekstrakurikuler Debat Bahasa pada Teks 3.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Jadwal Ekstrakurikuler Literasi & Sains</div><table><tr><th>Ekstrakurikuler</th><th>Hari & Jam</th><th>Ruang</th><th>Pembina</th></tr><tr><td>Jurnalistik</td><td>Selasa, 15.00 WIB</td><td>Perpustakaan</td><td>Bu Ratna</td></tr><tr><td>Robotika</td><td>Rabu, 15.00 WIB</td><td>Lab. Komputer</td><td>Pak Dedi</td></tr><tr><td>KIR IPA</td><td>Kamis, 15.00 WIB</td><td>Lab. IPA</td><td>Bu Sari</td></tr><tr><td>Debat Bahasa</td><td>Jumat, 14.00 WIB</td><td>Ruang Multimedia</td><td>Pak Arif</td></tr></table><p>Setiap siswa diperbolehkan mengikuti maksimal 2 ekstrakurikuler akademik dengan syarat jadwal tidak bentrok.</p>",
+      "pertanyaan": "Kegiatan ekstrakurikuler yang dilaksanakan pada pukul **14.00 WIB** adalah ....",
+      "opsi": [
+        "Jurnalistik",
+        "Robotika",
+        "KIR IPA",
+        "Debat Bahasa"
+      ],
+      "kunci": "D",
+      "pembahasan": "Hanya Debat Bahasa yang dimulai pukul 14.00 WIB (hari Jumat)."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Menentukan nama pembina KIR IPA sesuai Teks 3.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Jadwal Ekstrakurikuler Literasi & Sains</div><table><tr><th>Ekstrakurikuler</th><th>Hari & Jam</th><th>Ruang</th><th>Pembina</th></tr><tr><td>Jurnalistik</td><td>Selasa, 15.00 WIB</td><td>Perpustakaan</td><td>Bu Ratna</td></tr><tr><td>Robotika</td><td>Rabu, 15.00 WIB</td><td>Lab. Komputer</td><td>Pak Dedi</td></tr><tr><td>KIR IPA</td><td>Kamis, 15.00 WIB</td><td>Lab. IPA</td><td>Bu Sari</td></tr><tr><td>Debat Bahasa</td><td>Jumat, 14.00 WIB</td><td>Ruang Multimedia</td><td>Pak Arif</td></tr></table><p>Setiap siswa diperbolehkan mengikuti maksimal 2 ekstrakurikuler akademik dengan syarat jadwal tidak bentrok.</p>",
+      "pertanyaan": "Pembina ekstrakurikuler KIR IPA pada Teks 3 adalah ....",
+      "opsi": [
+        "Bu Ratna",
+        "Pak Dedi",
+        "Bu Sari",
+        "Pak Arif"
+      ],
+      "kunci": "C",
+      "pembahasan": "Baris ketiga tabel menyebutkan Bu Sari sebagai pembina KIR IPA."
+    },
+    {
+      "no": 14,
+      "tipe": "PGK_MCMA",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Memilih kombinasi ekstrakurikuler yang diperbolehkan Teks 3.",
+      "indikator_rapor": "A.1.5",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Jadwal Ekstrakurikuler Literasi & Sains</div><table><tr><th>Ekstrakurikuler</th><th>Hari & Jam</th><th>Ruang</th><th>Pembina</th></tr><tr><td>Jurnalistik</td><td>Selasa, 15.00 WIB</td><td>Perpustakaan</td><td>Bu Ratna</td></tr><tr><td>Robotika</td><td>Rabu, 15.00 WIB</td><td>Lab. Komputer</td><td>Pak Dedi</td></tr><tr><td>KIR IPA</td><td>Kamis, 15.00 WIB</td><td>Lab. IPA</td><td>Bu Sari</td></tr><tr><td>Debat Bahasa</td><td>Jumat, 14.00 WIB</td><td>Ruang Multimedia</td><td>Pak Arif</td></tr></table><p>Setiap siswa diperbolehkan mengikuti maksimal 2 ekstrakurikuler akademik dengan syarat jadwal tidak bentrok.</p>",
+      "pertanyaan": "Pilih pernyataan yang **sesuai** dengan jadwal dan aturan Teks 3! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Siswa boleh memilih Jurnalistik dan Robotika karena harinya berbeda",
+        "Siswa boleh mengikuti seluruh 4 ekstrakurikuler sekaligus",
+        "Jurnalistik dilaksanakan setiap hari Selasa di Perpustakaan",
+        "Keempat ekstrakurikuler memiliki hari pelaksanaan yang berbeda sehingga tidak bentrok"
+      ],
+      "kunci": [
+        0,
+        2,
+        3
+      ],
+      "pembahasan": "Aturan di bawah tabel membatasi maksimal 2 ekstrakurikuler akademik (opsi B salah). Tiga pernyataan lain benar."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Lintas Teks",
+      "indikator_soal": "Membandingkan fokus topik Teks 1 dan Teks 2.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Perbedaan fokus utama antara Teks 1 dan Teks 2 adalah ....",
+      "opsi": [
+        "Teks 1 membahas pemanfaatan energi terbarukan, sedangkan Teks 2 membahas etika bermedia digital",
+        "Teks 1 berupa puisi, sedangkan Teks 2 berupa cerpen fiksi",
+        "Keduanya membahas jadwal ekstrakurikuler olahraga",
+        "Teks 1 melarang penggunaan listrik, sedangkan Teks 2 mewajibkan panel surya"
+      ],
+      "kunci": "A",
+      "pembahasan": "Teks 1 fokus energi surya sekolah; Teks 2 fokus literasi dan etika jejak digital."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Kebahasaan",
+      "indikator_soal": "Menentukan penggunaan tanda baca yang tepat.",
+      "indikator_rapor": "A.1.5",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Kalimat di bawah ini yang menggunakan **tanda baca** secara tepat adalah ....",
+      "opsi": [
+        "Ibu membeli: buku, pensil, dan penggaris.",
+        "Ibu membeli buku, pensil, dan penggaris.",
+        "Ibu membeli buku pensil, dan penggaris.",
+        "Ibu membeli buku, pensil; dan penggaris?"
+      ],
+      "kunci": "B",
+      "pembahasan": "Rincian langsung setelah predikat tidak memerlukan tanda titik dua dan dipisahkan dengan koma sebelum kata 'dan'."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Kebahasaan",
+      "indikator_soal": "Menentukan sinonim kata 'reputasi' dalam konteks kalimat.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Sinonim kata <em>reputasi</em> pada paragraf kedua Teks 2 adalah ....",
+      "opsi": [
+        "Nama baik",
+        "Alamat rumah",
+        "Nilai rapor",
+        "Jumlah pengikut"
+      ],
+      "kunci": "A",
+      "pembahasan": "Reputasi bermakna nama baik atau citra diri yang dinilai oleh orang lain/masyarakat."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Kebahasaan",
+      "indikator_soal": "Mengidentifikasi jenis teks berdasarkan ciri struktur dan bahasa.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Teks 1 (<em>Taman Energi Surya Mini</em>) dan Teks 2 (<em>Etika Digital</em>) tergolong ke dalam teks nonfiksi karena ....",
+      "opsi": [
+        "Memuat tokoh hewan yang dapat berbicara",
+        "Menyajikan informasi faktual, logis, dan bermanfaat dalam kehidupan nyata",
+        "Ditulis dalam bentuk bait dan berima akhir",
+        "Berisi dialog imajinatif antarpenyair"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ciri teks nonfiksi/informasi adalah berbasis fakta, logis, dan informatif."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Latar",
+      "indikator_soal": "Menemukan waktu tersisa menuju pentas seni pada Teks 4.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Suara Angklung di Tengah Hujan</div><p>Sore itu aula sekolah terasa lebih dingin dari biasanya. Latihan ansambel angklung tinggal tiga hari lagi sebelum pentas seni kota, tetapi nada kelima masih saja terdengar sumbang. Tari, ketua tim, hampir menyerah melihat sebagian anggota baru yang terlihat lelah dan cemas. Di luar jendela, hujan turun makin deras mengguyur halaman tengah.</p><p>Bu Wati, pembina kesenian, menghampiri mereka lalu menepuk bahu Tari perlahan. 'Angklung tidak pernah bisa berbunyi indah sendirian, Tari. Ia butuh teman yang sabar menunggu gilirannya.' Mendengar kalimat itu, Tari menarik napas panjang, lalu mengajak seluruh anggota berlatih perlahan dari tempo lambat. Satu per satu nada kembali selaras, mengalahkan deru hujan di luar aula.</p>",
+      "pertanyaan": "Menurut Teks 4, berapa hari lagi pentas seni kota akan dilaksanakan?",
+      "opsi": [
+        "Satu hari lagi",
+        "Tiga hari lagi",
+        "Lima hari lagi",
+        "Seminggu lagi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kalimat kedua paragraf pertama menyebut 'tinggal tiga hari lagi sebelum pentas seni kota'."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Penokohan",
+      "indikator_soal": "Menyimpulkan karakter Bu Wati pada cerpen Teks 4.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Suara Angklung di Tengah Hujan</div><p>Sore itu aula sekolah terasa lebih dingin dari biasanya. Latihan ansambel angklung tinggal tiga hari lagi sebelum pentas seni kota, tetapi nada kelima masih saja terdengar sumbang. Tari, ketua tim, hampir menyerah melihat sebagian anggota baru yang terlihat lelah dan cemas. Di luar jendela, hujan turun makin deras mengguyur halaman tengah.</p><p>Bu Wati, pembina kesenian, menghampiri mereka lalu menepuk bahu Tari perlahan. 'Angklung tidak pernah bisa berbunyi indah sendirian, Tari. Ia butuh teman yang sabar menunggu gilirannya.' Mendengar kalimat itu, Tari menarik napas panjang, lalu mengajak seluruh anggota berlatih perlahan dari tempo lambat. Satu per satu nada kembali selaras, mengalahkan deru hujan di luar aula.</p>",
+      "pertanyaan": "Watak tokoh Bu Wati yang tergambar dalam kutipan cerpen Teks 4 adalah ....",
+      "opsi": [
+        "Keras dan mudah memarahi siswa",
+        "Bijaksana, sabar, dan menenangkan",
+        "Acuh tak acuh terhadap hasil latihan",
+        "Cemas dan cepat menyerah"
+      ],
+      "kunci": "B",
+      "pembahasan": "Bu Wati menepuk bahu Tari perlahan dan memberi nasihat bijaksana yang membangkitkan semangat tim."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Amanat",
+      "indikator_soal": "Menafsirkan pesan kerja sama dari kutipan Bu Wati.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Suara Angklung di Tengah Hujan</div><p>Sore itu aula sekolah terasa lebih dingin dari biasanya. Latihan ansambel angklung tinggal tiga hari lagi sebelum pentas seni kota, tetapi nada kelima masih saja terdengar sumbang. Tari, ketua tim, hampir menyerah melihat sebagian anggota baru yang terlihat lelah dan cemas. Di luar jendela, hujan turun makin deras mengguyur halaman tengah.</p><p>Bu Wati, pembina kesenian, menghampiri mereka lalu menepuk bahu Tari perlahan. 'Angklung tidak pernah bisa berbunyi indah sendirian, Tari. Ia butuh teman yang sabar menunggu gilirannya.' Mendengar kalimat itu, Tari menarik napas panjang, lalu mengajak seluruh anggota berlatih perlahan dari tempo lambat. Satu per satu nada kembali selaras, mengalahkan deru hujan di luar aula.</p>",
+      "pertanyaan": "Pesan utama dari kalimat <em>'Angklung tidak pernah bisa berbunyi indah sendirian; ia butuh teman yang sabar menunggu gilirannya'</em> adalah ....",
+      "opsi": [
+        "Musik tradisional tidak boleh dimainkan di dalam aula",
+        "Keberhasilan tim terwujud melalui kekompakan dan kesabaran bekerja sama",
+        "Setiap anggota harus bermain sendiri agar lebih cepat selesai",
+        "Pentas seni sebaiknya dibatalkan ketika hujan turun"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ansambel angklung menjadi simbol kolaborasi, saling mendengar, dan menunggu giliran dengan sabar."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Konflik",
+      "indikator_soal": "Mengidentifikasi konflik utama pada awal cerpen Teks 4.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Suara Angklung di Tengah Hujan</div><p>Sore itu aula sekolah terasa lebih dingin dari biasanya. Latihan ansambel angklung tinggal tiga hari lagi sebelum pentas seni kota, tetapi nada kelima masih saja terdengar sumbang. Tari, ketua tim, hampir menyerah melihat sebagian anggota baru yang terlihat lelah dan cemas. Di luar jendela, hujan turun makin deras mengguyur halaman tengah.</p><p>Bu Wati, pembina kesenian, menghampiri mereka lalu menepuk bahu Tari perlahan. 'Angklung tidak pernah bisa berbunyi indah sendirian, Tari. Ia butuh teman yang sabar menunggu gilirannya.' Mendengar kalimat itu, Tari menarik napas panjang, lalu mengajak seluruh anggota berlatih perlahan dari tempo lambat. Satu per satu nada kembali selaras, mengalahkan deru hujan di luar aula.</p>",
+      "pertanyaan": "Masalah utama yang dihadapi Tari dalam kutipan Teks 4 adalah ....",
+      "opsi": [
+        "Alat angklung hilang dicuri orang",
+        "Nada kelima masih sumbang sementara pentas tinggal tiga hari dan anggota kelelahan",
+        "Aula sekolah tidak memiliki jendela",
+        "Bu Wati lupa jadwal latihan sore itu"
+      ],
+      "kunci": "B",
+      "pembahasan": "Konflik dijelaskan pada paragraf pertama: waktu mepet 3 hari, nada kelima sumbang, dan anggota lelah/cemas."
+    },
+    {
+      "no": 23,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Sastra - Evaluasi",
+      "indikator_soal": "Menilai ketepatan pernyataan berdasarkan isi cerpen Teks 4.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Suara Angklung di Tengah Hujan</div><p>Sore itu aula sekolah terasa lebih dingin dari biasanya. Latihan ansambel angklung tinggal tiga hari lagi sebelum pentas seni kota, tetapi nada kelima masih saja terdengar sumbang. Tari, ketua tim, hampir menyerah melihat sebagian anggota baru yang terlihat lelah dan cemas. Di luar jendela, hujan turun makin deras mengguyur halaman tengah.</p><p>Bu Wati, pembina kesenian, menghampiri mereka lalu menepuk bahu Tari perlahan. 'Angklung tidak pernah bisa berbunyi indah sendirian, Tari. Ia butuh teman yang sabar menunggu gilirannya.' Mendengar kalimat itu, Tari menarik napas panjang, lalu mengajak seluruh anggota berlatih perlahan dari tempo lambat. Satu per satu nada kembali selaras, mengalahkan deru hujan di luar aula.</p>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan cerpen <em>Suara Angklung di Tengah Hujan</em>.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Tari menjabat sebagai ketua tim ansambel angklung.",
+        "Cuaca di luar aula cerah dan sangat panas sepanjang latihan.",
+        "Latihan dimulai kembali dari tempo lambat hingga nada kembali selaras."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Tari ketua tim (Benar). Di luar hujan deras, bukan cerah (Salah). Akhirnya berlatih dari tempo lambat hingga selaras (Benar)."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Nilai Budaya",
+      "indikator_soal": "Mengaitkan unsur kesenian tradisional Jawa Barat dalam Teks 4.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Suara Angklung di Tengah Hujan</div><p>Sore itu aula sekolah terasa lebih dingin dari biasanya. Latihan ansambel angklung tinggal tiga hari lagi sebelum pentas seni kota, tetapi nada kelima masih saja terdengar sumbang. Tari, ketua tim, hampir menyerah melihat sebagian anggota baru yang terlihat lelah dan cemas. Di luar jendela, hujan turun makin deras mengguyur halaman tengah.</p><p>Bu Wati, pembina kesenian, menghampiri mereka lalu menepuk bahu Tari perlahan. 'Angklung tidak pernah bisa berbunyi indah sendirian, Tari. Ia butuh teman yang sabar menunggu gilirannya.' Mendengar kalimat itu, Tari menarik napas panjang, lalu mengajak seluruh anggota berlatih perlahan dari tempo lambat. Satu per satu nada kembali selaras, mengalahkan deru hujan di luar aula.</p>",
+      "pertanyaan": "Nilai budaya lokal yang turut dilestarikan oleh para siswa pada Teks 4 adalah ....",
+      "opsi": [
+        "Kesenian tradisional musik bambu angklung",
+        "Olahraga panahan berkuda",
+        "Tari saman dari Aceh",
+        "Seni lukis kaca modern"
+      ],
+      "kunci": "A",
+      "pembahasan": "Angklung adalah instrumen musik bambu khas Jawa Barat yang dimainkan secara berkelompok."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Tema)",
+      "indikator_soal": "Menentukan tema utama puisi Teks 5.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Langkah Menuju Gerbang Esok</div><p><em>Tiga tahun terukir di dinding papan tulis,<br>tawa dan peluh menyatu dalam satu baris.<br>Kini gerbang kelulusan terbuka lebar,<br>menantang keberanian agar tak pernah pudar.<br><br>Jangan takut jika langkah terasa berat,<br>setiap jatuh hanyalah guru yang paling hebat.<br>Terbanglah tinggi dengan sayap kejujuran,<br>harumkan nama sekolah di setiap perjalanan.</em></p>",
+      "pertanyaan": "Tema utama puisi <em>Langkah Menuju Gerbang Esok</em> adalah ....",
+      "opsi": [
+        "Ketakutan menghadapi hujan malam",
+        "Perpisahan sekolah dan semangat melangkah jujur menuju masa depan",
+        "Persaingan antarpelajar demi nilai tinggi",
+        "Kerinduan pulang kampung saat liburan panjang"
+      ],
+      "kunci": "B",
+      "pembahasan": "Teks 5 menyebut 'tiga tahun', 'gerbang kelulusan', 'jangan takut', dan 'sayap kejujuran'."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Majas)",
+      "indikator_soal": "Mengidentifikasi majas metafora pada larik puisi Teks 5.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Langkah Menuju Gerbang Esok</div><p><em>Tiga tahun terukir di dinding papan tulis,<br>tawa dan peluh menyatu dalam satu baris.<br>Kini gerbang kelulusan terbuka lebar,<br>menantang keberanian agar tak pernah pudar.<br><br>Jangan takut jika langkah terasa berat,<br>setiap jatuh hanyalah guru yang paling hebat.<br>Terbanglah tinggi dengan sayap kejujuran,<br>harumkan nama sekolah di setiap perjalanan.</em></p>",
+      "pertanyaan": "Larik <em>'setiap jatuh hanyalah guru yang paling hebat'</em> mengandung majas ....",
+      "opsi": [
+        "Metafora",
+        "Hiperbola",
+        "Litotes",
+        "Ironi"
+      ],
+      "kunci": "A",
+      "pembahasan": "Metafora membandingkan langsung kegagalan ('setiap jatuh') sebagai 'guru yang paling hebat' tanpa kata 'seperti/bagai'."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Amanat)",
+      "indikator_soal": "Menyimpulkan pesan bait kedua puisi Teks 5.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Langkah Menuju Gerbang Esok</div><p><em>Tiga tahun terukir di dinding papan tulis,<br>tawa dan peluh menyatu dalam satu baris.<br>Kini gerbang kelulusan terbuka lebar,<br>menantang keberanian agar tak pernah pudar.<br><br>Jangan takut jika langkah terasa berat,<br>setiap jatuh hanyalah guru yang paling hebat.<br>Terbanglah tinggi dengan sayap kejujuran,<br>harumkan nama sekolah di setiap perjalanan.</em></p>",
+      "pertanyaan": "Pesan moral pada bait kedua puisi Teks 5 adalah ....",
+      "opsi": [
+        "Berhenti mencoba jika pernah mengalami kegagalan",
+        "Jadikan kegagalan sebagai pelajaran dan melangkahlah dengan kejujuran",
+        "Selalu menyalahkan sekolah ketika langkah terasa berat",
+        "Menyembunyikan prestasi agar tidak diketahui orang lain"
+      ],
+      "kunci": "B",
+      "pembahasan": "Bait kedua mendorong keteguhan belajar dari jatuh/gagal dan menjunjung tinggi kejujuran."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Rima)",
+      "indikator_soal": "Mengidentifikasi pola rima bait pertama puisi Teks 5.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Langkah Menuju Gerbang Esok</div><p><em>Tiga tahun terukir di dinding papan tulis,<br>tawa dan peluh menyatu dalam satu baris.<br>Kini gerbang kelulusan terbuka lebar,<br>menantang keberanian agar tak pernah pudar.<br><br>Jangan takut jika langkah terasa berat,<br>setiap jatuh hanyalah guru yang paling hebat.<br>Terbanglah tinggi dengan sayap kejujuran,<br>harumkan nama sekolah di setiap perjalanan.</em></p>",
+      "pertanyaan": "Pola bunyi akhir (rima) pada bait pertama puisi Teks 5 (tulis – baris – lebar – pudar) adalah ....",
+      "opsi": [
+        "a–a–b–b",
+        "a–b–a–b",
+        "a–b–b–a",
+        "a–a–a–a"
+      ],
+      "kunci": "A",
+      "pembahasan": "Tulis/baris (-is) = a–a; lebar/pudar (-ar) = b–b → rima pasangan a–a–b–b."
+    },
+    {
+      "no": 29,
+      "tipe": "PGK_MCMA",
+      "elemen": "Teks Sastra - Puisi (Apresiasi)",
+      "indikator_soal": "Memilih pernyataan sesuai struktur dan makna puisi Teks 5.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Langkah Menuju Gerbang Esok</div><p><em>Tiga tahun terukir di dinding papan tulis,<br>tawa dan peluh menyatu dalam satu baris.<br>Kini gerbang kelulusan terbuka lebar,<br>menantang keberanian agar tak pernah pudar.<br><br>Jangan takut jika langkah terasa berat,<br>setiap jatuh hanyalah guru yang paling hebat.<br>Terbanglah tinggi dengan sayap kejujuran,<br>harumkan nama sekolah di setiap perjalanan.</em></p>",
+      "pertanyaan": "Pilih pernyataan yang **benar** mengenai puisi <em>Langkah Menuju Gerbang Esok</em>! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Frasa 'tiga tahun' merujuk pada masa belajar selama jenjang SMP",
+        "Larik 'sayap kejujuran' merupakan ungkapan kias yang bermakna nilai kejujuran sebagai bekal hidup",
+        "Puisi tersebut terdiri dari 2 bait dan 8 larik",
+        "Puisi tersebut menyuruh siswa melupakan nama sekolahnya"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Larik terakhir berpesan 'harumkan nama sekolah' (opsi D salah). Tiga opsi lainnya benar."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Sastra - Perbandingan",
+      "indikator_soal": "Membandingkan amanat Teks 4 dan Teks 5.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** mengenai perbandingan Teks 4 dan Teks 5.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Kedua teks sama-sama menanamkan semangat pantang menyerah saat menghadapi kesulitan.",
+        "Teks 4 berbentuk cerpen naratif, sedangkan Teks 5 berbentuk puisi.",
+        "Kedua teks berakhir dengan pesan keputusasaan."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Pantang menyerah (Benar). Cerpen vs puisi (Benar). Keduanya berakhir positif dan penuh optimisme, bukan keputusasaan (Salah)."
+    }
+  ]
+}
