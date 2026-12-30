@@ -1878,23 +1878,66 @@ function renderAdminPreviewItems() {
   const showKey = $('pvShowKey').checked;
   const letters = ['A', 'B', 'C', 'D', 'E', 'F'];
   const container = $('pvBody');
+
+  const toLetter = (val) => {
+    if (typeof val === 'number' && letters[val]) return letters[val];
+    const s = String(val ?? '').trim();
+    if (/^\d+$/.test(s) && letters[Number(s)]) return letters[Number(s)];
+    return s.toUpperCase();
+  };
+
+  const toCatLabel = (val, cols) => {
+    if (val === 0 || val === '0' || String(val).toUpperCase() === 'B') return cols[0] || 'Benar';
+    if (val === 1 || val === '1' || String(val).toUpperCase() === 'S') return cols[1] || 'Salah';
+    return '';
+  };
+
   container.innerHTML = __pvCurrentItems.map((q, idx) => {
     const no = q.no || (idx + 1);
     const tipe = q.tipe || 'PG';
-    const kunciArr = Array.isArray(q.kunci) ? q.kunci : (q.kunci ? [q.kunci] : []);
-    const optsHtml = Array.isArray(q.opsi) ? q.opsi.map((o, oi) => {
-      const lettr = letters[oi] || '';
-      if (tipe === 'PGK_KATEGORI') {
-        const ks = kunciArr[oi] === 'B' ? 'Benar' : (kunciArr[oi] === 'S' ? 'Salah' : '');
-        return `<div class="pv-opt"><strong>${oi + 1}.</strong> ${o}${showKey && ks ? ` <span class="tag tag-green">${ks}</span>` : ''}</div>`;
-      }
-      if (tipe === 'LIKERT') {
-        return `<div class="pv-opt"><strong>${oi + 1}.</strong> ${o}</div>`;
-      }
-      const isKey = showKey && kunciArr.includes(lettr);
-      return `<div class="pv-opt ${isKey ? 'is-key' : ''}"><strong>${lettr}.</strong> ${o}${isKey ? ' ✓' : ''}</div>`;
-    }).join('') : '';
-    const keyLabel = tipe === 'LIKERT' ? 'Skala 1–4' : (Array.isArray(q.kunci) ? q.kunci.join(' / ') : (q.kunci || '-'));
+    const kunciRaw = Array.isArray(q.kunci) ? q.kunci : (q.kunci !== undefined && q.kunci !== null && q.kunci !== '' ? [q.kunci] : []);
+
+    let optsHtml = '';
+    let keyLabel = '-';
+
+    if (tipe === 'PGK_KATEGORI') {
+      const cols = q.label_kolom || ['Benar', 'Salah'];
+      const rows = Array.isArray(q.pernyataan) ? q.pernyataan : (Array.isArray(q.opsi) ? q.opsi : []);
+      const rowKeys = rows.map((_, rIdx) => toCatLabel(kunciRaw[rIdx], cols));
+      optsHtml = `
+        <table class="cat-table">
+          <thead>
+            <tr><th>Pernyataan</th><th>${cols[0]}</th><th>${cols[1]}</th></tr>
+          </thead>
+          <tbody>
+            ${rows.map((p, rIdx) => {
+              const is0 = showKey && rowKeys[rIdx] === cols[0];
+              const is1 = showKey && rowKeys[rIdx] === cols[1];
+              return `
+                <tr>
+                  <td>${p}</td>
+                  <td class="center">${is0 ? '<span class="tag tag-green">✓</span>' : '<span style="opacity:.45">○</span>'}</td>
+                  <td class="center">${is1 ? '<span class="tag tag-green">✓</span>' : '<span style="opacity:.45">○</span>'}</td>
+                </tr>`;
+            }).join('')}
+          </tbody>
+        </table>`;
+      keyLabel = rowKeys.filter(Boolean).join(' / ') || '-';
+    } else if (tipe === 'LIKERT') {
+      optsHtml = Array.isArray(q.opsi) ? q.opsi.map((o, oi) =>
+        `<div class="pv-opt"><strong>${oi + 1}.</strong> ${o}</div>`
+      ).join('') : '';
+      keyLabel = 'Skala 1–4';
+    } else {
+      const keyLetters = kunciRaw.map(toLetter).filter(Boolean);
+      optsHtml = Array.isArray(q.opsi) ? q.opsi.map((o, oi) => {
+        const lettr = letters[oi] || '';
+        const isKey = showKey && keyLetters.includes(lettr);
+        return `<div class="pv-opt ${isKey ? 'is-key' : ''}"><strong>${lettr}.</strong> ${o}${isKey ? ' ✓' : ''}</div>`;
+      }).join('') : '';
+      keyLabel = keyLetters.join(' / ') || '-';
+    }
+
     return `
       <article class="pv-item">
         <div class="pv-item-head">
