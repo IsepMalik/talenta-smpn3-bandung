@@ -1,0 +1,247 @@
+{
+  "id": "to3_survei_sulingjar",
+  "judul": "Survei Lingkungan Belajar (Sulingjar) - TO TKA 3 SMP",
+  "durasi_menit": 10,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.6.2",
+      "dimensi": "Perilaku Kesetaraan Gender",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Perilaku Kesetaraan Gender (D.6.2)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Di sekolah saya, baik siswa laki-laki maupun perempuan bebas memilih kegiatan ekstrakurikuler sesuai minatnya.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Perilaku Kesetaraan Gender (D.6.2) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 2,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.6.2",
+      "dimensi": "Perilaku Kesetaraan Gender",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Perilaku Kesetaraan Gender (D.6.2)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Guru mendorong seluruh siswa tanpa memandang gender untuk percaya diri menjadi pemimpin diskusi.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Perilaku Kesetaraan Gender (D.6.2) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 3,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.19.6",
+      "dimensi": "7KAIH - Bermasyarakat",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — 7KAIH - Bermasyarakat (D.19.6)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Kegiatan di sekolah mendorong saya untuk peduli dan saling membantu teman yang sedang mengalami musibah.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator 7KAIH - Bermasyarakat (D.19.6) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 4,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.19.6",
+      "dimensi": "7KAIH - Bermasyarakat",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — 7KAIH - Bermasyarakat (D.19.6)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya dibiasakan menyapa guru, petugas kebersihan, dan sesama siswa dengan ramah.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator 7KAIH - Bermasyarakat (D.19.6) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 5,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.4.8",
+      "dimensi": "Keamanan dari Kekerasan Seksual",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Keamanan dari Kekerasan Seksual (D.4.8)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Sekolah memberikan pemahaman yang jelas mengenai pentingnya menjaga keamanan dan kehormatan diri.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Keamanan dari Kekerasan Seksual (D.4.8) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 6,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.4.8",
+      "dimensi": "Keamanan dari Kekerasan Seksual",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Keamanan dari Kekerasan Seksual (D.4.8)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya merasa guru atau konselor BK siap mendengarkan dan melindungi siswa yang melaporkan perlakuan tidak pantas.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Keamanan dari Kekerasan Seksual (D.4.8) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 7,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.4.4",
+      "dimensi": "Keamanan dari Perundungan",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Keamanan dari Perundungan (D.4.4)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Teman-teman di kelas saya saling mengingatkan agar tidak mengejek penampilan atau kondisi keluarga orang lain.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Keamanan dari Perundungan (D.4.4) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 8,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.4.4",
+      "dimensi": "Keamanan dari Perundungan",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Keamanan dari Perundungan (D.4.4)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya merasa nyaman pergi ke sekolah tanpa rasa takut dirundung oleh kakak kelas maupun teman sebaya.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Keamanan dari Perundungan (D.4.4) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 9,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.1.1",
+      "dimensi": "Manajemen Kelas",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Manajemen Kelas (D.1.1)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Pembelajaran di kelas dimulai dan berakhir tepat waktu sehingga jam belajar dimanfaatkan secara optimal.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Manajemen Kelas (D.1.1) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 10,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.1.1",
+      "dimensi": "Manajemen Kelas",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Manajemen Kelas (D.1.1)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Guru menggunakan cara yang menarik sehingga siswa fokus dan tidak bosan saat pelajaran berlangsung.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Manajemen Kelas (D.1.1) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 11,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.1.6",
+      "dimensi": "Asesmen Holistik",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Asesmen Holistik (D.1.6)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Penilaian di sekolah tidak hanya dari ujian tulis, tetapi juga mencakup proyek, diskusi, dan karya kreatif.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Asesmen Holistik (D.1.6) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 12,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.10.2",
+      "dimensi": "Layanan Cerdas Bakat Istimewa",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Layanan Cerdas Bakat Istimewa (D.10.2)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Siswa yang ingin mengikuti lomba sains, literasi, atau olahraga mendapatkan pendampingan yang baik dari sekolah.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Layanan Cerdas Bakat Istimewa (D.10.2) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 13,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.10.1",
+      "dimensi": "Layanan Disabilitas",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Layanan Disabilitas (D.10.1)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya diajarkan untuk bersikap empati dan membantu teman yang membutuhkan dukungan akses belajar.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Layanan Disabilitas (D.10.1) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 14,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.8.1",
+      "dimensi": "Toleransi Agama & Budaya",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — Toleransi Agama & Budaya (D.8.1)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Tidak ada kelompok siswa yang dikucilkan karena perbedaan agama, bahasa daerah, atau latar belakang budaya.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator Toleransi Agama & Budaya (D.8.1) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    },
+    {
+      "no": 15,
+      "tipe": "LIKERT",
+      "indikator_rapor": "D.19.1",
+      "dimensi": "7KAIH - Gemar Belajar",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Survei Lingkungan Belajar — 7KAIH - Gemar Belajar (D.19.1)</div><p>Pilihlah pernyataan yang paling sesuai dengan pengalaman dan persepsi Anda di sekolah. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Lingkungan sekolah dan perpustakaan memotivasi saya untuk gemar membaca di waktu senggang.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir persepsi lingkungan belajar indikator 7KAIH - Gemar Belajar (D.19.1) sesuai prioritas Rapor Pendidikan 2026 SMP Negeri 3 Kota Bandung."
+    }
+  ]
+}

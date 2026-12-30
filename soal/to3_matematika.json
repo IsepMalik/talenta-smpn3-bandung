@@ -1,0 +1,573 @@
+{
+  "id": "to3_matematika",
+  "judul": "TO TKA 3 - Matematika (Numerasi) SMP",
+  "durasi_menit": 60,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Bilangan - Operasi Bilangan Bulat",
+      "indikator_soal": "Menghitung skor akhir kompetisi berdasarkan aturan benar, salah, dan tidak dijawab.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pada suatu kuis sains terdapat 40 soal. Jawaban benar bernilai $+4$, salah $-2$, dan tidak dijawab $0$. Raka menjawab benar 31 soal dan tidak menjawab 4 soal. Skor akhir yang diperoleh Raka adalah ....",
+      "opsi": [
+        "110",
+        "114",
+        "118",
+        "124"
+      ],
+      "kunci": "B",
+      "pembahasan": "Soal salah $= 40 - 31 - 4 = 5$. Skor $= 31(4) + 5(-2) + 4(0) = 124 - 10 = 114$."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "elemen": "Bilangan - Pecahan & Desimal",
+      "indikator_soal": "Mengurutkan bilangan pecahan, desimal, dan persen dari terkecil ke terbesar.",
+      "indikator_rapor": "A.2.1",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Urutan bilangan berikut dari yang **terkecil** ke terbesar adalah ....",
+      "opsi": [
+        "$0{,}45;\\ 40\\%;\\ \\frac{1}{2};\\ \\frac{3}{5}$",
+        "$40\\%;\\ 0{,}45;\\ \\frac{1}{2};\\ \\frac{3}{5}$",
+        "$40\\%;\\ \\frac{1}{2};\\ 0{,}45;\\ \\frac{3}{5}$",
+        "$\\frac{1}{2};\\ 40\\%;\\ 0{,}45;\\ \\frac{3}{5}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ubah ke desimal: $40\\% = 0{,}40$; $0{,}45$; $\\frac{1}{2} = 0{,}50$; $\\frac{3}{5} = 0{,}60$. Urutan terkecil: $40\\% < 0{,}45 < \\frac{1}{2} < \\frac{3}{5}$."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "elemen": "Bilangan - Aritmetika Sosial",
+      "indikator_soal": "Menentukan persentase keuntungan penjualan barang.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Seorang pedagang membeli 1 lusin botol madu dengan harga total Rp480.000. Ia menjual kembali seluruh botol madu tersebut dengan harga Rp48.000 per botol. Persentase keuntungan yang diperoleh pedagang adalah ....",
+      "opsi": [
+        "15%",
+        "18%",
+        "20%",
+        "25%"
+      ],
+      "kunci": "C",
+      "pembahasan": "Harga jual 12 botol = $12 \\times 48.000 = \\text{Rp}576.000$. Untung = $576.000 - 480.000 = \\text{Rp}96.000$. Persentase = $\\frac{96.000}{480.000} \\times 100\\% = 20\\%$."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Bilangan - FPB",
+      "indikator_soal": "Membagi dua jenis bingkisan sama banyak menggunakan FPB.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Panitia bakti sosial memiliki 56 buku tulis dan 42 pensil yang akan dikemas ke dalam paket sebanyak-banyaknya dengan jumlah buku dan pensil sama di tiap paket. Banyak buku tulis dalam setiap paket adalah ....",
+      "opsi": [
+        "3 buku",
+        "4 buku",
+        "6 buku",
+        "7 buku"
+      ],
+      "kunci": "B",
+      "pembahasan": "FPB(56, 42) = 14 paket. Jumlah buku tulis per paket = $56 \\div 14 = 4$ buku."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "elemen": "Bilangan - Rasio",
+      "indikator_soal": "Menyelesaikan masalah selisih dua besaran berdasarkan rasio.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Perbandingan uang tabungan Fajar dan Lala adalah $3 : 5$. Jika jumlah tabungan mereka berdua adalah Rp320.000, maka **selisih** tabungan mereka adalah ....",
+      "opsi": [
+        "Rp60.000",
+        "Rp80.000",
+        "Rp100.000",
+        "Rp120.000"
+      ],
+      "kunci": "B",
+      "pembahasan": "Total bagian = $3 + 5 = 8$. Selisih = $5 - 3 = 2$. Nilai selisih = $\\frac{2}{8} \\times 320.000 = \\text{Rp}80.000$."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "elemen": "Bilangan - Laju Perubahan",
+      "indikator_soal": "Menentukan waktu yang dibutuhkan dua pengendara untuk berpapasan.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Jarak Bandung ke Cianjur sekitar 60 km. Dani berangkat dari Bandung pukul 07.00 dengan kecepatan 35 km/jam, sedangkan Rafi berangkat dari Cianjur pada pukul yang sama menuju Bandung dengan kecepatan 25 km/jam melalui jalur yang sama. Mereka akan berpapasan pada pukul ....",
+      "opsi": [
+        "07.45",
+        "08.00",
+        "08.15",
+        "08.30"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kecepatan relatif $= 35 + 25 = 60$ km/jam. Waktu berpapasan $= 60 / 60 = 1$ jam. Pukul $07.00 + 1$ jam $= 08.00$."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "elemen": "Bilangan - Perpangkatan",
+      "indikator_soal": "Menghitung hasil operasi pangkat pecahan sederhana.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Nilai dari $16^{3/4} + 27^{1/3}$ adalah ....",
+      "opsi": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "kunci": "C",
+      "pembahasan": "$16^{3/4} = (2^4)^{3/4} = 2^3 = 8$. $27^{1/3} = (3^3)^{1/3} = 3$. Jumlah = $8 + 3 = 11$."
+    },
+    {
+      "no": 8,
+      "tipe": "PGK_MCMA",
+      "elemen": "Bilangan - Bunga Tunggal",
+      "indikator_soal": "Menganalisis perhitungan tabungan dengan bunga tunggal tahunan.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Budi menabung Rp1.000.000 di koperasi dengan bunga tunggal 6% per tahun. Pilih pernyataan yang **benar**! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Bunga selama 1 tahun adalah Rp60.000",
+        "Bunga selama 6 bulan adalah Rp30.000",
+        "Total tabungan setelah 2 tahun adalah Rp1.120.000",
+        "Bunga per bulan selalu Rp60.000"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Bunga 1 tahun = 6% × 1.000.000 = Rp60.000 (Benar). 6 bulan = Rp30.000 (Benar). 2 tahun = 1.000.000 + 120.000 = Rp1.120.000 (Benar). Bunga per bulan = Rp5.000 (Salah)."
+    },
+    {
+      "no": 9,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Bilangan - Tabel Tarif",
+      "indikator_soal": "Menentukan kebenaran tagihan pemakaian air bersih berdasarkan tarif progresif.",
+      "indikator_rapor": "A.2.1",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Tarif Air Bersih Bulanan (Ilustrasi)</div><table><tr><th>Golongan Pemakaian</th><th>Tarif per m³</th></tr><tr><td>0 – 10 m³ pertama</td><td>Rp2.500</td></tr><tr><td>Di atas 10 m³</td><td>Rp4.000</td></tr></table>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan tabel tarif air di atas.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Pemakaian 8 m³ dikenakan biaya Rp20.000.",
+        "Pemakaian 15 m³ dikenakan biaya total Rp45.000.",
+        "Selisih biaya antara pemakaian 12 m³ dan 10 m³ adalah Rp5.000."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "8 m³: $8 \\times 2.500 = \\text{Rp}20.000$ (Benar). 15 m³: $10(2.500) + 5(4.000) = 25.000 + 20.000 = \\text{Rp}45.000$ (Benar). Selisih 12 m³ dan 10 m³: $2 \\times 4.000 = \\text{Rp}8.000$, bukan Rp5.000 (Salah)."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "elemen": "Aljabar - PLSV",
+      "indikator_soal": "Menentukan nilai variabel dari persamaan linear pecahan.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Jika $\\frac{x + 2}{3} = 5$, maka nilai $2x - 1$ adalah ....",
+      "opsi": [
+        "21",
+        "23",
+        "25",
+        "27"
+      ],
+      "kunci": "C",
+      "pembahasan": "$x + 2 = 15 \\Rightarrow x = 13$. Maka $2(13) - 1 = 25$."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "elemen": "Aljabar - PtLSV",
+      "indikator_soal": "Menyelesaikan pertidaksamaan linear satu variabel.",
+      "indikator_rapor": "A.2.2",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Himpunan penyelesaian dari pertidaksamaan $4x - 5 < 15$ untuk $x$ bilangan asli adalah ....",
+      "opsi": [
+        "$\\{1, 2, 3, 4\\}$",
+        "$\\{1, 2, 3, 4, 5\\}$",
+        "$\\{0, 1, 2, 3, 4\\}$",
+        "$\\{1, 2, 3\\}$"
+      ],
+      "kunci": "A",
+      "pembahasan": "$4x < 20 \\Rightarrow x < 5$. Bilangan asli kurang dari 5 adalah $\\{1, 2, 3, 4\\}$."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "elemen": "Aljabar - SPLDV",
+      "indikator_soal": "Memodelkan jumlah kendaraan di tempat parkir menggunakan SPLDV.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Di area parkir terdapat 30 kendaraan yang terdiri atas sepeda motor (2 roda) dan mobil (4 roda). Jika jumlah seluruh roda adalah 84 buah, banyak **mobil** di area parkir tersebut adalah ....",
+      "opsi": [
+        "10 mobil",
+        "12 mobil",
+        "15 mobil",
+        "18 mobil"
+      ],
+      "kunci": "B",
+      "pembahasan": "Misal motor = $m$, mobil = $c$. $m + c = 30$ dan $2m + 4c = 84 \\Rightarrow m + 2c = 42$. Kurangkan: $c = 42 - 30 = 12$ mobil."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "elemen": "Aljabar - Pemfaktoran",
+      "indikator_soal": "Menentukan bentuk perkalian faktor dari selisih dua kuadrat.",
+      "indikator_rapor": "A.2.2",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Hasil pemfaktoran dari $x^2 - 49$ adalah ....",
+      "opsi": [
+        "$(x - 7)(x - 7)$",
+        "$(x + 7)(x + 7)$",
+        "$(x - 7)(x + 7)$",
+        "$(x - 49)(x + 1)$"
+      ],
+      "kunci": "C",
+      "pembahasan": "Identitas selisih dua kuadrat: $a^2 - b^2 = (a - b)(a + b)$, sehingga $x^2 - 7^2 = (x - 7)(x + 7)$."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "elemen": "Aljabar - Fungsi",
+      "indikator_soal": "Menentukan nilai fungsi dari rumus linear yang diberikan.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Diketahui fungsi $f(x) = 3x - 7$. Jika $f(k) = 14$, maka nilai $k$ adalah ....",
+      "opsi": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "kunci": "C",
+      "pembahasan": "$3k - 7 = 14 \\Rightarrow 3k = 21 \\Rightarrow k = 7$."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "elemen": "Aljabar - Barisan Geometri",
+      "indikator_soal": "Menghitung pembelahan sel bakteri menggunakan barisan geometri.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Suatu bakteri membelah diri menjadi 2 setiap 20 menit. Jika mula-mula terdapat 5 bakteri, banyak bakteri setelah 1 jam adalah ....",
+      "opsi": [
+        "20 bakteri",
+        "30 bakteri",
+        "40 bakteri",
+        "80 bakteri"
+      ],
+      "kunci": "C",
+      "pembahasan": "1 jam = 60 menit = 3 kali pembelahan. Jumlah = $5 \\times 2^3 = 5 \\times 8 = 40$ bakteri."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "elemen": "Aljabar - Persamaan Garis",
+      "indikator_soal": "Menentukan gradien garis yang tegak lurus dengan garis lain.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Gradien garis yang **tegak lurus** dengan garis $y = 2x + 5$ adalah ....",
+      "opsi": [
+        "$-2$",
+        "$-\\frac{1}{2}$",
+        "$\\frac{1}{2}$",
+        "$2$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Syarat tegak lurus: $m_1 \\cdot m_2 = -1$. Karena $m_1 = 2$, maka $m_2 = -\\frac{1}{2}$."
+    },
+    {
+      "no": 17,
+      "tipe": "PGK_MCMA",
+      "elemen": "Aljabar - Grafik Fungsi",
+      "indikator_soal": "Membaca titik potong sumbu dan kemiringan garis dari grafik Kartesius.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Grafik Garis Lurus</div><svg viewBox='0 0 280 180' style='max-width:280px;height:auto;display:block;margin:8px auto;'><line x1='30' y1='140' x2='250' y2='140' stroke='#0f172a' stroke-width='2'/><line x1='70' y1='20' x2='70' y2='165' stroke='#0f172a' stroke-width='2'/><line x1='70' y1='50' x2='190' y2='140' stroke='#dc2626' stroke-width='2.5'/><circle cx='70' cy='50' r='4' fill='#1e3a8a'/><circle cx='190' cy='140' r='4' fill='#1e3a8a'/><text x='36' y='54' font-size='11'>(0, 3)</text><text x='186' y='158' font-size='11'>(4, 0)</text></svg>",
+      "pertanyaan": "Berdasarkan grafik garis lurus di atas, pilih pernyataan yang **benar**! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Garis memotong sumbu-Y di titik (0, 3)",
+        "Garis memotong sumbu-X di titik (4, 0)",
+        "Gradien garis bernilai negatif ($-\\frac{3}{4}$)",
+        "Persamaan garis tersebut adalah $3x - 4y = 12$"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Titik potong (0, 3) dan (4, 0) memberi gradien $m = (0-3)/(4-0) = -3/4$. Persamaan garisnya adalah $3x + 4y = 12$, bukan $3x - 4y = 12$."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "elemen": "Geometri - Pythagoras",
+      "indikator_soal": "Menentukan jarak terpendek dua titik arah mata angin menggunakan Pythagoras.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Sebuah kapal berlayar ke arah timur sejauh 15 km, lalu berbelok ke arah utara sejauh 8 km. Jarak terpendek kapal dari titik keberangkatan awal adalah ....",
+      "opsi": [
+        "16 km",
+        "17 km",
+        "19 km",
+        "23 km"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tripel Pythagoras (8, 15, 17): $\\sqrt{15^2 + 8^2} = \\sqrt{225 + 64} = \\sqrt{289} = 17$ km."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "elemen": "Geometri - Hubungan Sudut",
+      "indikator_soal": "Menentukan besar sudut penyiku dari suatu sudut.",
+      "indikator_rapor": "A.2.3",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Dua sudut saling berpenyiku. Jika salah satu sudut besarnya $38^\\circ$, besar sudut penyikunya adalah ....",
+      "opsi": [
+        "42°",
+        "52°",
+        "62°",
+        "142°"
+      ],
+      "kunci": "B",
+      "pembahasan": "Jumlah sudut berpenyiku = $90^\\circ$. Maka $90^\\circ - 38^\\circ = 52^\\circ$."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "elemen": "Geometri - Juring Lingkaran",
+      "indikator_soal": "Menghitung luas juring lingkaran berdasarkan sudut pusat.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Loyang Piza</div><svg viewBox='0 0 220 180' style='max-width:220px;height:auto;display:block;margin:8px auto;'><circle cx='110' cy='90' r='65' fill='#f8fafc' stroke='#334155' stroke-width='2'/><path d='M110,90 L175,90 A65,65 0 0,0 110,25 Z' fill='#fdba74' stroke='#c2410c' stroke-width='2'/><text x='138' y='68' font-size='11' font-weight='bold'>90°</text><text x='142' y='106' font-size='11'>r = 14 cm</text></svg>",
+      "pertanyaan": "Luas satu potongan piza (juring sudut pusat $90^\\circ$, $\\pi = \\frac{22}{7}$) pada gambar di atas adalah ....",
+      "opsi": [
+        "77 cm²",
+        "132 cm²",
+        "154 cm²",
+        "308 cm²"
+      ],
+      "kunci": "C",
+      "pembahasan": "Luas juring = $\\frac{90}{360} \\times \\frac{22}{7} \\times 14^2 = \\frac{1}{4} \\times 616 = 154\\text{ cm}^2$."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "elemen": "Geometri - Luas Bangun Datar",
+      "indikator_soal": "Menghitung keliling belah ketupat dari panjang diagonalnya.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Panjang diagonal-diagonal sebuah belah ketupat adalah 12 cm dan 16 cm. Keliling belah ketupat tersebut adalah ....",
+      "opsi": [
+        "28 cm",
+        "36 cm",
+        "40 cm",
+        "48 cm"
+      ],
+      "kunci": "C",
+      "pembahasan": "Setengah diagonal: 6 cm dan 8 cm. Sisi miring = $\\sqrt{6^2 + 8^2} = 10$ cm. Keliling = $4 \\times 10 = 40$ cm."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "elemen": "Geometri - Kesebangunan",
+      "indikator_soal": "Menentukan panjang bingkai bawah foto yang sebangun.",
+      "indikator_rapor": "A.2.3",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Dua segitiga sebangun memiliki perbandingan panjang sisi $2 : 3$. Jika luas segitiga kecil adalah 24 cm², maka luas segitiga besar adalah ....",
+      "opsi": [
+        "36 cm²",
+        "48 cm²",
+        "54 cm²",
+        "72 cm²"
+      ],
+      "kunci": "C",
+      "pembahasan": "Perbandingan luas = kuadrat perbandingan sisi $= 2^2 : 3^2 = 4 : 9$. Luas besar $= \\frac{9}{4} \\times 24 = 54\\text{ cm}^2$."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "elemen": "Geometri - Transformasi",
+      "indikator_soal": "Menentukan bayangan titik akibat dilatasi berpusat di O(0,0).",
+      "indikator_rapor": "A.2.3",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Titik $A(4, -6)$ didilatasikan dengan pusat $O(0, 0)$ dan faktor skala $k = \\frac{1}{2}$. Koordinat bayangan $A'$ adalah ....",
+      "opsi": [
+        "(2, -3)",
+        "(8, -12)",
+        "(-2, 3)",
+        "(2, 3)"
+      ],
+      "kunci": "A",
+      "pembahasan": "$A' = (\\frac{1}{2} \\times 4, \\frac{1}{2} \\times (-6)) = (2, -3)$."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "elemen": "Geometri - Volume Prisma",
+      "indikator_soal": "Menghitung volume prisma segitiga dari alas siku-siku dan tinggi.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Sebuah tenda berbentuk prisma segitiga memiliki alas segitiga siku-siku dengan panjang siku-sikunya 6 m dan 8 m. Jika panjang (tinggi prisma) tenda adalah 5 m, volume udara di dalam tenda tersebut adalah ....",
+      "opsi": [
+        "100 m³",
+        "120 m³",
+        "140 m³",
+        "240 m³"
+      ],
+      "kunci": "B",
+      "pembahasan": "Luas alas = $\\frac{1}{2} \\times 6 \\times 8 = 24\\text{ m}^2$. Volume = $24 \\times 5 = 120\\text{ m}^3$."
+    },
+    {
+      "no": 25,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Geometri - Bangun Ruang Sisi Lengkung",
+      "indikator_soal": "Menilai pernyataan tentang volume dan luas bola serta kerucut.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** mengenai sifat bangun ruang sisi lengkung berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Bola tidak memiliki titik sudut maupun rusuk.",
+        "Jaring-jaring selimut tabung jika dibentangkan berbentuk persegi panjang.",
+        "Volume kerucut sama dengan dua kali volume tabung yang jari-jari dan tingginya sama."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Bola tanpa rusuk/titik sudut (Benar). Selimut tabung berbentuk persegi panjang (Benar). Volume kerucut adalah sepertiga (1/3) volume tabung, bukan dua kali (Salah)."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "elemen": "Data - Diagram Garis",
+      "indikator_soal": "Menentukan kenaikan penjualan tertinggi dari diagram garis.",
+      "indikator_rapor": "A.2.4",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Penjualan Paket Buku Koperasi (Jan–Mei)</div><svg viewBox='0 0 320 155' style='max-width:320px;height:auto;display:block;margin:8px auto;'><line x1='40' y1='125' x2='295' y2='125' stroke='#0f172a' stroke-width='2'/><line x1='40' y1='20' x2='40' y2='125' stroke='#0f172a' stroke-width='2'/><polyline points='65,95 120,80 175,40 230,50 285,30' fill='none' stroke='#1d4ed8' stroke-width='2.5'/><circle cx='65' cy='95' r='4' fill='#1d4ed8'/><text x='65' y='88' font-size='10' text-anchor='middle'>20</text><text x='65' y='140' font-size='10' text-anchor='middle'>Jan</text><circle cx='120' cy='80' r='4' fill='#1d4ed8'/><text x='120' y='73' font-size='10' text-anchor='middle'>30</text><text x='120' y='140' font-size='10' text-anchor='middle'>Feb</text><circle cx='175' cy='40' r='4' fill='#dc2626'/><text x='175' y='33' font-size='10' text-anchor='middle'>55</text><text x='175' y='140' font-size='10' text-anchor='middle'>Mar</text><circle cx='230' cy='50' r='4' fill='#1d4ed8'/><text x='230' y='43' font-size='10' text-anchor='middle'>50</text><text x='230' y='140' font-size='10' text-anchor='middle'>Apr</text><circle cx='285' cy='30' r='4' fill='#1d4ed8'/><text x='285' y='23' font-size='10' text-anchor='middle'>65</text><text x='285' y='140' font-size='10' text-anchor='middle'>Mei</text></svg>",
+      "pertanyaan": "Kenaikan penjualan **tertinggi** terjadi pada selang bulan ....",
+      "opsi": [
+        "Januari–Februari",
+        "Februari–Maret",
+        "Maret–April",
+        "April–Mei"
+      ],
+      "kunci": "B",
+      "pembahasan": "Jan–Feb: +10; Feb–Mar: **+25** (tertinggi); Mar–Apr: −5; Apr–Mei: +15."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "elemen": "Data - Mean & Jangkauan",
+      "indikator_soal": "Menghitung selisih nilai terbesar dan terkecil (jangkauan).",
+      "indikator_rapor": "A.2.4",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Suhu maksimum harian di Kota Bandung selama 6 hari tercatat: 28°C, 26°C, 30°C, 27°C, 29°C, dan 25°C. Jangkauan (range) data suhu tersebut adalah ....",
+      "opsi": [
+        "3°C",
+        "4°C",
+        "5°C",
+        "6°C"
+      ],
+      "kunci": "C",
+      "pembahasan": "Jangkauan = nilai maksimum − minimum = $30 - 25 = 5^\\circ\\text{C}$."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "elemen": "Peluang - Dua Koin",
+      "indikator_soal": "Menentukan peluang munculnya tepat satu sisi angka pada pelemparan dua koin.",
+      "indikator_rapor": "A.2.4",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Dua keping uang logam dilempar bersama-sama satu kali. Peluang munculnya **tepat satu sisi angka** adalah ....",
+      "opsi": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "kunci": "B",
+      "pembahasan": "Ruang sampel: {AA, AG, GA, GG}. Tepat satu angka: {AG, GA} = 2 kejadian. Peluang = $2/4 = 1/2$."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "elemen": "Peluang - Frekuensi Relatif",
+      "indikator_soal": "Menghitung frekuensi relatif dari hasil percobaan.",
+      "indikator_rapor": "A.2.4",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Pada percobaan memutar roda undian sebanyak 50 kali, panah berhenti di warna merah sebanyak 15 kali. Frekuensi relatif munculnya warna merah adalah ....",
+      "opsi": [
+        "0,15",
+        "0,25",
+        "0,30",
+        "0,35"
+      ],
+      "kunci": "C",
+      "pembahasan": "Frekuensi relatif $= \\frac{15}{50} = 0{,}30$."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_MCMA",
+      "elemen": "Data - Tabel Distribusi",
+      "indikator_soal": "Menganalisis modus, median, dan jumlah peserta dari tabel frekuensi.",
+      "indikator_rapor": "A.2.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Data Ukuran Sepatu Siswa Kelas 9-4</div><table><tr><th>Ukuran</th><th>38</th><th>39</th><th>40</th><th>41</th><th>42</th></tr><tr><td>Frekuensi</td><td>4</td><td>7</td><td>10</td><td>6</td><td>3</td></tr></table>",
+      "pertanyaan": "Pilih pernyataan yang **benar** berdasarkan tabel ukuran sepatu di atas! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Jumlah seluruh siswa yang didata adalah 30 orang",
+        "Modus ukuran sepatu adalah 40",
+        "Median ukuran sepatu adalah 40",
+        "Lebih dari separuh siswa memakai ukuran 41 atau 42"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Total = 4+7+10+6+3 = 30 (Benar). Frekuensi tertinggi 10 di ukuran 40 (Benar). Data ke-15 dan 16 berada di ukuran 40 (Benar). Ukuran 41+42 hanya 9 orang (< 15) (Salah)."
+    }
+  ]
+}

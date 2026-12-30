@@ -1,0 +1,107 @@
+{
+  "id": "to3_latihan",
+  "judul": "Latihan Soal TO TKA 3 SMP",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Latihan - Numerasi",
+      "indikator_soal": "Memahami pengerjaan soal PG operasi pecahan pada sesi latihan TO TKA 3.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Hasil dari $\\frac{3}{4} + \\frac{1}{8}$ adalah ....",
+      "opsi": [
+        "$\\frac{4}{12}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{7}{8}$",
+        "$1$"
+      ],
+      "kunci": "C",
+      "pembahasan": "Samakan penyebut menjadi 8: $\\frac{6}{8} + \\frac{1}{8} = \\frac{7}{8}$."
+    },
+    {
+      "no": 2,
+      "tipe": "PGK_MCMA",
+      "elemen": "Latihan - Literasi",
+      "indikator_soal": "Memilih lebih dari satu jawaban benar tentang jenis teks pada ujian literasi.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Manakah yang termasuk **teks sastra/fiksi**? (Pilih semua jawaban benar)",
+      "opsi": [
+        "Cerpen",
+        "Laporan hasil observasi",
+        "Puisi",
+        "Jadwal keberangkatan kereta"
+      ],
+      "kunci": [
+        0,
+        2
+      ],
+      "pembahasan": "Cerpen dan puisi termasuk teks sastra/fiksi, sedangkan laporan observasi dan jadwal adalah teks informasi."
+    },
+    {
+      "no": 3,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Latihan - Navigasi",
+      "indikator_soal": "Menentukan Benar atau Salah pada aturan teknis ujian CBT.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada pernyataan teknis ujian CBT TALENTA berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Ukuran huruf soal dapat diperbesar menggunakan tombol A+ di bagian atas layar.",
+        "Jika sinyal internet terputus sebentar, seluruh jawaban di layar langsung terhapus permanen.",
+        "Bukti selesai ujian dapat diunduh sebagai file teks (.txt)."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Tombol A+/A- mengatur ukuran font (Benar). Jawaban tersimpan otomatis di localStorage perangkat (Salah). Bukti .txt dapat diunduh (Benar)."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Latihan - Geometri",
+      "indikator_soal": "Membaca diagram SVG segitiga untuk menghitung luas.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Bendera Segitiga</div><svg viewBox='0 0 260 130' style='max-width:260px;height:auto;display:block;margin:8px auto;'><polygon points='40,105 220,105 40,25' fill='#fef08a' stroke='#ca8a04' stroke-width='2.5'/><text x='130' y='122' font-size='12' text-anchor='middle'>alas = 12 cm</text><text x='20' y='70' font-size='12' text-anchor='middle'>t = 8 cm</text></svg>",
+      "pertanyaan": "Luas bendera berbentuk segitiga pada gambar di atas adalah ....",
+      "opsi": [
+        "36 cm²",
+        "48 cm²",
+        "64 cm²",
+        "96 cm²"
+      ],
+      "kunci": "B",
+      "pembahasan": "Luas segitiga = $\\frac{1}{2} \\times 12 \\times 8 = 48\\text{ cm}^2$."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "elemen": "Latihan - Numerasi",
+      "indikator_soal": "Menentukan persentase sederhana pada sesi latihan.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Nilai $25\\%$ dari 160 adalah ....",
+      "opsi": [
+        "25",
+        "30",
+        "40",
+        "50"
+      ],
+      "kunci": "C",
+      "pembahasan": "$25\\% = \\frac{1}{4}$, sehingga $\\frac{1}{4} \\times 160 = 40$."
+    }
+  ]
+}

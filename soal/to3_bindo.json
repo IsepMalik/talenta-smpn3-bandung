@@ -1,0 +1,587 @@
+{
+  "id": "to3_bindo",
+  "judul": "TO TKA 3 - Bahasa Indonesia (Literasi) SMP",
+  "durasi_menit": 60,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menemukan masa panen tanaman urban farming pada Teks 1.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Urban Farming di Lahan Sempit Perkotaan</div><p>Keterbatasan lahan di Kota Bandung tidak menghalangi warga RW 05 untuk tetap bercocok tanam. Melalui program <em>urban farming</em>, warga memanfaatkan teras rumah, dinding pagar, dan atap bangunan sebagai kebun sayur menggunakan sistem hidroponik serta pot gantung vertikal. Jenis tanaman yang paling banyak ditanam antara lain pakcoy, selada, cabai rawit, dan tomat ceri karena masa panennya relatif singkat, yakni sekitar 30 hingga 45 hari.</p><p>Hasil panen tersebut awalnya hanya dikonsumsi untuk kebutuhan dapur masing-masing keluarga. Namun, dalam enam bulan terakhir, ibu-ibu PKK mulai menjual sebagian surplus sayuran organik melalui pasar mingguan kelurahan. Pendapatan tambahan yang terkumpul digunakan untuk membeli bibit baru dan memperbaiki instalasi pipa hidroponik komunal.</p>",
+      "pertanyaan": "Berdasarkan Teks 1, berapa lama masa panen tanaman seperti pakcoy dan selada?",
+      "opsi": [
+        "10 hingga 20 hari",
+        "30 hingga 45 hari",
+        "60 hingga 90 hari",
+        "6 bulan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kalimat terakhir paragraf pertama Teks 1 menyebutkan masa panen sekitar 30 hingga 45 hari."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Mengidentifikasi lokasi pemanfaatan ruang untuk urban farming pada Teks 1.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Urban Farming di Lahan Sempit Perkotaan</div><p>Keterbatasan lahan di Kota Bandung tidak menghalangi warga RW 05 untuk tetap bercocok tanam. Melalui program <em>urban farming</em>, warga memanfaatkan teras rumah, dinding pagar, dan atap bangunan sebagai kebun sayur menggunakan sistem hidroponik serta pot gantung vertikal. Jenis tanaman yang paling banyak ditanam antara lain pakcoy, selada, cabai rawit, dan tomat ceri karena masa panennya relatif singkat, yakni sekitar 30 hingga 45 hari.</p><p>Hasil panen tersebut awalnya hanya dikonsumsi untuk kebutuhan dapur masing-masing keluarga. Namun, dalam enam bulan terakhir, ibu-ibu PKK mulai menjual sebagian surplus sayuran organik melalui pasar mingguan kelurahan. Pendapatan tambahan yang terkumpul digunakan untuk membeli bibit baru dan memperbaiki instalasi pipa hidroponik komunal.</p>",
+      "pertanyaan": "Media dan lokasi yang dimanfaatkan warga RW 05 untuk bercocok tanam menurut Teks 1 adalah ....",
+      "opsi": [
+        "Sawah luas di pinggir kota",
+        "Teras rumah, dinding pagar, dan atap bangunan",
+        "Lapangan olahraga kelurahan",
+        "Area parkir pusat perbelanjaan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Teks 1 secara tersurat menyebut teras rumah, dinding pagar, dan atap bangunan."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Istilah Teknis",
+      "indikator_soal": "Mengidentifikasi makna kata 'surplus' pada paragraf kedua Teks 1.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Urban Farming di Lahan Sempit Perkotaan</div><p>Keterbatasan lahan di Kota Bandung tidak menghalangi warga RW 05 untuk tetap bercocok tanam. Melalui program <em>urban farming</em>, warga memanfaatkan teras rumah, dinding pagar, dan atap bangunan sebagai kebun sayur menggunakan sistem hidroponik serta pot gantung vertikal. Jenis tanaman yang paling banyak ditanam antara lain pakcoy, selada, cabai rawit, dan tomat ceri karena masa panennya relatif singkat, yakni sekitar 30 hingga 45 hari.</p><p>Hasil panen tersebut awalnya hanya dikonsumsi untuk kebutuhan dapur masing-masing keluarga. Namun, dalam enam bulan terakhir, ibu-ibu PKK mulai menjual sebagian surplus sayuran organik melalui pasar mingguan kelurahan. Pendapatan tambahan yang terkumpul digunakan untuk membeli bibit baru dan memperbaiki instalasi pipa hidroponik komunal.</p>",
+      "pertanyaan": "Makna kata <em>surplus</em> dalam frasa 'sebagian surplus sayuran organik' pada Teks 1 adalah ....",
+      "opsi": [
+        "Kekurangan",
+        "Kelebihan hasil setelah kebutuhan terpenuhi",
+        "Sayuran yang sudah layu",
+        "Bibit tanaman baru"
+      ],
+      "kunci": "B",
+      "pembahasan": "Surplus berarti jumlah yang berlebih setelah kebutuhan konsumsi keluarga terpenuhi."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Ide Pokok",
+      "indikator_soal": "Menyimpulkan ide pokok paragraf kedua Teks 1.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Urban Farming di Lahan Sempit Perkotaan</div><p>Keterbatasan lahan di Kota Bandung tidak menghalangi warga RW 05 untuk tetap bercocok tanam. Melalui program <em>urban farming</em>, warga memanfaatkan teras rumah, dinding pagar, dan atap bangunan sebagai kebun sayur menggunakan sistem hidroponik serta pot gantung vertikal. Jenis tanaman yang paling banyak ditanam antara lain pakcoy, selada, cabai rawit, dan tomat ceri karena masa panennya relatif singkat, yakni sekitar 30 hingga 45 hari.</p><p>Hasil panen tersebut awalnya hanya dikonsumsi untuk kebutuhan dapur masing-masing keluarga. Namun, dalam enam bulan terakhir, ibu-ibu PKK mulai menjual sebagian surplus sayuran organik melalui pasar mingguan kelurahan. Pendapatan tambahan yang terkumpul digunakan untuk membeli bibit baru dan memperbaiki instalasi pipa hidroponik komunal.</p>",
+      "pertanyaan": "Ide pokok paragraf kedua Teks 1 adalah ....",
+      "opsi": [
+        "Jenis bibit cabai rawit terbaik di pasar",
+        "Pemanfaatan hasil panen urban farming hingga menghasilkan pendapatan tambahan komunal",
+        "Cara memperbaiki atap rumah yang bocor",
+        "Harga sewa kios di pasar mingguan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Paragraf kedua membahas perubahan fungsi hasil panen dari konsumsi pribadi menjadi penjualan surplus yang mendanai kebun komunal."
+    },
+    {
+      "no": 5,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Informasi - Evaluasi",
+      "indikator_soal": "Menilai kebenaran pernyataan berdasarkan Teks 1.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Urban Farming di Lahan Sempit Perkotaan</div><p>Keterbatasan lahan di Kota Bandung tidak menghalangi warga RW 05 untuk tetap bercocok tanam. Melalui program <em>urban farming</em>, warga memanfaatkan teras rumah, dinding pagar, dan atap bangunan sebagai kebun sayur menggunakan sistem hidroponik serta pot gantung vertikal. Jenis tanaman yang paling banyak ditanam antara lain pakcoy, selada, cabai rawit, dan tomat ceri karena masa panennya relatif singkat, yakni sekitar 30 hingga 45 hari.</p><p>Hasil panen tersebut awalnya hanya dikonsumsi untuk kebutuhan dapur masing-masing keluarga. Namun, dalam enam bulan terakhir, ibu-ibu PKK mulai menjual sebagian surplus sayuran organik melalui pasar mingguan kelurahan. Pendapatan tambahan yang terkumpul digunakan untuk membeli bibit baru dan memperbaiki instalasi pipa hidroponik komunal.</p>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan informasi pada Teks 1.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Sistem hidroponik dan pot gantung vertikal digunakan warga untuk mengatasi keterbatasan lahan.",
+        "Hasil penjualan sayur digunakan seluruhnya untuk liburan pengurus RW.",
+        "Pakcoy, selada, cabai rawit, dan tomat ceri termasuk tanaman yang ditanam warga."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Hidroponik & pot gantung benar. Pendapatan dipakai membeli bibit baru dan memperbaiki instalasi pipa (Salah). Daftar tanaman sesuai teks (Benar)."
+    },
+    {
+      "no": 6,
+      "tipe": "PGK_MCMA",
+      "elemen": "Teks Informasi - Relevansi",
+      "indikator_soal": "Menentukan manfaat penerapan urban farming di lingkungan sekolah.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Urban Farming di Lahan Sempit Perkotaan</div><p>Keterbatasan lahan di Kota Bandung tidak menghalangi warga RW 05 untuk tetap bercocok tanam. Melalui program <em>urban farming</em>, warga memanfaatkan teras rumah, dinding pagar, dan atap bangunan sebagai kebun sayur menggunakan sistem hidroponik serta pot gantung vertikal. Jenis tanaman yang paling banyak ditanam antara lain pakcoy, selada, cabai rawit, dan tomat ceri karena masa panennya relatif singkat, yakni sekitar 30 hingga 45 hari.</p><p>Hasil panen tersebut awalnya hanya dikonsumsi untuk kebutuhan dapur masing-masing keluarga. Namun, dalam enam bulan terakhir, ibu-ibu PKK mulai menjual sebagian surplus sayuran organik melalui pasar mingguan kelurahan. Pendapatan tambahan yang terkumpul digunakan untuk membeli bibit baru dan memperbaiki instalasi pipa hidroponik komunal.</p>",
+      "pertanyaan": "Jika program <em>urban farming</em> pada Teks 1 diterapkan di SMP Negeri 3 Bandung, manfaat yang relevan adalah .... (Pilih semua jawaban benar)",
+      "opsi": [
+        "Menjadi media praktik langsung mata pelajaran IPA dan kewirausahaan",
+        "Menghijaukan sudut sekolah yang sempit tanpa membutuhkan sawah",
+        "Mewajibkan seluruh siswa berhenti belajar di dalam kelas",
+        "Mengajarkan tanggung jawab perawatan tanaman secara gotong royong"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Opsi A, B, dan D adalah manfaat edukatif dan lingkungan yang masuk akal. Menghentikan pembelajaran kelas tentu keliru."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menemukan lama waktu pengisian daya baterai bus listrik pada Teks 2.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Mengenal Transportasi Bus Listrik Kota</div><p>Sejumlah kota besar di Indonesia mulai mengoperasikan bus listrik sebagai alternatif angkutan umum ramah lingkungan. Berbeda dengan bus berbahan bakar solar, bus listrik digerakkan oleh motor listrik dan baterai berkapasitas besar sehingga tidak menghasilkan emisi gas buang di jalan raya. Selain menekan polusi udara, suara mesin bus listrik jauh lebih senyap sehingga meningkatkan kenyamanan penumpang.</p><p>Walau demikian, peralihan menuju transportasi listrik membutuhkan dukungan infrastruktur stasiun pengisian daya cepat (<em>fast charging</em>) di terminal utama. Waktu pengisian daya baterai rata-rata memakan sekitar 45 hingga 90 menit tergantung kapasitas baterai. Oleh sebab itu, operator bus mengatur jadwal keberangkatan secara bergantian agar layanan kepada masyarakat tetap lancar tanpa jeda panjang.</p>",
+      "pertanyaan": "Rata-rata waktu pengisian daya baterai bus listrik menurut Teks 2 adalah ....",
+      "opsi": [
+        "10 hingga 20 menit",
+        "30 hingga 40 menit",
+        "45 hingga 90 menit",
+        "3 hingga 5 jam"
+      ],
+      "kunci": "C",
+      "pembahasan": "Paragraf kedua Teks 2 secara tersurat menyebutkan 45 hingga 90 menit."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Perbandingan",
+      "indikator_soal": "Membedakan keunggulan bus listrik dibandingkan bus solar sesuai Teks 2.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Mengenal Transportasi Bus Listrik Kota</div><p>Sejumlah kota besar di Indonesia mulai mengoperasikan bus listrik sebagai alternatif angkutan umum ramah lingkungan. Berbeda dengan bus berbahan bakar solar, bus listrik digerakkan oleh motor listrik dan baterai berkapasitas besar sehingga tidak menghasilkan emisi gas buang di jalan raya. Selain menekan polusi udara, suara mesin bus listrik jauh lebih senyap sehingga meningkatkan kenyamanan penumpang.</p><p>Walau demikian, peralihan menuju transportasi listrik membutuhkan dukungan infrastruktur stasiun pengisian daya cepat (<em>fast charging</em>) di terminal utama. Waktu pengisian daya baterai rata-rata memakan sekitar 45 hingga 90 menit tergantung kapasitas baterai. Oleh sebab itu, operator bus mengatur jadwal keberangkatan secara bergantian agar layanan kepada masyarakat tetap lancar tanpa jeda panjang.</p>",
+      "pertanyaan": "Keunggulan bus listrik dibandingkan bus berbahan bakar solar menurut Teks 2 adalah ....",
+      "opsi": [
+        "Tidak pernah membutuhkan energi listrik",
+        "Tanpa emisi gas buang di jalan raya dan suara mesin lebih senyap",
+        "Dapat melaju tanpa berhenti mengisi daya selamanya",
+        "Menghasilkan asap lebih tebal di terminal"
+      ],
+      "kunci": "B",
+      "pembahasan": "Paragraf pertama menyebut bus listrik tidak menghasilkan emisi gas buang dan suara mesinnya jauh lebih senyap."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Sebab-Akibat",
+      "indikator_soal": "Menjelaskan alasan operator mengatur jadwal bus secara bergantian.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Mengenal Transportasi Bus Listrik Kota</div><p>Sejumlah kota besar di Indonesia mulai mengoperasikan bus listrik sebagai alternatif angkutan umum ramah lingkungan. Berbeda dengan bus berbahan bakar solar, bus listrik digerakkan oleh motor listrik dan baterai berkapasitas besar sehingga tidak menghasilkan emisi gas buang di jalan raya. Selain menekan polusi udara, suara mesin bus listrik jauh lebih senyap sehingga meningkatkan kenyamanan penumpang.</p><p>Walau demikian, peralihan menuju transportasi listrik membutuhkan dukungan infrastruktur stasiun pengisian daya cepat (<em>fast charging</em>) di terminal utama. Waktu pengisian daya baterai rata-rata memakan sekitar 45 hingga 90 menit tergantung kapasitas baterai. Oleh sebab itu, operator bus mengatur jadwal keberangkatan secara bergantian agar layanan kepada masyarakat tetap lancar tanpa jeda panjang.</p>",
+      "pertanyaan": "Mengapa operator bus listrik mengatur jadwal keberangkatan secara bergantian?",
+      "opsi": [
+        "Karena penumpang hanya mau naik bus pada pagi hari",
+        "Karena baterai membutuhkan waktu pengisian 45–90 menit sehingga layanan tetap lancar",
+        "Karena terminal utama tidak memiliki atap pelindung hujan",
+        "Karena harga tiket berubah setiap satu jam sekali"
+      ],
+      "kunci": "B",
+      "pembahasan": "Pengaturan bergantian dilakukan agar saat sebagian bus mengisi daya, bus lain tetap melayani penumpang tanpa jeda panjang."
+    },
+    {
+      "no": 10,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Informasi - Evaluasi",
+      "indikator_soal": "Menilai akurasi pernyataan berdasarkan Teks 2.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Mengenal Transportasi Bus Listrik Kota</div><p>Sejumlah kota besar di Indonesia mulai mengoperasikan bus listrik sebagai alternatif angkutan umum ramah lingkungan. Berbeda dengan bus berbahan bakar solar, bus listrik digerakkan oleh motor listrik dan baterai berkapasitas besar sehingga tidak menghasilkan emisi gas buang di jalan raya. Selain menekan polusi udara, suara mesin bus listrik jauh lebih senyap sehingga meningkatkan kenyamanan penumpang.</p><p>Walau demikian, peralihan menuju transportasi listrik membutuhkan dukungan infrastruktur stasiun pengisian daya cepat (<em>fast charging</em>) di terminal utama. Waktu pengisian daya baterai rata-rata memakan sekitar 45 hingga 90 menit tergantung kapasitas baterai. Oleh sebab itu, operator bus mengatur jadwal keberangkatan secara bergantian agar layanan kepada masyarakat tetap lancar tanpa jeda panjang.</p>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan Teks 2.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Bus listrik memerlukan infrastruktur stasiun pengisian daya cepat di terminal utama.",
+        "Bus listrik digerakkan oleh pembakaran solar secara langsung di dalam ruang penumpang.",
+        "Suara mesin yang senyap membantu meningkatkan kenyamanan penumpang."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Fast charging dibutuhkan (Benar). Bus listrik memakai motor listrik & baterai, bukan solar (Salah). Mesin senyap meningkatkan kenyamanan (Benar)."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Menghitung total biaya tiket rombongan pelajar berdasarkan Teks 3.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Daftar Harga Tiket Museum Geologi (Ilustrasi Edukasi)</div><table><tr><th>Kategori Pengunjung</th><th>Harga Tiket</th><th>Catatan</th></tr><tr><td>Pelajar / Mahasiswa</td><td>Rp2.000</td><td>Menunjukkan kartu pelajar</td></tr><tr><td>Umum (Domestik)</td><td>Rp3.000</td><td>Termasuk akses 4 ruang pamer</td></tr><tr><td>Wisatawan Mancanegara</td><td>Rp10.000</td><td>Panduan dwibahasa tersedia</td></tr><tr><td>Hari Jumat</td><td>Tutup</td><td>Perawatan koleksi & sterilisasi</td></tr></table><p>Pemesanan rombongan sekolah minimal 30 siswa dapat diajukan melalui surat resmi paling lambat 7 hari sebelum kunjungan.</p>",
+      "pertanyaan": "Jika sebuah sekolah membawa 30 siswa (kategori pelajar) dan 2 guru pendamping (kategori umum domestik), total biaya tiket masuk adalah ....",
+      "opsi": [
+        "Rp60.000",
+        "Rp66.000",
+        "Rp72.000",
+        "Rp96.000"
+      ],
+      "kunci": "B",
+      "pembahasan": "30 siswa × Rp2.000 = Rp60.000. 2 guru × Rp3.000 = Rp6.000. Total = Rp66.000."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Menemukan syarat batas waktu pengajuan kunjungan rombongan sekolah pada Teks 3.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Daftar Harga Tiket Museum Geologi (Ilustrasi Edukasi)</div><table><tr><th>Kategori Pengunjung</th><th>Harga Tiket</th><th>Catatan</th></tr><tr><td>Pelajar / Mahasiswa</td><td>Rp2.000</td><td>Menunjukkan kartu pelajar</td></tr><tr><td>Umum (Domestik)</td><td>Rp3.000</td><td>Termasuk akses 4 ruang pamer</td></tr><tr><td>Wisatawan Mancanegara</td><td>Rp10.000</td><td>Panduan dwibahasa tersedia</td></tr><tr><td>Hari Jumat</td><td>Tutup</td><td>Perawatan koleksi & sterilisasi</td></tr></table><p>Pemesanan rombongan sekolah minimal 30 siswa dapat diajukan melalui surat resmi paling lambat 7 hari sebelum kunjungan.</p>",
+      "pertanyaan": "Menurut catatan di bawah tabel Teks 3, surat resmi kunjungan rombongan sekolah minimal 30 siswa harus diajukan paling lambat ....",
+      "opsi": [
+        "1 hari sebelumnya",
+        "3 hari sebelumnya",
+        "7 hari sebelumnya",
+        "14 hari sebelumnya"
+      ],
+      "kunci": "C",
+      "pembahasan": "Kalimat di bawah tabel secara tersurat menyatakan paling lambat 7 hari sebelum kunjungan."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Menentukan hari tutup layanan museum berdasarkan Teks 3.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Daftar Harga Tiket Museum Geologi (Ilustrasi Edukasi)</div><table><tr><th>Kategori Pengunjung</th><th>Harga Tiket</th><th>Catatan</th></tr><tr><td>Pelajar / Mahasiswa</td><td>Rp2.000</td><td>Menunjukkan kartu pelajar</td></tr><tr><td>Umum (Domestik)</td><td>Rp3.000</td><td>Termasuk akses 4 ruang pamer</td></tr><tr><td>Wisatawan Mancanegara</td><td>Rp10.000</td><td>Panduan dwibahasa tersedia</td></tr><tr><td>Hari Jumat</td><td>Tutup</td><td>Perawatan koleksi & sterilisasi</td></tr></table><p>Pemesanan rombongan sekolah minimal 30 siswa dapat diajukan melalui surat resmi paling lambat 7 hari sebelum kunjungan.</p>",
+      "pertanyaan": "Kunjungan studi lapangan sekolah **tidak dapat** dijadwalkan pada hari ....",
+      "opsi": [
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat"
+      ],
+      "kunci": "D",
+      "pembahasan": "Tabel menunjukkan hari Jumat tutup untuk perawatan koleksi dan sterilisasi."
+    },
+    {
+      "no": 14,
+      "tipe": "PGK_MCMA",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Memilih pernyataan yang sesuai isi tabel Teks 3.",
+      "indikator_rapor": "A.1.5",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Daftar Harga Tiket Museum Geologi (Ilustrasi Edukasi)</div><table><tr><th>Kategori Pengunjung</th><th>Harga Tiket</th><th>Catatan</th></tr><tr><td>Pelajar / Mahasiswa</td><td>Rp2.000</td><td>Menunjukkan kartu pelajar</td></tr><tr><td>Umum (Domestik)</td><td>Rp3.000</td><td>Termasuk akses 4 ruang pamer</td></tr><tr><td>Wisatawan Mancanegara</td><td>Rp10.000</td><td>Panduan dwibahasa tersedia</td></tr><tr><td>Hari Jumat</td><td>Tutup</td><td>Perawatan koleksi & sterilisasi</td></tr></table><p>Pemesanan rombongan sekolah minimal 30 siswa dapat diajukan melalui surat resmi paling lambat 7 hari sebelum kunjungan.</p>",
+      "pertanyaan": "Pilih pernyataan yang **sesuai** dengan Teks 3! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Pelajar harus menunjukkan kartu pelajar untuk memperoleh tarif Rp2.000",
+        "Tiket umum domestik sudah mencakup akses 4 ruang pamer",
+        "Wisatawan mancanegara dikenakan tarif Rp3.000 per orang",
+        "Panduan dwibahasa tersedia untuk wisatawan mancanegara"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Tarif wisatawan mancanegara adalah Rp10.000, bukan Rp3.000 (opsi C salah). Opsi A, B, dan D tepat."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Lintas Teks",
+      "indikator_soal": "Menyimpulkan kesamaan gagasan antara Teks 1 dan Teks 2.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Persamaan semangat utama antara Teks 1 (<em>Urban Farming</em>) dan Teks 2 (Bus Listrik Kota) adalah ....",
+      "opsi": [
+        "Mengurangi ruang terbuka hijau di perkotaan",
+        "Menawarkan inovasi ramah lingkungan untuk mengatasi persoalan kota modern",
+        "Mengajak masyarakat menghentikan seluruh kegiatan ekonomi",
+        "Melarang penggunaan teknologi dalam kehidupan sehari-hari"
+      ],
+      "kunci": "B",
+      "pembahasan": "Baik urban farming maupun bus listrik adalah solusi ramah lingkungan di perkotaan (pangan hijau di lahan sempit & transportasi tanpa emisi)."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Kebahasaan",
+      "indikator_soal": "Menentukan kalimat efektif dan baku.",
+      "indikator_rapor": "A.1.5",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Manakah kalimat berikut yang termasuk **kalimat efektif**?",
+      "opsi": [
+        "Bagi semua para siswa diharapkan hadir tepat waktu di aula.",
+        "Seluruh siswa diharapkan hadir tepat waktu di aula.",
+        "Para siswa-siswa sekalian agar supaya segera masuk ke kelas.",
+        "Karena disebabkan hujan deras maka jadwal lomba diundur."
+      ],
+      "kunci": "B",
+      "pembahasan": "Opsi B ringkas, jelas, dan tanpa pleonasme (mengulang makna seperti 'semua para', 'para siswa-siswa', 'karena disebabkan')."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Kebahasaan",
+      "indikator_soal": "Membedakan opini dan fakta.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Kalimat berikut yang merupakan **opini** adalah ....",
+      "opsi": [
+        "Waktu pengisian daya baterai bus listrik sekitar 45 hingga 90 menit.",
+        "Museum Geologi tutup setiap hari Jumat untuk perawatan koleksi.",
+        "Sayuran hidroponik buatan ibu-ibu PKK adalah sayur paling lezat di dunia.",
+        "Masa panen tanaman pakcoy berkisar antara 30 hingga 45 hari."
+      ],
+      "kunci": "C",
+      "pembahasan": "Frasa 'paling lezat di dunia' bersifat subjektif (pendapat pribadi/opini), berbeda dari data terukur pada opsi lain."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Kebahasaan",
+      "indikator_soal": "Menentukan konjungsi yang tepat untuk menyatakan hubungan sebab-akibat.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "<em>Baterai bus listrik memerlukan waktu pengisian daya; ..., operator mengatur jadwal keberangkatan secara bergantian.</em> Konjungsi yang tepat untuk melengkapi kalimat tersebut adalah ....",
+      "opsi": [
+        "Walaupun begitu",
+        "Oleh karena itu",
+        "Sebaliknya",
+        "Sedangkan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Hubungan sebab-akibat antar kalimat tepat dihubungkan dengan konjungsi 'Oleh karena itu'."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Latar",
+      "indikator_soal": "Menemukan latar tempat yang sering dikunjungi Nisa pada Teks 4.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Catatan Biru di Bangku Belakang</div><p>Setiap jam istirahat kedua, Nisa selalu duduk di bangku belakang perpustakaan sambil membuka buku catatan bersampul biru. Di dalamnya tidak hanya tertulis rumus matematika, melainkan juga sketsa kecil dan kata-kata penyemangat yang ia kumpulkan dari guru maupun teman-temannya. Awalnya, Dito mengira Nisa menyembunyikan rahasia besar sehingga jarang bermain ke lapangan.</p><p>Suatu sore menjelang ujian sekolah, Dito panik karena buku catatannya tertinggal di rumah. Tanpa diminta, Nisa menyerahkan buku bersampul birunya dengan senyum tenang. 'Belajar itu seperti menyalakan lentera, Dit. Saat apimu dibagi ke orang lain, terangmu tidak ikut berkurang,' katanya pelan. Sore itu, Dito mengerti mengapa Nisa selalu tampak tenang di tengah kesibukan kelas sembilan.</p>",
+      "pertanyaan": "Di mana Nisa selalu duduk sambil membuka buku catatan bersampul biru pada jam istirahat kedua?",
+      "opsi": [
+        "Di lapangan basket",
+        "Di bangku belakang perpustakaan",
+        "Di teras kantin sekolah",
+        "Di ruang laboratorium komputer"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kalimat pertama Teks 4 menyebutkan 'di bangku belakang perpustakaan'."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Penokohan",
+      "indikator_soal": "Menyimpulkan watak tokoh Nisa berdasarkan tindakannya pada Teks 4.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Catatan Biru di Bangku Belakang</div><p>Setiap jam istirahat kedua, Nisa selalu duduk di bangku belakang perpustakaan sambil membuka buku catatan bersampul biru. Di dalamnya tidak hanya tertulis rumus matematika, melainkan juga sketsa kecil dan kata-kata penyemangat yang ia kumpulkan dari guru maupun teman-temannya. Awalnya, Dito mengira Nisa menyembunyikan rahasia besar sehingga jarang bermain ke lapangan.</p><p>Suatu sore menjelang ujian sekolah, Dito panik karena buku catatannya tertinggal di rumah. Tanpa diminta, Nisa menyerahkan buku bersampul birunya dengan senyum tenang. 'Belajar itu seperti menyalakan lentera, Dit. Saat apimu dibagi ke orang lain, terangmu tidak ikut berkurang,' katanya pelan. Sore itu, Dito mengerti mengapa Nisa selalu tampak tenang di tengah kesibukan kelas sembilan.</p>",
+      "pertanyaan": "Watak tokoh Nisa yang tergambar dalam kutipan cerpen tersebut adalah ....",
+      "opsi": [
+        "Pelit dan tidak mau meminjamkan catatan",
+        "Dermawan, tenang, dan peduli terhadap teman",
+        "Ceroboh dan sering kehilangan buku",
+        "Pendendam kepada teman yang salah sangka"
+      ],
+      "kunci": "B",
+      "pembahasan": "Nisa tanpa diminta menyerahkan buku catatannya dengan tenang untuk membantu Dito yang panik."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Majas",
+      "indikator_soal": "Mengidentifikasi majas pada analogi 'belajar seperti menyalakan lentera'.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Catatan Biru di Bangku Belakang</div><p>Setiap jam istirahat kedua, Nisa selalu duduk di bangku belakang perpustakaan sambil membuka buku catatan bersampul biru. Di dalamnya tidak hanya tertulis rumus matematika, melainkan juga sketsa kecil dan kata-kata penyemangat yang ia kumpulkan dari guru maupun teman-temannya. Awalnya, Dito mengira Nisa menyembunyikan rahasia besar sehingga jarang bermain ke lapangan.</p><p>Suatu sore menjelang ujian sekolah, Dito panik karena buku catatannya tertinggal di rumah. Tanpa diminta, Nisa menyerahkan buku bersampul birunya dengan senyum tenang. 'Belajar itu seperti menyalakan lentera, Dit. Saat apimu dibagi ke orang lain, terangmu tidak ikut berkurang,' katanya pelan. Sore itu, Dito mengerti mengapa Nisa selalu tampak tenang di tengah kesibukan kelas sembilan.</p>",
+      "pertanyaan": "Kalimat <em>'Belajar itu seperti menyalakan lentera, Dit'</em> menggunakan majas ....",
+      "opsi": [
+        "Simile (perumpamaan)",
+        "Ironi",
+        "Hiperbola",
+        "Litotes"
+      ],
+      "kunci": "A",
+      "pembahasan": "Penggunaan kata pembanding 'seperti' untuk membandingkan dua hal berbeda merupakan ciri majas simile."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Amanat",
+      "indikator_soal": "Menafsirkan makna moral dari ucapan Nisa pada Teks 4.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Catatan Biru di Bangku Belakang</div><p>Setiap jam istirahat kedua, Nisa selalu duduk di bangku belakang perpustakaan sambil membuka buku catatan bersampul biru. Di dalamnya tidak hanya tertulis rumus matematika, melainkan juga sketsa kecil dan kata-kata penyemangat yang ia kumpulkan dari guru maupun teman-temannya. Awalnya, Dito mengira Nisa menyembunyikan rahasia besar sehingga jarang bermain ke lapangan.</p><p>Suatu sore menjelang ujian sekolah, Dito panik karena buku catatannya tertinggal di rumah. Tanpa diminta, Nisa menyerahkan buku bersampul birunya dengan senyum tenang. 'Belajar itu seperti menyalakan lentera, Dit. Saat apimu dibagi ke orang lain, terangmu tidak ikut berkurang,' katanya pelan. Sore itu, Dito mengerti mengapa Nisa selalu tampak tenang di tengah kesibukan kelas sembilan.</p>",
+      "pertanyaan": "Pesan moral yang terkandung dalam ucapan <em>'Saat apimu dibagi ke orang lain, terangmu tidak ikut berkurang'</em> adalah ....",
+      "opsi": [
+        "Meminjamkan barang berarti kehilangan hak milik",
+        "Berbagi ilmu kepada teman tidak mengurangi pemahaman kita sendiri",
+        "Lentera hanya boleh dinyalakan pada malam hari",
+        "Belajar sendiri selalu lebih buruk daripada tidak belajar"
+      ],
+      "kunci": "B",
+      "pembahasan": "Membagikan ilmu dan kebaikan justru memberi manfaat bersama tanpa mengurangi ilmu yang sudah kita miliki."
+    },
+    {
+      "no": 23,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Sastra - Evaluasi",
+      "indikator_soal": "Menilai ketepatan pernyataan berdasarkan isi cerpen Teks 4.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Catatan Biru di Bangku Belakang</div><p>Setiap jam istirahat kedua, Nisa selalu duduk di bangku belakang perpustakaan sambil membuka buku catatan bersampul biru. Di dalamnya tidak hanya tertulis rumus matematika, melainkan juga sketsa kecil dan kata-kata penyemangat yang ia kumpulkan dari guru maupun teman-temannya. Awalnya, Dito mengira Nisa menyembunyikan rahasia besar sehingga jarang bermain ke lapangan.</p><p>Suatu sore menjelang ujian sekolah, Dito panik karena buku catatannya tertinggal di rumah. Tanpa diminta, Nisa menyerahkan buku bersampul birunya dengan senyum tenang. 'Belajar itu seperti menyalakan lentera, Dit. Saat apimu dibagi ke orang lain, terangmu tidak ikut berkurang,' katanya pelan. Sore itu, Dito mengerti mengapa Nisa selalu tampak tenang di tengah kesibukan kelas sembilan.</p>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan cerpen <em>Catatan Biru di Bangku Belakang</em>.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Buku catatan biru Nisa hanya berisi rumus matematika tanpa tambahan lain.",
+        "Dito panik karena buku catatannya tertinggal di rumah menjelang ujian sekolah.",
+        "Sikap Nisa membantu mengubah prasangka awal Dito terhadap dirinya."
+      ],
+      "kunci": [
+        1,
+        0,
+        0
+      ],
+      "pembahasan": "Selain rumus, ada sketsa dan kata penyemangat (Salah). Dito panik karena bukunya tertinggal (Benar). Akhir cerita Dito mengerti sifat Nisa (Benar)."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Sudut Pandang",
+      "indikator_soal": "Menentukan sudut pandang penceritaan pada Teks 4.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Catatan Biru di Bangku Belakang</div><p>Setiap jam istirahat kedua, Nisa selalu duduk di bangku belakang perpustakaan sambil membuka buku catatan bersampul biru. Di dalamnya tidak hanya tertulis rumus matematika, melainkan juga sketsa kecil dan kata-kata penyemangat yang ia kumpulkan dari guru maupun teman-temannya. Awalnya, Dito mengira Nisa menyembunyikan rahasia besar sehingga jarang bermain ke lapangan.</p><p>Suatu sore menjelang ujian sekolah, Dito panik karena buku catatannya tertinggal di rumah. Tanpa diminta, Nisa menyerahkan buku bersampul birunya dengan senyum tenang. 'Belajar itu seperti menyalakan lentera, Dit. Saat apimu dibagi ke orang lain, terangmu tidak ikut berkurang,' katanya pelan. Sore itu, Dito mengerti mengapa Nisa selalu tampak tenang di tengah kesibukan kelas sembilan.</p>",
+      "pertanyaan": "Sudut pandang yang digunakan pengarang dalam kutipan cerpen Teks 4 adalah ....",
+      "opsi": [
+        "Orang pertama pelaku utama ('aku')",
+        "Orang pertama pengamat",
+        "Orang ketiga serba tahu (menyebut nama tokoh Nisa, Dito, dan 'ia')",
+        "Orang kedua perintah ('kamu')"
+      ],
+      "kunci": "C",
+      "pembahasan": "Pengarang menyebut nama tokoh secara langsung dan mengetahui isi pikiran/perasaan tokoh (Dito mengira, Nisa tenang)."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Citraan)",
+      "indikator_soal": "Mengidentifikasi jenis citraan penciuman pada bait pertama puisi Teks 5.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Hujan di Atas Genting</div><p><em>Rintik menari di atas genting merah,<br>menyanyikan lagu yang menenangkan resah.<br>Aroma tanah basah mengetuk jendela,<br>mengajak ingatan pulang ke masa lalu.<br><br>Secangkir teh hangat mengepul di meja,<br>menemani pena yang mulai lelah bekerja.<br>Esok mentari pasti kembali bersinar,<br>membawa harapan baru yang lebih besar.</em></p>",
+      "pertanyaan": "Larik <em>'Aroma tanah basah mengetuk jendela'</em> pada puisi Teks 5 mengandung citraan ....",
+      "opsi": [
+        "Penglihatan (visual)",
+        "Pendengaran (auditori)",
+        "Penciuman (olfaktori)",
+        "Perabaan (taktil)"
+      ],
+      "kunci": "C",
+      "pembahasan": "Kata 'aroma tanah basah' berhubungan langsung dengan indra penciuman (olfaktori)."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Majas)",
+      "indikator_soal": "Mengidentifikasi majas personifikasi dalam puisi Teks 5.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Hujan di Atas Genting</div><p><em>Rintik menari di atas genting merah,<br>menyanyikan lagu yang menenangkan resah.<br>Aroma tanah basah mengetuk jendela,<br>mengajak ingatan pulang ke masa lalu.<br><br>Secangkir teh hangat mengepul di meja,<br>menemani pena yang mulai lelah bekerja.<br>Esok mentari pasti kembali bersinar,<br>membawa harapan baru yang lebih besar.</em></p>",
+      "pertanyaan": "Berikut ini merupakan contoh larik bermajas **personifikasi** dalam puisi <em>Hujan di Atas Genting</em> adalah ....",
+      "opsi": [
+        "<em>Secangkir teh hangat mengepul di meja</em>",
+        "<em>Rintik menari di atas genting merah</em>",
+        "<em>Esok mentari pasti kembali bersinar</em>",
+        "<em>Hujan di Atas Genting</em>"
+      ],
+      "kunci": "B",
+      "pembahasan": "Memberikan tindakan manusia (menari) kepada benda mati (rintik hujan) adalah majas personifikasi."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Suasana)",
+      "indikator_soal": "Menyimpulkan suasana dan optimisme pada bait kedua puisi Teks 5.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Hujan di Atas Genting</div><p><em>Rintik menari di atas genting merah,<br>menyanyikan lagu yang menenangkan resah.<br>Aroma tanah basah mengetuk jendela,<br>mengajak ingatan pulang ke masa lalu.<br><br>Secangkir teh hangat mengepul di meja,<br>menemani pena yang mulai lelah bekerja.<br>Esok mentari pasti kembali bersinar,<br>membawa harapan baru yang lebih besar.</em></p>",
+      "pertanyaan": "Dua larik terakhir puisi Teks 5 (<em>'Esok mentari pasti kembali bersinar / membawa harapan baru yang lebih besar'</em>) menggambarkan sikap ....",
+      "opsi": [
+        "Putus asa",
+        "Optimistis dan penuh harapan",
+        "Marah dan kecewa",
+        "Ragu-ragu"
+      ],
+      "kunci": "B",
+      "pembahasan": "Metafora mentari yang kembali bersinar melambangkan keyakinan dan harapan baru esok hari."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Rima)",
+      "indikator_soal": "Mengidentifikasi pola bunyi akhir (rima) bait pertama puisi Teks 5.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Hujan di Atas Genting</div><p><em>Rintik menari di atas genting merah,<br>menyanyikan lagu yang menenangkan resah.<br>Aroma tanah basah mengetuk jendela,<br>mengajak ingatan pulang ke masa lalu.<br><br>Secangkir teh hangat mengepul di meja,<br>menemani pena yang mulai lelah bekerja.<br>Esok mentari pasti kembali bersinar,<br>membawa harapan baru yang lebih besar.</em></p>",
+      "pertanyaan": "Pola bunyi akhir (rima) pada bait pertama puisi <em>Hujan di Atas Genting</em> (merah – resah – jendela – lalu) adalah ....",
+      "opsi": [
+        "a–a–b–c",
+        "a–b–a–b",
+        "a–a–a–a",
+        "a–b–b–a"
+      ],
+      "kunci": "A",
+      "pembahasan": "Dua larik pertama berakhir bunyi -ah (a–a), larik ketiga -la (b), larik keempat -lu (c) → pola a–a–b–c."
+    },
+    {
+      "no": 29,
+      "tipe": "PGK_MCMA",
+      "elemen": "Teks Sastra - Puisi (Apresiasi)",
+      "indikator_soal": "Memilih pernyataan yang tepat mengenai isi dan unsur puisi Teks 5.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Hujan di Atas Genting</div><p><em>Rintik menari di atas genting merah,<br>menyanyikan lagu yang menenangkan resah.<br>Aroma tanah basah mengetuk jendela,<br>mengajak ingatan pulang ke masa lalu.<br><br>Secangkir teh hangat mengepul di meja,<br>menemani pena yang mulai lelah bekerja.<br>Esok mentari pasti kembali bersinar,<br>membawa harapan baru yang lebih besar.</em></p>",
+      "pertanyaan": "Pilih pernyataan yang **sesuai** dengan puisi <em>Hujan di Atas Genting</em>! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Larik 'menemani pena yang mulai lelah bekerja' menggambarkan kelelahan saat menulis/belajar",
+        "Suasana awal puisi terasa tenang dan menenteramkan",
+        "Puisi tersebut terdiri atas dua bait yang masing-masing berisi empat larik",
+        "Larik pertama bait kedua menggunakan citraan rasa asin"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Opsi A, B, dan C sesuai isi dan struktur puisi. Secangkir teh hangat mengepul adalah citraan visual/suhu, bukan rasa asin (Salah)."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Sastra - Perbandingan",
+      "indikator_soal": "Membandingkan nilai positif pada Teks 4 dan Teks 5.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan perbandingan Teks 4 dan Teks 5.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Teks 4 menekankan nilai ketulusan berbagi ilmu antarteman.",
+        "Teks 5 diakhiri dengan pesan optimisme menghadapi hari esok.",
+        "Keduanya memuat konflik pertengkaran fisik antartokoh."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Ketulusan Nisa berbagi ilmu (Benar). Optimisme mentari bersinar (Benar). Tidak ada pertengkaran fisik di kedua teks (Salah)."
+    }
+  ]
+}
