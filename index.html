@@ -71,7 +71,10 @@
         <strong id="sbName">Halo, Siswa</strong>
         <div class="meta" id="sbMeta">NISN: - · Kelas: - · Program: -</div>
       </div>
-      <button type="button" id="btnStudentLogout" class="btn btn-ghost btn-sm">Ganti Siswa / Keluar</button>
+      <div class="btn-row">
+        <button type="button" id="btnOpenMyAwards" class="btn btn-gold btn-sm">🏆 Cek &amp; Unduh Piagam Saya</button>
+        <button type="button" id="btnStudentLogout" class="btn btn-ghost btn-sm">Ganti Siswa / Keluar</button>
+      </div>
     </section>
 
     <section class="section" id="secTka">
@@ -504,6 +507,37 @@
       <div id="pvStatus" class="pv-status"></div>
       <div id="pvBodyWrap" class="pv-body-wrap">
         <div id="pvBody" class="pv-body"></div>
+      </div>
+    </div>
+  </div>
+
+  
+  <!-- MODAL DAFTAR PIAGAM SISWA -->
+  <div id="modalAwards" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="awTitle">
+    <div class="modal-card aw-modal-card">
+      <div class="pv-header">
+        <div>
+          <h3 id="awTitle">🏆 Piagam Penghargaan Saya</h3>
+          <p id="awSubtitle" class="pv-sub"></p>
+        </div>
+        <button type="button" id="btnCloseAwards" class="btn btn-ghost btn-sm">✕ Tutup</button>
+      </div>
+      <div id="awBody" class="aw-body"></div>
+    </div>
+  </div>
+
+  <!-- MODAL CETAK / UNDUH PIAGAM A4 LANDSCAPE -->
+  <div id="modalCertPrint" class="modal-backdrop hidden cert-backdrop" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+    <div class="cert-modal-wrap">
+      <div class="cert-toolbar no-print">
+        <strong id="certModalTitle" style="color:#0f2957">Pratinjau Piagam Penghargaan (A4 Landscape)</strong>
+        <div class="btn-row">
+          <button type="button" id="btnPrintCert" class="btn btn-gold btn-sm">🖨️ Cetak / Simpan PDF</button>
+          <button type="button" id="btnCloseCert" class="btn btn-ghost btn-sm">✕ Tutup</button>
+        </div>
+      </div>
+      <div class="cert-scroll">
+        <div id="certMount" class="cert-frame"></div>
       </div>
     </div>
   </div>

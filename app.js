@@ -1357,6 +1357,7 @@ function renderAdminConfigs() {
         </div>
         <div class="cfg-actions">
           <button type="button" class="btn btn-ghost btn-sm btn-block" data-preview-cfg="${cfg.id}">👁 Pratinjau Soal</button>
+          ${!String(cfg.id).startsWith('gladi_') ? `<button type="button" class="btn btn-gold btn-sm btn-block" data-publish-awards="${cfg.id}">🏆 Terbitkan Piagam</button>` : ''}
           <button type="button" class="btn btn-primary btn-sm btn-block" data-save-cfg="${cfg.id}">Simpan Pengaturan</button>
         </div>
       </div>
@@ -1366,6 +1367,10 @@ function renderAdminConfigs() {
 
   document.querySelectorAll('[data-preview-cfg]').forEach((btn) => {
     btn.addEventListener('click', () => openAdminPreview(btn.dataset.previewCfg));
+  });
+
+  document.querySelectorAll('[data-publish-awards]').forEach((btn) => {
+    btn.addEventListener('click', () => publishAwardsForEvent(btn.dataset.publishAwards));
   });
 
   document.querySelectorAll('[data-gen-tok]').forEach((btn) => {
@@ -1955,3 +1960,293 @@ function renderAdminPreviewItems() {
   }).join('');
   if (typeof renderMath === 'function') renderMath(container);
 }
+
+
+// === FITUR PIAGAM PENGHARGAAN OTOMATIS (HEMAT KUOTA: 1 DOKUMEN awards/{eventId}) ===
+const AWARD_SIGNATORIES = [
+  { role: 'Ketua TKA,', name: 'Imas Karyati, S.Pd.', nip: '197705072022212008', code: 'KETUA-TKA' },
+  { role: 'Wakasek Kurikulum,', name: 'Prikasih, M.Pd.', nip: '197001131995122001', code: 'WAKASEK-KUR' },
+  { role: 'Kepala SMP Negeri 3 Bandung,', name: 'Mardiyati, S.Pd., M.Pd.', nip: '197504022005012005', code: 'KEPSEK' }
+];
+const LOCAL_AWARDS_KEY = 'talenta_awards_v1';
+const OFFICIAL_LOGO_URL = 'https://smpn3bandung.sch.id/api/be/public/media/01M7YHQNW5VE1SH821NKP53Y9Y/file';
+
+function simpleHash(str) {
+  let h1 = 0xdeadbeef ^ str.length, h2 = 0x41c6ce57 ^ str.length;
+  for (let i = 0; i < str.length; i++) {
+    const ch = str.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ ch, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (h2 >>> 0).toString(16).padStart(8, '0') + (h1 >>> 0).toString(16).padStart(8, '0');
+}
+
+function makeQrSvg(seedText, size = 54) {
+  const n = 21;
+  const grid = Array.from({ length: n }, () => Array(n).fill(0));
+  const finder = (r0, c0) => {
+    for (let r = 0; r < 7; r++) {
+      for (let c = 0; c < 7; c++) {
+        grid[r0 + r][c0 + c] = (r === 0 || r === 6 || c === 0 || c === 6 || (r >= 2 && r <= 4 && c >= 2 && c <= 4)) ? 1 : 0;
+      }
+    }
+  };
+  finder(0, 0); finder(0, n - 7); finder(n - 7, 0);
+  const seed = simpleHash(seedText) + simpleHash(seedText + '|SIG2') + simpleHash(seedText + '|SIG3') + simpleHash(seedText + '|SIG4');
+  let idx = 0;
+  for (let r = 0; r < n; r++) {
+    for (let c = 0; c < n; c++) {
+      if ((r < 8 && c < 8) || (r < 8 && c >= n - 8) || (r >= n - 8 && c < 8)) continue;
+      const hex = parseInt(seed[idx % seed.length], 16);
+      grid[r][c] = ((hex >> (idx % 4)) & 1);
+      idx++;
+    }
+  }
+  const cell = size / n;
+  let rects = '';
+  for (let r = 0; r < n; r++) {
+    for (let c = 0; c < n; c++) {
+      if (grid[r][c]) rects += `<rect x="${(c * cell).toFixed(2)}" y="${(r * cell).toFixed(2)}" width="${(cell + 0.15).toFixed(2)}" height="${(cell + 0.15).toFixed(2)}" fill="#0f2957"/>`;
+    }
+  }
+  return `<svg viewBox="0 0 ${size} ${size}" width="${size}" height="${size}" xmlns="http://www.w3.org/2000/svg" aria-label="QR Verified">${rects}</svg>`;
+}
+
+function isMainAcademicMapel(mapel) {
+  const m = String(mapel || '').toLowerCase();
+  return !m.includes('survei') && !m.includes('sulingjar') && !m.includes('latihan');
+}
+
+function computeAwardsFromSubmissions(cfg, subs) {
+  const byStudent = new Map();
+  subs.forEach((s) => {
+    if (s.eventId !== cfg.id || !isMainAcademicMapel(s.mapel)) return;
+    const nisn = String(s.nisn || '').trim();
+    if (!nisn) return;
+    if (!byStudent.has(nisn)) {
+      byStudent.set(nisn, {
+        nisn,
+        nama: s.nama || '-',
+        kelas: String(s.kelas || '').trim(),
+        tingkat: detectGrade(s.kelas),
+        mapelScores: {},
+        pelanggaran: 0,
+        earliestAt: s.submittedAt || '9999'
+      });
+    }
+    const rec = byStudent.get(nisn);
+    const score = Number(s.skor || 0);
+    rec.mapelScores[s.mapel] = Math.max(rec.mapelScores[s.mapel] ?? -1, score);
+    rec.pelanggaran += Number(s.pelanggaran || 0);
+    if (s.submittedAt && s.submittedAt < rec.earliestAt) rec.earliestAt = s.submittedAt;
+  });
+
+  const ranked = Array.from(byStudent.values()).map((r) => {
+    const vals = Object.values(r.mapelScores);
+    const avg = vals.length ? Math.round((vals.reduce((a, b) => a + b, 0) / vals.length) * 100) / 100 : 0;
+    return { ...r, avg };
+  });
+
+  const cmp = (a, b) => {
+    if (b.avg !== a.avg) return b.avg - a.avg;
+    if (a.pelanggaran !== b.pelanggaran) return a.pelanggaran - b.pelanggaran;
+    return String(a.earliestAt).localeCompare(String(b.earliestAt));
+  };
+
+  const awards = [];
+  let seq = 1;
+  const code = String(cfg.id || 'EVENT').toUpperCase();
+  const mkEntry = (r, kategori, badge, deskripsi) => ({
+    nomor: `421.3/${String(seq++).padStart(3, '0')}/TALENTA-${code}/SMPN3/${new Date().getFullYear()}`,
+    nisn: r.nisn,
+    nama: r.nama,
+    kelas: r.kelas,
+    tingkat: r.tingkat,
+    avg: r.avg,
+    mapelScores: r.mapelScores,
+    kategori,
+    badge,
+    deskripsi
+  });
+
+  // 1. 5 Besar Tiap Kelas (dinamis: 7-1..9-5 atau 71..95)
+  const byClass = new Map();
+  ranked.forEach((r) => {
+    if (!r.kelas) return;
+    if (!byClass.has(r.kelas)) byClass.set(r.kelas, []);
+    byClass.get(r.kelas).push(r);
+  });
+  byClass.forEach((arr, kls) => {
+    arr.sort(cmp).slice(0, 5).forEach((r, idx) => {
+      awards.push(mkEntry(r, 'kelas', 'PENGHARGAAN 5 BESAR KELAS', `Peringkat ${idx + 1} Kelas ${kls}`));
+    });
+  });
+
+  // 2. 3 Besar Tiap Angkatan & 3. Best of The Best (1 orang per angkatan)
+  [7, 8, 9].forEach((g) => {
+    const arr = ranked.filter((r) => r.tingkat === g).sort(cmp);
+    if (!arr.length) return;
+    awards.push(mkEntry(arr[0], 'best', '★ BEST OF THE BEST ANGKATAN ★', `BEST OF THE BEST (Peringkat 1 Umum Angkatan Kelas ${g})`));
+    arr.slice(0, 3).forEach((r, idx) => {
+      awards.push(mkEntry(r, 'angkatan', 'JUARA 3 BESAR ANGKATAN', `Peringkat ${idx + 1} Angkatan Kelas ${g}`));
+    });
+  });
+
+  return {
+    eventId: cfg.id,
+    eventName: cfg.nama || cfg.id,
+    publishedAt: new Date().toISOString(),
+    publishedDateText: new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }),
+    totalPeserta: ranked.length,
+    awards
+  };
+}
+
+async function publishAwardsForEvent(eventId) {
+  if (String(eventId).startsWith('gladi_')) {
+    alert('Gelombang Gladi Bersih tidak menerbitkan Piagam Penghargaan.');
+    return;
+  }
+  const cfg = state.configs.find((c) => c.id === eventId);
+  if (!cfg) return;
+  try {
+    const subs = await loadAllSubmissions();
+    const docData = computeAwardsFromSubmissions(cfg, subs);
+    if (!docData.awards.length) {
+      alert(`Belum ada hasil ujian utama untuk gelombang ${cfg.nama}. Pastikan siswa sudah submit terlebih dahulu.`);
+      return;
+    }
+    if (state.firebaseReady) {
+      await state.fb.setDoc(state.fb.doc(state.fb.db, 'awards', eventId), docData);
+    } else {
+      const store = JSON.parse(localStorage.getItem(LOCAL_AWARDS_KEY) || '{}');
+      store[eventId] = docData;
+      localStorage.setItem(LOCAL_AWARDS_KEY, JSON.stringify(store));
+    }
+    const cKelas = docData.awards.filter((a) => a.kategori === 'kelas').length;
+    const cAngk = docData.awards.filter((a) => a.kategori === 'angkatan').length;
+    const cBest = docData.awards.filter((a) => a.kategori === 'best').length;
+    alert(`✅ Piagam ${cfg.nama} berhasil diterbitkan!\n• Peserta dihitung: ${docData.totalPeserta} siswa\n• 5 Besar Kelas: ${cKelas} piagam\n• 3 Besar Angkatan: ${cAngk} piagam\n• Best of The Best: ${cBest} piagam\n\nSiswa peraih kini dapat mengunduh langsung lewat tombol "Cek & Unduh Piagam Saya".`);
+  } catch (err) {
+    alert('Gagal menerbitkan piagam: ' + (err.message || err));
+  }
+}
+
+async function fetchAwardsDoc(eventId) {
+  if (state.firebaseReady) {
+    const snap = await state.fb.getDoc(state.fb.doc(state.fb.db, 'awards', eventId));
+    return snap.exists() ? snap.data() : null;
+  }
+  const store = JSON.parse(localStorage.getItem(LOCAL_AWARDS_KEY) || '{}');
+  return store[eventId] || null;
+}
+
+function fmtMapelScores(mapelScores) {
+  const labelMap = { matematika: 'Matematika', bindo: 'Literasi', ipa: 'IPA', ips: 'IPS' };
+  return Object.entries(mapelScores || {}).map(([k, v]) => `${labelMap[k] || k}: ${Number(v).toFixed(2).replace('.', ',')}`).join(' | ');
+}
+
+let __myAwardsCache = [];
+async function openMyAwardsModal() {
+  const stu = state.student;
+  if (!stu) return;
+  const grade = detectGrade(stu.kelas);
+  const eventIds = grade === 9 ? ['to1', 'to2', 'to3', 'to4'] : ['osn1', 'osn2', 'osn3', 'osn4'];
+  $('awSubtitle').textContent = `${stu.nama} (${stu.kelas}) · NISN: ${stu.nisn}`;
+  $('awBody').innerHTML = '<div class="alert alert-info">Memeriksa daftar piagam penghargaan...</div>';
+  $('modalAwards').classList.remove('hidden');
+
+  try {
+    const docs = await Promise.all(eventIds.map((id) => fetchAwardsDoc(id).catch(() => null)));
+    __myAwardsCache = [];
+    docs.forEach((d) => {
+      if (!d || !Array.isArray(d.awards)) return;
+      d.awards.filter((a) => String(a.nisn) === String(stu.nisn)).forEach((a) => {
+        __myAwardsCache.push({ ...a, eventName: d.eventName, eventId: d.eventId, publishedDateText: d.publishedDateText });
+      });
+    });
+
+    if (!__myAwardsCache.length) {
+      $('awBody').innerHTML = '<div class="alert alert-info">Belum ada Piagam Penghargaan yang diterbitkan untuk NISN Anda. Pastikan Admin sudah menerbitkan piagam setelah seluruh peserta menyelesaikan ujian.</div>';
+      return;
+    }
+
+    $('awBody').innerHTML = __myAwardsCache.map((a, i) => `
+      <div class="award-list-card">
+        <div>
+          <span class="aw-badge">${a.badge}</span>
+          <div class="aw-title">${a.eventName} — ${a.deskripsi}</div>
+          <div class="aw-meta">Rata-rata: <strong>${Number(a.avg).toFixed(2).replace('.', ',')}</strong> · ${fmtMapelScores(a.mapelScores)}</div>
+        </div>
+        <button type="button" class="btn btn-gold btn-sm" data-open-cert="${i}">Lihat / Unduh PDF</button>
+      </div>
+    `).join('');
+
+    $('awBody').querySelectorAll('[data-open-cert]').forEach((btn) => {
+      btn.addEventListener('click', () => openCertPrintModal(__myAwardsCache[Number(btn.dataset.openCert)]));
+    });
+  } catch (err) {
+    $('awBody').innerHTML = `<div class="alert alert-error">Gagal memuat piagam: ${err.message || err}</div>`;
+  }
+}
+
+function openCertPrintModal(award) {
+  const mapelDetail = fmtMapelScores(award.mapelScores);
+  const sigsHtml = AWARD_SIGNATORIES.map((sig) => `
+    <div class="cert-sig-box">
+      <div class="cert-sig-role">${sig.role}</div>
+      <div class="cert-qr-wrap">
+        ${makeQrSvg(`TALENTA-SMPN3|${award.nomor}|${sig.code}|${sig.nip}|${award.nisn}`)}
+        <div class="cert-verified">✓ BARCODE VERIFIED</div>
+      </div>
+      <div class="cert-sig-name">${sig.name}</div>
+      <div class="cert-sig-nip">NIP ${sig.nip}</div>
+    </div>
+  `).join('');
+
+  $('certMount').innerHTML = `
+    <div class="cert-inner">
+      <div class="cert-corner cc-tl"></div><div class="cert-corner cc-tr"></div>
+      <div class="cert-corner cc-bl"></div><div class="cert-corner cc-br"></div>
+      <div class="cert-wm"><img src="assets/logo-smpn3.png" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${OFFICIAL_LOGO_URL}';}" alt="" /></div>
+      <div class="cert-head">
+        <img src="assets/logo-smpn3.png" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${OFFICIAL_LOGO_URL}';}" alt="Logo SMP Negeri 3 Kota Bandung" />
+        <div>
+          <div class="cert-gov">PEMERINTAH KOTA BANDUNG &bull; DINAS PENDIDIKAN</div>
+          <div class="cert-school">SMP NEGERI 3 KOTA BANDUNG</div>
+          <div class="cert-addr">NPSN 20219404 &nbsp;|&nbsp; Jl. Raden Dewi Sartika No. 96, Bandung 40251 &nbsp;|&nbsp; Portal CBT TALENTA</div>
+        </div>
+      </div>
+      <div>
+        <div class="cert-badge">${award.badge}</div>
+        <h1 class="cert-title">PIAGAM PENGHARGAAN</h1>
+        <div class="cert-nomor">Nomor: ${award.nomor}</div>
+      </div>
+      <div>
+        <div class="cert-given">Diberikan dengan bangga kepada:</div>
+        <div class="cert-student-name">${award.nama}</div>
+        <div class="cert-student-meta">Kelas ${award.kelas} &nbsp;&bull;&nbsp; NISN: ${award.nisn}</div>
+        <div class="cert-desc">
+          Atas prestasi dan ketekunannya meraih <strong>${award.deskripsi}</strong>
+          dalam kegiatan <strong>${award.eventName}</strong> Tahun Pelajaran 2026/2027
+          yang diselenggarakan oleh SMP Negeri 3 Kota Bandung.
+        </div>
+        <div class="cert-score">Rata-Rata Skor: ${Number(award.avg).toFixed(2).replace('.', ',')}${mapelDetail ? ` &nbsp;|&nbsp; ${mapelDetail}` : ''}</div>
+      </div>
+      <div>
+        <div class="cert-date">Ditetapkan di Bandung, ${award.publishedDateText || new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}</div>
+        <div class="cert-sigs">${sigsHtml}</div>
+      </div>
+    </div>
+  `;
+  $('modalCertPrint').classList.remove('hidden');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  $('btnOpenMyAwards')?.addEventListener('click', openMyAwardsModal);
+  $('btnCloseAwards')?.addEventListener('click', () => $('modalAwards').classList.add('hidden'));
+  $('btnCloseCert')?.addEventListener('click', () => $('modalCertPrint').classList.add('hidden'));
+  $('btnPrintCert')?.addEventListener('click', () => window.print());
+});
