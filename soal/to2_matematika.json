@@ -1,0 +1,573 @@
+{
+  "id": "to2_matematika",
+  "judul": "TO TKA 2 - Matematika (Numerasi) SMP",
+  "durasi_menit": 60,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Bilangan - Operasi Bilangan Real",
+      "indikator_soal": "Menyelesaikan masalah kontekstual suhu dengan operasi bilangan bulat negatif.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Suhu di dalam ruang penyimpanan ikan awalnya adalah $-6^\\circ\\text{C}$. Ketika pintu ruang dibuka untuk pembersihan, suhu naik $3^\\circ\\text{C}$ setiap 10 menit selama 40 menit. Setelah mesin pendingin dinyalakan kembali, suhu turun $14^\\circ\\text{C}$. Suhu akhir ruang penyimpanan tersebut adalah ....",
+      "opsi": [
+        "$-10^\\circ\\text{C}$",
+        "$-8^\\circ\\text{C}$",
+        "$-6^\\circ\\text{C}$",
+        "$-4^\\circ\\text{C}$"
+      ],
+      "kunci": "B",
+      "pembahasan": "Selama 40 menit ($4 \\times 10$ menit), suhu naik $4 \\times 3 = 12^\\circ\\text{C}$, menjadi $-6 + 12 = 6^\\circ\\text{C}$. Setelah turun $14^\\circ\\text{C}$: $6 - 14 = -8^\\circ\\text{C}$."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "elemen": "Bilangan - Pecahan & Persentase",
+      "indikator_soal": "Menentukan sisa persediaan bahan baku menggunakan operasi pecahan.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Koperasi sekolah memiliki persediaan 40 kg tepung terigu. Sebanyak $\\frac{2}{5}$ bagian digunakan untuk membuat kue acara perpisahan, dan $\\frac{1}{4}$ dari **sisanya** dipakai untuk praktik tata boga. Banyak tepung terigu yang masih tersisa adalah ....",
+      "opsi": [
+        "14 kg",
+        "16 kg",
+        "18 kg",
+        "20 kg"
+      ],
+      "kunci": "C",
+      "pembahasan": "Digunakan tahap 1: $\\frac{2}{5} \\times 40 = 16$ kg, sisa $= 24$ kg. Digunakan tahap 2: $\\frac{1}{4} \\times 24 = 6$ kg. Sisa akhir $= 24 - 6 = 18$ kg."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "elemen": "Bilangan - Aritmetika Sosial",
+      "indikator_soal": "Menghitung harga akhir setelah diskon bertingkat.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Sebuah tas sekolah berharga Rp200.000 mendapat diskon 20%, kemudian ditambah diskon tambahan 10% dari harga setelah diskon pertama. Harga yang harus dibayar siswa adalah ....",
+      "opsi": [
+        "Rp140.000",
+        "Rp144.000",
+        "Rp150.000",
+        "Rp160.000"
+      ],
+      "kunci": "B",
+      "pembahasan": "Setelah diskon 20%: $0{,}8 \\times 200.000 = 160.000$. Setelah diskon tambahan 10%: $0{,}9 \\times 160.000 = \\text{Rp}144.000$."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Bilangan - Faktorisasi Prima (KPK)",
+      "indikator_soal": "Menentukan jadwal kegiatan bersama menggunakan KPK.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Ekstrakurikuler Robotika latihan setiap 4 hari sekali, sedangkan Pramuka setiap 6 hari sekali dan PMR setiap 8 hari sekali. Jika ketiganya berlatih bersama pada tanggal 2 Maret, mereka akan berlatih bersama lagi pada tanggal ....",
+      "opsi": [
+        "24 Maret",
+        "26 Maret",
+        "28 Maret",
+        "30 Maret"
+      ],
+      "kunci": "B",
+      "pembahasan": "KPK(4, 6, 8) = 24 hari. Tanggal berikutnya = $2 + 24 = 26$ Maret."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "elemen": "Bilangan - Rasio & Skala",
+      "indikator_soal": "Menentukan jarak sebenarnya dan perbandingan luas berdasarkan skala denah.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pada denah berskala 1 : 200, sebuah aula sekolah digambar berbentuk persegi panjang berukuran 8 cm × 5 cm. Luas aula sebenarnya adalah ....",
+      "opsi": [
+        "80 m²",
+        "120 m²",
+        "160 m²",
+        "200 m²"
+      ],
+      "kunci": "C",
+      "pembahasan": "Panjang sebenarnya = $8 \\times 200 = 1600$ cm = 16 m. Lebar sebenarnya = $5 \\times 200 = 1000$ cm = 10 m. Luas = $16 \\times 10 = 160\\text{ m}^2$."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "elemen": "Bilangan - Perbandingan Berbalik Nilai",
+      "indikator_soal": "Menyelesaikan soal perbandingan berbalik nilai pada konsumsi logistik.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Persediaan beras di asrama cukup untuk 24 siswa selama 15 hari. Jika ada 6 siswa baru bergabung, maka persediaan beras tersebut akan habis dalam ....",
+      "opsi": [
+        "10 hari",
+        "12 hari",
+        "13 hari",
+        "14 hari"
+      ],
+      "kunci": "B",
+      "pembahasan": "Total siswa = $24 + 6 = 30$. Perbandingan berbalik nilai: $24 \\times 15 = 30 \\times t \\Rightarrow t = 360/30 = 12$ hari."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "elemen": "Bilangan - Notasi Ilmiah",
+      "indikator_soal": "Menyatakan jarak astronomis dalam bentuk baku (notasi ilmiah).",
+      "indikator_rapor": "A.2.1",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Jarak rata-rata Planet Mars ke Matahari sekitar 227.900.000 km. Penulisan jarak tersebut dalam notasi ilmiah yang benar adalah ....",
+      "opsi": [
+        "$2{,}279 \\times 10^7$ km",
+        "$2{,}279 \\times 10^8$ km",
+        "$22{,}79 \\times 10^7$ km",
+        "$0{,}2279 \\times 10^9$ km"
+      ],
+      "kunci": "B",
+      "pembahasan": "Notasi ilmiah berbentuk $a \\times 10^n$ dengan $1 \\le a < 10$. Memindahkan koma 8 digit ke kiri memberi $2{,}279 \\times 10^8$ km."
+    },
+    {
+      "no": 8,
+      "tipe": "PGK_MCMA",
+      "elemen": "Bilangan - Pangkat & Akar",
+      "indikator_soal": "Menilai kebenaran operasi bilangan berpangkat dan akar.",
+      "indikator_rapor": "A.2.1",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pilih pernyataan perhitungan bilangan berpangkat dan akar yang **benar**! (Pilih semua jawaban benar)",
+      "opsi": [
+        "$2^3 \\times 2^4 = 128$",
+        "$\\sqrt{75} = 5\\sqrt{3}$",
+        "$3^0 + 5^0 = 8$",
+        "$\\frac{10^6}{10^2} = 10^4$"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "$2^7 = 128$ (Benar). $\\sqrt{25 \\times 3} = 5\\sqrt{3}$ (Benar). $3^0 + 5^0 = 1 + 1 = 2 \\neq 8$ (Salah). $10^{6-2} = 10^4$ (Benar)."
+    },
+    {
+      "no": 9,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Bilangan - Estimasi & Perbandingan",
+      "indikator_soal": "Membandingkan harga satuan dua kemasan produk untuk strategi belanja hemat.",
+      "indikator_rapor": "A.2.1",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Daftar Harga Kemasan Minuman Isotonik</div><table><tr><th>Paket</th><th>Isi Bersih</th><th>Harga</th></tr><tr><td>Botol Kecil</td><td>300 mL</td><td>Rp4.500</td></tr><tr><td>Botol Sedang</td><td>500 mL</td><td>Rp7.000</td></tr><tr><td>Botol Besar</td><td>1.000 mL</td><td>Rp13.000</td></tr></table>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan tabel harga kemasan di atas.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Harga per liter untuk Botol Kecil adalah Rp15.000.",
+        "Botol Sedang memberikan harga per mililiter paling murah di antara ketiganya.",
+        "Membeli 1 Botol Besar lebih hemat Rp1.000 dibandingkan membeli 2 Botol Sedang."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Kecil: Rp4.500/0,3 L = Rp15.000/L (Benar). Sedang: Rp14.000/L; Besar: Rp13.000/L paling murah (Salah). 2 Botol Sedang = Rp14.000 vs 1 Botol Besar Rp13.000, selisih hemat Rp1.000 (Benar)."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "elemen": "Aljabar - PLSV",
+      "indikator_soal": "Memodelkan dan menyelesaikan persamaan linear satu variabel.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Penyelesaian dari persamaan $3(2x - 4) = 4x + 6$ adalah ....",
+      "opsi": [
+        "$x = 6$",
+        "$x = 7$",
+        "$x = 8$",
+        "$x = 9$"
+      ],
+      "kunci": "D",
+      "pembahasan": "$6x - 12 = 4x + 6 \\Rightarrow 2x = 18 \\Rightarrow x = 9$."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "elemen": "Aljabar - PtLSV",
+      "indikator_soal": "Menentukan batas nilai variabel dari pertidaksamaan linear kontekstual.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Dina memiliki uang Rp85.000 untuk membeli 1 buah tempat pensil seharga Rp25.000 dan beberapa buku tulis seharga Rp7.500 per buku. Banyak **maksimum** buku tulis yang dapat dibeli Dina adalah ....",
+      "opsi": [
+        "6 buku",
+        "7 buku",
+        "8 buku",
+        "9 buku"
+      ],
+      "kunci": "C",
+      "pembahasan": "$25.000 + 7.500x \\le 85.000 \\Rightarrow 7.500x \\le 60.000 \\Rightarrow x \\le 8$. Maksimum 8 buku."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "elemen": "Aljabar - SPLDV",
+      "indikator_soal": "Menyelesaikan masalah pembelian dua jenis barang menggunakan SPLDV.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Harga 2 pulpen dan 1 buku tulis adalah Rp14.000. Harga 1 pulpen dan 3 buku tulis adalah Rp22.000. Harga 1 pulpen dan 1 buku tulis adalah ....",
+      "opsi": [
+        "Rp8.000",
+        "Rp9.000",
+        "Rp10.000",
+        "Rp11.000"
+      ],
+      "kunci": "C",
+      "pembahasan": "Dari $2p + b = 14.000$ dan $p + 3b = 22.000$: kalikan pers.1 dengan 3 → $6p + 3b = 42.000$. Kurangkan pers.2 → $5p = 20.000 \\Rightarrow p = 4.000$. Lalu $b = 14.000 - 8.000 = 6.000$. Jadi $p + b = \\text{Rp}10.000$."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "elemen": "Aljabar - Bentuk Aljabar",
+      "indikator_soal": "Menyederhanakan penjumlahan dan pengurangan bentuk aljabar.",
+      "indikator_rapor": "A.2.2",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Bentuk sederhana dari $5a - 3b + 2(a + 4b)$ adalah ....",
+      "opsi": [
+        "$7a + 5b$",
+        "$7a + b$",
+        "$6a + 5b$",
+        "$7a + 11b$"
+      ],
+      "kunci": "A",
+      "pembahasan": "$5a - 3b + 2a + 8b = (5 + 2)a + (-3 + 8)b = 7a + 5b$."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "elemen": "Aljabar - Relasi & Fungsi",
+      "indikator_soal": "Menghitung tarif berdasarkan model fungsi linear.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Tarif Ojek Daring Lokal</div><table><tr><th>Jarak Tempuh (km)</th><th>Total Tarif</th></tr><tr><td>1</td><td>Rp11.000</td></tr><tr><td>2</td><td>Rp14.000</td></tr><tr><td>3</td><td>Rp17.000</td></tr><tr><td>4</td><td>Rp20.000</td></tr></table>",
+      "pertanyaan": "Berdasarkan pola pada tabel, tarif perjalanan untuk jarak **10 km** adalah ....",
+      "opsi": [
+        "Rp35.000",
+        "Rp38.000",
+        "Rp40.000",
+        "Rp42.000"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tarif awal Rp8.000 ditambah Rp3.000/km: $f(x) = 8.000 + 3.000x$. Untuk $x = 10$: $f(10) = 8.000 + 30.000 = \\text{Rp}38.000$."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "elemen": "Aljabar - Barisan Aritmetika",
+      "indikator_soal": "Menentukan jumlah kursi seluruhnya pada ruang pertunjukan.",
+      "indikator_rapor": "A.2.2",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Di sebuah gedung pertunjukan, baris paling depan memiliki 12 kursi, baris kedua 15 kursi, baris ketiga 18 kursi, dan seterusnya selalu bertambah 3 kursi. Jika terdapat 10 baris kursi, total kursi di gedung tersebut adalah ....",
+      "opsi": [
+        "235 kursi",
+        "245 kursi",
+        "255 kursi",
+        "265 kursi"
+      ],
+      "kunci": "C",
+      "pembahasan": "$S_{10} = \\frac{10}{2}[2(12) + (10-1)(3)] = 5(24 + 27) = 5 \\times 51 = 255$ kursi."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "elemen": "Aljabar - Gradien & Garis",
+      "indikator_soal": "Menentukan gradien garis yang melalui dua titik pada grafik.",
+      "indikator_rapor": "A.2.2",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Gradien garis yang melalui titik $A(2, 5)$ dan $B(6, 13)$ adalah ....",
+      "opsi": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "kunci": "B",
+      "pembahasan": "$m = \\frac{13 - 5}{6 - 2} = \\frac{8}{4} = 2$."
+    },
+    {
+      "no": 17,
+      "tipe": "PGK_MCMA",
+      "elemen": "Aljabar - Pola Bilangan",
+      "indikator_soal": "Menganalisis pola konfigurasi objek batang korek api.",
+      "indikator_rapor": "A.2.2",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Pola Persegi dari Batang Korek Api</div><svg viewBox='0 0 340 90' style='max-width:340px;height:auto;display:block;margin:8px auto;'><rect x='20' y='20' width='35' height='35' fill='none' stroke='#dc2626' stroke-width='3'/><text x='37' y='74' font-size='11' text-anchor='middle'>Pola 1 (4)</text><rect x='100' y='20' width='35' height='35' fill='none' stroke='#dc2626' stroke-width='3'/><rect x='135' y='20' width='35' height='35' fill='none' stroke='#dc2626' stroke-width='3'/><text x='135' y='74' font-size='11' text-anchor='middle'>Pola 2 (7)</text><rect x='215' y='20' width='35' height='35' fill='none' stroke='#dc2626' stroke-width='3'/><rect x='250' y='20' width='35' height='35' fill='none' stroke='#dc2626' stroke-width='3'/><rect x='285' y='20' width='35' height='35' fill='none' stroke='#dc2626' stroke-width='3'/><text x='267' y='74' font-size='11' text-anchor='middle'>Pola 3 (10)</text></svg>",
+      "pertanyaan": "Pilih pernyataan yang **benar** mengenai pola batang korek api di atas! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Rumus banyak batang pada pola ke-$n$ adalah $3n + 1$",
+        "Pola ke-10 membutuhkan 31 batang korek api",
+        "Setiap penambahan 1 persegi memerlukan 4 batang baru",
+        "Jika tersedia 40 batang, persegi terbanyak yang terbentuk adalah 13 persegi"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Suku: 4, 7, 10 → $U_n = 3n + 1$ (beda = 3, bukan 4). Pola ke-10 = 3(10)+1 = 31. Jika $3n+1 = 40 \\Rightarrow n = 13$."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "elemen": "Geometri - Teorema Pythagoras",
+      "indikator_soal": "Menentukan tinggi ujung tangga pada dinding menggunakan Pythagoras.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Tangga Bersandar pada Dinding</div><svg viewBox='0 0 260 150' style='max-width:260px;height:auto;display:block;margin:8px auto;'><line x1='50' y1='15' x2='50' y2='125' stroke='#334155' stroke-width='4'/><line x1='30' y1='125' x2='230' y2='125' stroke='#334155' stroke-width='3'/><line x1='50' y1='35' x2='170' y2='125' stroke='#dc2626' stroke-width='3.5'/><text x='125' y='72' font-size='12' fill='#dc2626' font-weight='bold'>10 m</text><text x='110' y='142' font-size='12' text-anchor='middle'>6 m</text><text x='30' y='82' font-size='12' fill='#1e3a8a' font-weight='bold'>h?</text></svg>",
+      "pertanyaan": "Tinggi dinding $h$ yang dicapai ujung tangga pada gambar di atas adalah ....",
+      "opsi": [
+        "7 m",
+        "8 m",
+        "9 m",
+        "12 m"
+      ],
+      "kunci": "B",
+      "pembahasan": "$h = \\sqrt{10^2 - 6^2} = \\sqrt{100 - 36} = \\sqrt{64} = 8$ m."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "elemen": "Geometri - Hubungan Sudut",
+      "indikator_soal": "Menentukan besar sudut pelurus dan sudut dalam segitiga.",
+      "indikator_rapor": "A.2.3",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Sebuah segitiga memiliki dua sudut yang masing-masing besarnya $55^\\circ$ dan $70^\\circ$. Besar sudut ketiga segitiga tersebut adalah ....",
+      "opsi": [
+        "45°",
+        "50°",
+        "55°",
+        "60°"
+      ],
+      "kunci": "C",
+      "pembahasan": "Jumlah sudut segitiga $= 180^\\circ$. Sudut ketiga $= 180 - (55 + 70) = 55^\\circ$."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "elemen": "Geometri - Lingkaran",
+      "indikator_soal": "Menghitung jarak tempuh roda sepeda berdasarkan keliling lingkaran.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Jari-jari roda sepeda adalah 35 cm ($\\pi = \\frac{22}{7}$). Jika roda berputar sebanyak 100 kali tanpa selip, jarak yang ditempuh sepeda adalah ....",
+      "opsi": [
+        "110 m",
+        "220 m",
+        "330 m",
+        "440 m"
+      ],
+      "kunci": "B",
+      "pembahasan": "Keliling roda = $2 \\times \\frac{22}{7} \\times 35 = 220$ cm = 2,2 m. Jarak = $100 \\times 2{,}2 = 220$ m."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "elemen": "Geometri - Luas Gabungan",
+      "indikator_soal": "Menghitung luas bangun datar gabungan persegi panjang dan segitiga.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Denah Taman Sekolah</div><svg viewBox='0 0 300 140' style='max-width:300px;height:auto;display:block;margin:8px auto;'><polygon points='40,30 180,30 240,105 40,105' fill='#bbf7d0' stroke='#15803d' stroke-width='2.5'/><line x1='180' y1='30' x2='180' y2='105' stroke='#15803d' stroke-dasharray='4'/><text x='110' y='23' font-size='11' text-anchor='middle'>14 m</text><text x='24' y='72' font-size='11' text-anchor='middle'>8 m</text><text x='140' y='122' font-size='11' text-anchor='middle'>Total alas = 20 m</text></svg>",
+      "pertanyaan": "Luas taman berbentuk trapesium siku-siku pada gambar di atas adalah ....",
+      "opsi": [
+        "120 m²",
+        "136 m²",
+        "148 m²",
+        "160 m²"
+      ],
+      "kunci": "B",
+      "pembahasan": "Luas trapesium = $\\frac{14 + 20}{2} \\times 8 = 17 \\times 8 = 136\\text{ m}^2$."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "elemen": "Geometri - Kesebangunan",
+      "indikator_soal": "Menghitung tinggi gedung menggunakan perbandingan bayangan.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pada saat yang sama, tiang bendera setinggi 4 m memiliki bayangan 6 m, sedangkan bayangan sebuah gedung di sebelahnya sepanjang 24 m. Tinggi gedung tersebut adalah ....",
+      "opsi": [
+        "12 m",
+        "14 m",
+        "16 m",
+        "18 m"
+      ],
+      "kunci": "C",
+      "pembahasan": "$\\frac{h}{4} = \\frac{24}{6} = 4 \\Rightarrow h = 16$ m."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "elemen": "Geometri - Transformasi",
+      "indikator_soal": "Menentukan koordinat bayangan titik akibat translasi.",
+      "indikator_rapor": "A.2.3",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Titik $K(-2, 5)$ ditranslasikan oleh $T = (7, -3)$. Koordinat bayangan titik $K'$ adalah ....",
+      "opsi": [
+        "(5, 2)",
+        "(5, 8)",
+        "(-9, 2)",
+        "(9, -2)"
+      ],
+      "kunci": "A",
+      "pembahasan": "$K' = (-2 + 7, 5 + (-3)) = (5, 2)$."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "elemen": "Geometri - Volume Bangun Ruang",
+      "indikator_soal": "Menghitung volume tabung tempat air minum sekolah.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Sebuah tandon air berbentuk tabung berjari-jari 70 cm dan tinggi 100 cm ($\\pi = \\frac{22}{7}$). Volume air maksimum yang dapat ditampung tandon tersebut adalah ....",
+      "opsi": [
+        "1.320 liter",
+        "1.440 liter",
+        "1.540 liter",
+        "1.650 liter"
+      ],
+      "kunci": "C",
+      "pembahasan": "$r = 7$ dm, $t = 10$ dm. $V = \\frac{22}{7} \\times 7^2 \\times 10 = 22 \\times 70 = 1.540$ dm³ = 1.540 liter."
+    },
+    {
+      "no": 25,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Geometri - Prisma & Limas",
+      "indikator_soal": "Menilai pernyataan tentang unsur-unsur dan jaring-jaring bangun ruang.",
+      "indikator_rapor": "A.2.3",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada setiap pernyataan tentang bangun ruang berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Kubus memiliki 6 sisi berbentuk persegi yang sama besar.",
+        "Tabung memiliki 2 rusuk lengkung dan 1 sisi selimut.",
+        "Limas segiempat memiliki 8 buah titik sudut."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Kubus punya 6 sisi persegi kongruen (Benar). Tabung punya 2 rusuk lengkung dan 1 selimut (Benar). Limas segiempat hanya punya 5 titik sudut (4 di alas + 1 puncak), bukan 8 (Salah)."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "elemen": "Data - Rata-rata (Mean)",
+      "indikator_soal": "Menghitung rata-rata jumlah buku yang dipinjam dari diagram batang.",
+      "indikator_rapor": "A.2.4",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Peminjaman Buku Perpustakaan Senin–Jumat</div><svg viewBox='0 0 320 155' style='max-width:320px;height:auto;display:block;margin:8px auto;'><line x1='40' y1='125' x2='295' y2='125' stroke='#0f172a' stroke-width='2'/><line x1='40' y1='20' x2='40' y2='125' stroke='#0f172a' stroke-width='2'/><rect x='58' y='65' width='32' height='60' fill='#3b82f6'/><text x='74' y='59' font-size='10' text-anchor='middle'>30</text><text x='74' y='140' font-size='10' text-anchor='middle'>Sen</text><rect x='106' y='45' width='32' height='80' fill='#2563eb'/><text x='122' y='39' font-size='10' text-anchor='middle'>40</text><text x='122' y='140' font-size='10' text-anchor='middle'>Sel</text><rect x='154' y='75' width='32' height='50' fill='#60a5fa'/><text x='170' y='69' font-size='10' text-anchor='middle'>25</text><text x='170' y='140' font-size='10' text-anchor='middle'>Rab</text><rect x='202' y='55' width='32' height='70' fill='#1d4ed8'/><text x='218' y='49' font-size='10' text-anchor='middle'>35</text><text x='218' y='140' font-size='10' text-anchor='middle'>Kam</text><rect x='250' y='35' width='32' height='90' fill='#1e3a8a'/><text x='266' y='29' font-size='10' text-anchor='middle'>45</text><text x='266' y='140' font-size='10' text-anchor='middle'>Jum</text></svg>",
+      "pertanyaan": "Rata-rata jumlah buku yang dipinjam per hari dari Senin sampai Jumat adalah ....",
+      "opsi": [
+        "32 buku",
+        "35 buku",
+        "37 buku",
+        "40 buku"
+      ],
+      "kunci": "B",
+      "pembahasan": "Total = $30 + 40 + 25 + 35 + 45 = 175$. Rata-rata = $175 / 5 = 35$ buku."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "elemen": "Data - Median & Modus",
+      "indikator_soal": "Menentukan median dari sekumpulan data tunggal acak.",
+      "indikator_rapor": "A.2.4",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Nilai ulangan 8 siswa adalah: 70, 85, 75, 90, 80, 75, 95, 85. Median dari data tersebut adalah ....",
+      "opsi": [
+        "80",
+        "82,5",
+        "85",
+        "87,5"
+      ],
+      "kunci": "B",
+      "pembahasan": "Urutkan data: 70, 75, 75, **80, 85**, 85, 90, 95. Median = $(80 + 85)/2 = 82{,}5$."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "elemen": "Peluang - Kejadian Tunggal",
+      "indikator_soal": "Menentukan peluang terambilnya kelereng warna tertentu.",
+      "indikator_rapor": "A.2.4",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Sebuah kantong berisi 6 kelereng merah, 4 kelereng kuning, dan 10 kelereng hijau. Jika diambil 1 kelereng secara acak, peluang terambilnya kelereng **bukan merah** adalah ....",
+      "opsi": [
+        "3/10",
+        "1/2",
+        "7/10",
+        "4/5"
+      ],
+      "kunci": "C",
+      "pembahasan": "Total = 20 kelereng. Bukan merah = $4 + 10 = 14$. Peluang = $14/20 = 7/10$."
+    },
+    {
+      "no": 29,
+      "tipe": "PG",
+      "elemen": "Peluang - Frekuensi Harapan",
+      "indikator_soal": "Menghitung frekuensi harapan munculnya bilangan prima pada dadu.",
+      "indikator_rapor": "A.2.4",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Sebuah dadu bersisi 6 dilempar sebanyak 90 kali. Frekuensi harapan munculnya mata dadu **bilangan prima** adalah ....",
+      "opsi": [
+        "30 kali",
+        "40 kali",
+        "45 kali",
+        "60 kali"
+      ],
+      "kunci": "C",
+      "pembahasan": "Prima: {2, 3, 5} → $P = 3/6 = 1/2$. Frekuensi harapan = $90 \\times 1/2 = 45$ kali."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_MCMA",
+      "elemen": "Data - Interpretasi Tabel",
+      "indikator_soal": "Mengevaluasi kesimpulan berdasarkan tabel skor hasil tryout.",
+      "indikator_rapor": "A.2.4",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Rekap Nilai Rata-rata Tryout 3 Kelas</div><table><tr><th>Kelas</th><th>Matematika</th><th>Bahasa Indonesia</th></tr><tr><td>9-1</td><td>78</td><td>84</td></tr><tr><td>9-2</td><td>82</td><td>80</td></tr><tr><td>9-3</td><td>74</td><td>88</td></tr></table>",
+      "pertanyaan": "Pilih pernyataan yang **benar** berdasarkan tabel di atas! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Rata-rata Bahasa Indonesia tertinggi diraih oleh kelas 9-3",
+        "Selisih nilai Matematika dan Bahasa Indonesia terbesar terjadi di kelas 9-3",
+        "Rata-rata gabungan dua mapel di kelas 9-1 adalah 81",
+        "Rata-rata Matematika dari ketiga kelas adalah 80"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Bindo tertinggi 9-3 = 88 (Benar). Selisih 9-3 = 14 > 9-1 (6) dan 9-2 (2) (Benar). Gabungan 9-1 = (78+84)/2 = 81 (Benar). Rata-rata Matematika = (78+82+74)/3 = 78 ≠ 80 (Salah)."
+    }
+  ]
+}

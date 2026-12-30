@@ -1,0 +1,247 @@
+{
+  "id": "to2_survei_karakter",
+  "judul": "Survei Karakter - TO TKA 2 SMP",
+  "durasi_menit": 10,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.12",
+      "dimensi": "Kemandirian",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Kemandirian (A.3.12)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya menyiapkan jadwal belajar mandiri untuk menghadapi ujian tanpa harus selalu diingatkan orang tua.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Kemandirian (A.3.12) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 2,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.12",
+      "dimensi": "Kemandirian",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Kemandirian (A.3.12)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saat mengalami kesulitan mengerjakan soal, saya mencoba memahami materi sendiri terlebih dahulu sebelum meminta bantuan.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Kemandirian (A.3.12) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 3,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.12",
+      "dimensi": "Kemandirian",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Kemandirian (A.3.12)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya bertanggung jawab menyelesaikan bagian tugas kelompok saya tepat waktu.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Kemandirian (A.3.12) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 4,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.10",
+      "dimensi": "Penalaran Kritis",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Penalaran Kritis (A.3.10)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Sebelum membagikan informasi di media sosial atau grup kelas, saya memeriksa kebenaran sumbernya terlebih dahulu.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Penalaran Kritis (A.3.10) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 5,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.10",
+      "dimensi": "Penalaran Kritis",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Penalaran Kritis (A.3.10)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Ketika melakukan kesalahan saat menjawab latihan soal, saya mencari tahu penyebabnya agar tidak mengulangi hal yang sama.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Penalaran Kritis (A.3.10) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 6,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.10",
+      "dimensi": "Penalaran Kritis",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Penalaran Kritis (A.3.10)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya mempertimbangkan berbagai sudut pandang sebelum mengambil keputusan penting bersama teman.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Penalaran Kritis (A.3.10) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 7,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.8",
+      "dimensi": "Kolaborasi",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Kolaborasi (A.3.8)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya bersedia membantu teman sekelompok yang kesulitan memahami materi pelajaran.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Kolaborasi (A.3.8) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 8,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.8",
+      "dimensi": "Kolaborasi",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Kolaborasi (A.3.8)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Dalam diskusi kelompok, saya menghargai pembagian peran yang sudah disepakati bersama.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Kolaborasi (A.3.8) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 9,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.14",
+      "dimensi": "Komunikasi",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Komunikasi (A.3.14)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya berusaha menyampaikan pendapat dengan bahasa yang santun meskipun berbeda pikiran dengan teman.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Komunikasi (A.3.14) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 10,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.14",
+      "dimensi": "Komunikasi",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Komunikasi (A.3.14)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya mendengarkan penjelasan guru atau teman sampai selesai sebelum mengajukan pertanyaan.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Komunikasi (A.3.14) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 11,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.13",
+      "dimensi": "Kesehatan",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Kesehatan (A.3.13)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya menjaga pola tidur yang cukup agar tetap fokus saat mengikuti pembelajaran di sekolah.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Kesehatan (A.3.13) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 12,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.11",
+      "dimensi": "Kewargaan",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Kewargaan (A.3.11)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya menaati tata tertib sekolah dan menjaga kebersihan kelas sebagai tanggung jawab bersama.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Kewargaan (A.3.11) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 13,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.11",
+      "dimensi": "Kewargaan",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Kewargaan (A.3.11)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya berteman dan bekerja sama dengan siapa saja tanpa memandang latar belakang suku atau agama.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Kewargaan (A.3.11) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 14,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.9",
+      "dimensi": "Kreativitas",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Kreativitas (A.3.9)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya senang mencoba cara baru yang lebih efektif untuk merangkum materi pelajaran.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Kreativitas (A.3.9) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    },
+    {
+      "no": 15,
+      "tipe": "LIKERT",
+      "indikator_rapor": "A.3.7",
+      "dimensi": "Keimanan & Ketakwaan YME",
+      "level": "Refleksi",
+      "stimulus": "<div class='stimulus-title'>Refleksi Karakter — Keimanan & Ketakwaan YME (A.3.7)</div><p>Pilihlah pernyataan yang paling menggambarkan kebiasaan Anda sehari-hari. Tidak ada jawaban benar atau salah.</p>",
+      "pertanyaan": "Saya mengerjakan ujian dengan jujur sesuai kemampuan sendiri meskipun tidak ada yang mengawasi.",
+      "opsi": [
+        "Sangat Tidak Setuju",
+        "Tidak Setuju",
+        "Setuju",
+        "Sangat Setuju"
+      ],
+      "pembahasan": "Butir refleksi dimensi Keimanan & Ketakwaan YME (A.3.7) sesuai prioritas Rapor Pendidikan 2026 SMPN 3 Kota Bandung."
+    }
+  ]
+}

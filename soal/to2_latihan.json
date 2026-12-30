@@ -1,0 +1,108 @@
+{
+  "id": "to2_latihan",
+  "judul": "Latihan Soal TO TKA 2 SMP",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Latihan - Numerasi",
+      "indikator_soal": "Memahami pengerjaan soal PG operasi hitung dasar pada sesi latihan TO TKA 2.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Hasil dari $15 + 24 \\div 6$ adalah ....",
+      "opsi": [
+        "6,5",
+        "19",
+        "21",
+        "24"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kerjakan pembagian terlebih dahulu: $24 \\div 6 = 4$, lalu $15 + 4 = 19$."
+    },
+    {
+      "no": 2,
+      "tipe": "PGK_MCMA",
+      "elemen": "Latihan - Literasi",
+      "indikator_soal": "Memilih lebih dari satu jawaban benar tentang ciri teks informasi.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Manakah pernyataan yang **sesuai** mengenai cara kerja kotak centang (PGK MCMA)? (Pilih semua jawaban benar)",
+      "opsi": [
+        "Siswa dapat memilih lebih dari satu jawaban benar",
+        "Setiap kotak dapat diklik ulang untuk membatalkan pilihan",
+        "Siswa hanya diperbolehkan memilih satu jawaban saja",
+        "Pilihan yang dipilih tersimpan otomatis di perangkat selama ujian"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Soal PGK MCMA memperbolehkan memilih lebih dari satu opsi benar, dapat dibatalkan dengan klik ulang, dan tersimpan otomatis secara lokal."
+    },
+    {
+      "no": 3,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Latihan - Literasi",
+      "indikator_soal": "Menentukan Benar atau Salah pada pernyataan tabel latihan.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada setiap pernyataan tentang pelaksanaan TO TKA 2 berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "TO TKA 2 terdiri dari sesi Numerasi (Matematika) dan Literasi (Bahasa Indonesia).",
+        "Sesi latihan soal memengaruhi nilai akhir TO TKA siswa.",
+        "Survei Karakter dan Survei Lingkungan Belajar tidak memiliki jawaban benar atau salah."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "TO TKA 2 mencakup Numerasi dan Literasi (Benar). Sesi latihan tidak dinilai (Salah). Survei bersifat refleksi tanpa benar/salah (Benar)."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Latihan - Geometri",
+      "indikator_soal": "Membaca diagram SVG persegi panjang pada sesi latihan TO TKA 2.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Ukuran Lapangan Mini</div><svg viewBox='0 0 280 120' style='max-width:280px;height:auto;display:block;margin:8px auto;'><rect x='40' y='20' width='200' height='70' fill='#dcfce7' stroke='#15803d' stroke-width='2.5'/><text x='140' y='108' font-size='12' text-anchor='middle' font-weight='bold'>p = 10 m</text><text x='20' y='60' font-size='12' text-anchor='middle' font-weight='bold'>l = 4 m</text></svg>",
+      "pertanyaan": "Keliling lapangan mini pada gambar di atas adalah ....",
+      "opsi": [
+        "14 m",
+        "24 m",
+        "28 m",
+        "40 m"
+      ],
+      "kunci": "C",
+      "pembahasan": "Keliling persegi panjang = $2(p + l) = 2(10 + 4) = 28$ m."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "elemen": "Latihan - Navigasi",
+      "indikator_soal": "Memahami aturan mode layar penuh anti-cheat pada portal CBT TALENTA.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Apa yang terjadi jika kamu berpindah tab atau keluar dari mode layar penuh saat ujian utama berlangsung?",
+      "opsi": [
+        "Nilai langsung menjadi 100",
+        "Sistem mencatat pelanggaran pada log pengawas dan menampilkan peringatan",
+        "Timer ujian otomatis berhenti selamanya",
+        "Soal otomatis berubah menjadi lebih mudah"
+      ],
+      "kunci": "B",
+      "pembahasan": "Sistem anti-cheat mencatat setiap perpindahan tab/keluar layar penuh ke log pelanggaran yang dikirim bersama hasil ujian."
+    }
+  ]
+}

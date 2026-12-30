@@ -1,0 +1,587 @@
+{
+  "id": "to2_bindo",
+  "judul": "TO TKA 2 - Bahasa Indonesia (Literasi) SMP",
+  "durasi_menit": 60,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menemukan informasi tersurat spesifik mengenai jumlah stasiun air minum pada Teks 1.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Gerakan Zero Waste di Kantin Sekolah</div><p>Sejak awal semester genap, SMP Harapan Kota Bandung menerapkan kebijakan <em>zero waste</em> di lingkungan kantin. Setiap siswa diwajibkan membawa botol minum isi ulang (<em>tumbler</em>) dan kotak makan sendiri dari rumah. Pedagang kantin dilarang menyediakan sedotan plastik sekali pakai, kantong kresek, serta kemasan stirofoam. Sebagai gantinya, sekolah menyediakan tiga stasiun air minum isi ulang gratis di koridor lantai satu dan dua.</p><p>Setelah tiga bulan berjalan, tim bank sampah sekolah mencatat penurunan volume sampah plastik harian dari 42 kg menjadi hanya 11 kg. Selain lingkungan sekolah tampak jauh lebih bersih, rata-rata uang saku siswa pun lebih hemat karena tidak lagi membeli minuman kemasan sekali pakai setiap jam istirahat. Meski demikian, tantangan terbesar masih muncul ketika ada tamu atau kegiatan lomba antarsekolah yang sering kali membawa nasi kotak berkemasan plastik.</p>",
+      "pertanyaan": "Berdasarkan Teks 1, berapa banyak stasiun air minum isi ulang gratis yang disediakan sekolah?",
+      "opsi": [
+        "Dua stasiun",
+        "Tiga stasiun",
+        "Empat stasiun",
+        "Lima stasiun"
+      ],
+      "kunci": "B",
+      "pembahasan": "Paragraf pertama Teks 1 secara tersurat menyebut sekolah menyediakan tiga stasiun air minum isi ulang gratis di koridor lantai satu dan dua."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menghitung penurunan volume sampah plastik berdasarkan Teks 1.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Gerakan Zero Waste di Kantin Sekolah</div><p>Sejak awal semester genap, SMP Harapan Kota Bandung menerapkan kebijakan <em>zero waste</em> di lingkungan kantin. Setiap siswa diwajibkan membawa botol minum isi ulang (<em>tumbler</em>) dan kotak makan sendiri dari rumah. Pedagang kantin dilarang menyediakan sedotan plastik sekali pakai, kantong kresek, serta kemasan stirofoam. Sebagai gantinya, sekolah menyediakan tiga stasiun air minum isi ulang gratis di koridor lantai satu dan dua.</p><p>Setelah tiga bulan berjalan, tim bank sampah sekolah mencatat penurunan volume sampah plastik harian dari 42 kg menjadi hanya 11 kg. Selain lingkungan sekolah tampak jauh lebih bersih, rata-rata uang saku siswa pun lebih hemat karena tidak lagi membeli minuman kemasan sekali pakai setiap jam istirahat. Meski demikian, tantangan terbesar masih muncul ketika ada tamu atau kegiatan lomba antarsekolah yang sering kali membawa nasi kotak berkemasan plastik.</p>",
+      "pertanyaan": "Besar penurunan volume sampah plastik harian di sekolah setelah tiga bulan penerapan <em>zero waste</em> adalah ....",
+      "opsi": [
+        "11 kg",
+        "21 kg",
+        "31 kg",
+        "42 kg"
+      ],
+      "kunci": "C",
+      "pembahasan": "Volume sampah turun dari 42 kg menjadi 11 kg, sehingga penurunannya adalah $42 - 11 = 31$ kg."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Istilah Teknis",
+      "indikator_soal": "Mengidentifikasi makna istilah 'zero waste' sesuai konteks bacaan.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Gerakan Zero Waste di Kantin Sekolah</div><p>Sejak awal semester genap, SMP Harapan Kota Bandung menerapkan kebijakan <em>zero waste</em> di lingkungan kantin. Setiap siswa diwajibkan membawa botol minum isi ulang (<em>tumbler</em>) dan kotak makan sendiri dari rumah. Pedagang kantin dilarang menyediakan sedotan plastik sekali pakai, kantong kresek, serta kemasan stirofoam. Sebagai gantinya, sekolah menyediakan tiga stasiun air minum isi ulang gratis di koridor lantai satu dan dua.</p><p>Setelah tiga bulan berjalan, tim bank sampah sekolah mencatat penurunan volume sampah plastik harian dari 42 kg menjadi hanya 11 kg. Selain lingkungan sekolah tampak jauh lebih bersih, rata-rata uang saku siswa pun lebih hemat karena tidak lagi membeli minuman kemasan sekali pakai setiap jam istirahat. Meski demikian, tantangan terbesar masih muncul ketika ada tamu atau kegiatan lomba antarsekolah yang sering kali membawa nasi kotak berkemasan plastik.</p>",
+      "pertanyaan": "Makna istilah <em>zero waste</em> pada Teks 1 yang paling tepat adalah ....",
+      "opsi": [
+        "Gerakan membuang sampah setiap jam",
+        "Kebijakan meminimalkan atau meniadakan sampah sekali pakai",
+        "Program membakar sampah plastik di belakang kantin",
+        "Larangan membawa bekal dari rumah ke sekolah"
+      ],
+      "kunci": "B",
+      "pembahasan": "Teks 1 menjelaskan kewajiban tumbler/kotak makan dan larangan plastik sekali pakai untuk menekan sampah hingga seminimal mungkin."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Ide Pokok",
+      "indikator_soal": "Menyimpulkan ide pokok paragraf kedua Teks 1.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Gerakan Zero Waste di Kantin Sekolah</div><p>Sejak awal semester genap, SMP Harapan Kota Bandung menerapkan kebijakan <em>zero waste</em> di lingkungan kantin. Setiap siswa diwajibkan membawa botol minum isi ulang (<em>tumbler</em>) dan kotak makan sendiri dari rumah. Pedagang kantin dilarang menyediakan sedotan plastik sekali pakai, kantong kresek, serta kemasan stirofoam. Sebagai gantinya, sekolah menyediakan tiga stasiun air minum isi ulang gratis di koridor lantai satu dan dua.</p><p>Setelah tiga bulan berjalan, tim bank sampah sekolah mencatat penurunan volume sampah plastik harian dari 42 kg menjadi hanya 11 kg. Selain lingkungan sekolah tampak jauh lebih bersih, rata-rata uang saku siswa pun lebih hemat karena tidak lagi membeli minuman kemasan sekali pakai setiap jam istirahat. Meski demikian, tantangan terbesar masih muncul ketika ada tamu atau kegiatan lomba antarsekolah yang sering kali membawa nasi kotak berkemasan plastik.</p>",
+      "pertanyaan": "Ide pokok paragraf kedua Teks 1 adalah ....",
+      "opsi": [
+        "Jenis kemasan yang dijual oleh pedagang kantin",
+        "Dampak positif dan tantangan kebijakan zero waste setelah tiga bulan",
+        "Aturan lomba antarsekolah di Kota Bandung",
+        "Harga minuman kemasan di koperasi sekolah"
+      ],
+      "kunci": "B",
+      "pembahasan": "Paragraf kedua memaparkan capaian positif (sampah turun, hemat uang saku) sekaligus tantangan (tamu/lomba yang membawa kemasan plastik)."
+    },
+    {
+      "no": 5,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Informasi - Evaluasi",
+      "indikator_soal": "Menilai kesesuaian pernyataan terhadap isi Teks 1.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Gerakan Zero Waste di Kantin Sekolah</div><p>Sejak awal semester genap, SMP Harapan Kota Bandung menerapkan kebijakan <em>zero waste</em> di lingkungan kantin. Setiap siswa diwajibkan membawa botol minum isi ulang (<em>tumbler</em>) dan kotak makan sendiri dari rumah. Pedagang kantin dilarang menyediakan sedotan plastik sekali pakai, kantong kresek, serta kemasan stirofoam. Sebagai gantinya, sekolah menyediakan tiga stasiun air minum isi ulang gratis di koridor lantai satu dan dua.</p><p>Setelah tiga bulan berjalan, tim bank sampah sekolah mencatat penurunan volume sampah plastik harian dari 42 kg menjadi hanya 11 kg. Selain lingkungan sekolah tampak jauh lebih bersih, rata-rata uang saku siswa pun lebih hemat karena tidak lagi membeli minuman kemasan sekali pakai setiap jam istirahat. Meski demikian, tantangan terbesar masih muncul ketika ada tamu atau kegiatan lomba antarsekolah yang sering kali membawa nasi kotak berkemasan plastik.</p>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan informasi pada Teks 1.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Siswa wajib membawa kotak makan dan tumbler sendiri dari rumah.",
+        "Pedagang kantin masih diperbolehkan menyediakan sedotan plastik jika diminta pembeli.",
+        "Tantangan pelaksanaan kebijakan berasal dari kegiatan yang melibatkan tamu atau lomba."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Kewajiban tumbler/kotak makan benar. Pedagang dilarang menyediakan sedotan plastik sekali pakai (Salah). Tantangan dari tamu/lomba benar."
+    },
+    {
+      "no": 6,
+      "tipe": "PGK_MCMA",
+      "elemen": "Teks Informasi - Rekomendasi",
+      "indikator_soal": "Menentukan solusi relevan untuk mengatasi tantangan pada Teks 1.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 1: Gerakan Zero Waste di Kantin Sekolah</div><p>Sejak awal semester genap, SMP Harapan Kota Bandung menerapkan kebijakan <em>zero waste</em> di lingkungan kantin. Setiap siswa diwajibkan membawa botol minum isi ulang (<em>tumbler</em>) dan kotak makan sendiri dari rumah. Pedagang kantin dilarang menyediakan sedotan plastik sekali pakai, kantong kresek, serta kemasan stirofoam. Sebagai gantinya, sekolah menyediakan tiga stasiun air minum isi ulang gratis di koridor lantai satu dan dua.</p><p>Setelah tiga bulan berjalan, tim bank sampah sekolah mencatat penurunan volume sampah plastik harian dari 42 kg menjadi hanya 11 kg. Selain lingkungan sekolah tampak jauh lebih bersih, rata-rata uang saku siswa pun lebih hemat karena tidak lagi membeli minuman kemasan sekali pakai setiap jam istirahat. Meski demikian, tantangan terbesar masih muncul ketika ada tamu atau kegiatan lomba antarsekolah yang sering kali membawa nasi kotak berkemasan plastik.</p>",
+      "pertanyaan": "Langkah yang paling relevan untuk mengatasi tantangan terbesar pada paragraf kedua Teks 1 adalah .... (Pilih semua jawaban benar)",
+      "opsi": [
+        "Mencantumkan imbauan ramah lingkungan pada undangan lomba atau tamu",
+        "Menyediakan konsumsi menggunakan wadah guna ulang atau kemasan daun",
+        "Menghapus kembali kebijakan zero waste di kantin sekolah",
+        "Menyediakan galon air minum isi ulang di area kegiatan lomba"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Menghapus kebijakan justru membatalkan keberhasilan yang sudah dicapai. Opsi A, B, dan D langsung menjawab masalah kemasan plastik dari tamu/lomba."
+    },
+    {
+      "no": 7,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menemukan ukuran diameter dan kedalaman lubang biopori pada Teks 2.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Mengenal Biopori sebagai Solusi Genangan</div><p>Lubang resapan biopori adalah lubang silindris vertikal berdiameter sekitar 10 cm dengan kedalaman 80 hingga 100 cm di dalam tanah. Lubang ini diisi sampah organik seperti daun kering dan sisa sayuran untuk memancing aktivitas mikroorganisme serta cacing tanah. Gerakan cacing akan membentuk rongga-rongga alami sehingga daya serap tanah terhadap air hujan meningkat tajam.</p><p>Di kawasan perkotaan padat seperti Bandung, halaman rumah yang tertutup semen membuat air hujan tidak sempat meresap dan langsung mengalir ke selokan hingga memicu banjir cileuncang. Dengan membuat 5 hingga 10 titik biopori di taman sekolah atau pekarangan rumah, warga sekaligus memperoleh dua manfaat sekaligus: mengurangi risiko genangan air dan menghasilkan pupuk kompos organik setelah sampah di dalam lubang terurai selama dua sampai tiga bulan.</p>",
+      "pertanyaan": "Ukuran lubang resapan biopori yang disebutkan dalam Teks 2 adalah ....",
+      "opsi": [
+        "Diameter 10 cm dan kedalaman 80–100 cm",
+        "Diameter 20 cm dan kedalaman 50 cm",
+        "Diameter 5 cm dan kedalaman 200 cm",
+        "Diameter 30 cm dan kedalaman 40–60 cm"
+      ],
+      "kunci": "A",
+      "pembahasan": "Kalimat pertama Teks 2 menyatakan diameter sekitar 10 cm dengan kedalaman 80 hingga 100 cm."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Sebab-Akibat",
+      "indikator_soal": "Menjelaskan hubungan sebab-akibat fungsi cacing tanah pada biopori.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Mengenal Biopori sebagai Solusi Genangan</div><p>Lubang resapan biopori adalah lubang silindris vertikal berdiameter sekitar 10 cm dengan kedalaman 80 hingga 100 cm di dalam tanah. Lubang ini diisi sampah organik seperti daun kering dan sisa sayuran untuk memancing aktivitas mikroorganisme serta cacing tanah. Gerakan cacing akan membentuk rongga-rongga alami sehingga daya serap tanah terhadap air hujan meningkat tajam.</p><p>Di kawasan perkotaan padat seperti Bandung, halaman rumah yang tertutup semen membuat air hujan tidak sempat meresap dan langsung mengalir ke selokan hingga memicu banjir cileuncang. Dengan membuat 5 hingga 10 titik biopori di taman sekolah atau pekarangan rumah, warga sekaligus memperoleh dua manfaat sekaligus: mengurangi risiko genangan air dan menghasilkan pupuk kompos organik setelah sampah di dalam lubang terurai selama dua sampai tiga bulan.</p>",
+      "pertanyaan": "Mengapa lubang biopori perlu diisi sampah organik seperti daun kering dan sisa sayuran?",
+      "opsi": [
+        "Agar lubang cepat tersumbat sehingga air tidak masuk",
+        "Untuk memancing aktivitas cacing tanah dan mikroorganisme pembuat rongga resapan",
+        "Supaya tanah berubah menjadi lapisan semen kedap air",
+        "Untuk menghambat terbentuknya pupuk kompos alami"
+      ],
+      "kunci": "B",
+      "pembahasan": "Sampah organik memancing mikroorganisme dan cacing tanah yang membentuk rongga alami untuk mempercepat penyerapan air hujan."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tersurat",
+      "indikator_soal": "Menemukan lama waktu penguraian sampah menjadi kompos pada Teks 2.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Mengenal Biopori sebagai Solusi Genangan</div><p>Lubang resapan biopori adalah lubang silindris vertikal berdiameter sekitar 10 cm dengan kedalaman 80 hingga 100 cm di dalam tanah. Lubang ini diisi sampah organik seperti daun kering dan sisa sayuran untuk memancing aktivitas mikroorganisme serta cacing tanah. Gerakan cacing akan membentuk rongga-rongga alami sehingga daya serap tanah terhadap air hujan meningkat tajam.</p><p>Di kawasan perkotaan padat seperti Bandung, halaman rumah yang tertutup semen membuat air hujan tidak sempat meresap dan langsung mengalir ke selokan hingga memicu banjir cileuncang. Dengan membuat 5 hingga 10 titik biopori di taman sekolah atau pekarangan rumah, warga sekaligus memperoleh dua manfaat sekaligus: mengurangi risiko genangan air dan menghasilkan pupuk kompos organik setelah sampah di dalam lubang terurai selama dua sampai tiga bulan.</p>",
+      "pertanyaan": "Menurut Teks 2, pupuk kompos organik dari lubang biopori dapat dihasilkan setelah sampah terurai selama ....",
+      "opsi": [
+        "1 sampai 2 minggu",
+        "1 bulan",
+        "2 sampai 3 bulan",
+        "1 tahun penuh"
+      ],
+      "kunci": "C",
+      "pembahasan": "Kalimat terakhir paragraf kedua Teks 2 menyebutkan waktu penguraian dua sampai tiga bulan."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Inferensi",
+      "indikator_soal": "Menyimpulkan dua manfaat utama biopori sesuai Teks 2.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Mengenal Biopori sebagai Solusi Genangan</div><p>Lubang resapan biopori adalah lubang silindris vertikal berdiameter sekitar 10 cm dengan kedalaman 80 hingga 100 cm di dalam tanah. Lubang ini diisi sampah organik seperti daun kering dan sisa sayuran untuk memancing aktivitas mikroorganisme serta cacing tanah. Gerakan cacing akan membentuk rongga-rongga alami sehingga daya serap tanah terhadap air hujan meningkat tajam.</p><p>Di kawasan perkotaan padat seperti Bandung, halaman rumah yang tertutup semen membuat air hujan tidak sempat meresap dan langsung mengalir ke selokan hingga memicu banjir cileuncang. Dengan membuat 5 hingga 10 titik biopori di taman sekolah atau pekarangan rumah, warga sekaligus memperoleh dua manfaat sekaligus: mengurangi risiko genangan air dan menghasilkan pupuk kompos organik setelah sampah di dalam lubang terurai selama dua sampai tiga bulan.</p>",
+      "pertanyaan": "Dua manfaat utama pembuatan biopori di lingkungan perkotaan yang padat adalah ....",
+      "opsi": [
+        "Menambah luas jalan raya dan mengurangi pohon",
+        "Mengurangi risiko genangan air dan menghasilkan pupuk kompos",
+        "Memperbanyak sampah plastik dan mencegah hujan",
+        "Menutup seluruh halaman dengan semen dan menghemat listrik"
+      ],
+      "kunci": "B",
+      "pembahasan": "Teks 2 menegaskan biopori mengurangi risiko genangan/banjir cileuncang dan menghasilkan kompos organik."
+    },
+    {
+      "no": 11,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Informasi - Evaluasi",
+      "indikator_soal": "Menilai kelogisan pernyataan berdasarkan Teks 2.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 2: Mengenal Biopori sebagai Solusi Genangan</div><p>Lubang resapan biopori adalah lubang silindris vertikal berdiameter sekitar 10 cm dengan kedalaman 80 hingga 100 cm di dalam tanah. Lubang ini diisi sampah organik seperti daun kering dan sisa sayuran untuk memancing aktivitas mikroorganisme serta cacing tanah. Gerakan cacing akan membentuk rongga-rongga alami sehingga daya serap tanah terhadap air hujan meningkat tajam.</p><p>Di kawasan perkotaan padat seperti Bandung, halaman rumah yang tertutup semen membuat air hujan tidak sempat meresap dan langsung mengalir ke selokan hingga memicu banjir cileuncang. Dengan membuat 5 hingga 10 titik biopori di taman sekolah atau pekarangan rumah, warga sekaligus memperoleh dua manfaat sekaligus: mengurangi risiko genangan air dan menghasilkan pupuk kompos organik setelah sampah di dalam lubang terurai selama dua sampai tiga bulan.</p>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan Teks 2.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Halaman rumah yang tertutup semen menurunkan kemampuan tanah menyerap air hujan.",
+        "Sampah plastik sangat baik dimasukkan ke dalam lubang biopori agar cepat terurai.",
+        "Banjir cileuncang dapat terjadi karena air hujan langsung mengalir ke selokan tanpa sempat meresap."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Semen menghambat resapan (Benar). Lubang biopori diisi sampah organik, bukan plastik (Salah). Air hujan langsung ke selokan memicu banjir cileuncang (Benar)."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Menemukan informasi spesifik hari libur layanan pada Teks 3.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Jadwal Layanan Taman Baca Kota</div><table><tr><th>Hari</th><th>Jam Operasional</th><th>Kegiatan Khusus</th></tr><tr><td>Selasa–Kamis</td><td>09.00–17.00 WIB</td><td>Layanan baca & pinjam buku umum</td></tr><tr><td>Jumat</td><td>09.00–16.00 WIB</td><td>Bedah buku remaja (14.00 WIB)</td></tr><tr><td>Sabtu–Minggu</td><td>08.00–18.00 WIB</td><td>Mendongeng anak & kelas literasi digital</td></tr><tr><td>Senin</td><td>Tutup</td><td>Perawatan koleksi dan katalogisasi</td></tr></table><p>Pendaftaran anggota baru gratis bagi seluruh pelajar dengan menunjukkan kartu pelajar yang masih berlaku. Setiap anggota diperbolehkan meminjam maksimal 3 buku selama 14 hari kalender.</p>",
+      "pertanyaan": "Pada hari apa Taman Baca Kota **tutup** untuk perawatan koleksi?",
+      "opsi": [
+        "Senin",
+        "Rabu",
+        "Jumat",
+        "Minggu"
+      ],
+      "kunci": "A",
+      "pembahasan": "Baris keempat tabel secara tersurat mencantumkan hari Senin tutup untuk perawatan koleksi dan katalogisasi."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Mengidentifikasi kegiatan khusus pada hari Jumat pukul 14.00 WIB.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Jadwal Layanan Taman Baca Kota</div><table><tr><th>Hari</th><th>Jam Operasional</th><th>Kegiatan Khusus</th></tr><tr><td>Selasa–Kamis</td><td>09.00–17.00 WIB</td><td>Layanan baca & pinjam buku umum</td></tr><tr><td>Jumat</td><td>09.00–16.00 WIB</td><td>Bedah buku remaja (14.00 WIB)</td></tr><tr><td>Sabtu–Minggu</td><td>08.00–18.00 WIB</td><td>Mendongeng anak & kelas literasi digital</td></tr><tr><td>Senin</td><td>Tutup</td><td>Perawatan koleksi dan katalogisasi</td></tr></table><p>Pendaftaran anggota baru gratis bagi seluruh pelajar dengan menunjukkan kartu pelajar yang masih berlaku. Setiap anggota diperbolehkan meminjam maksimal 3 buku selama 14 hari kalender.</p>",
+      "pertanyaan": "Jika seorang siswa ingin mengikuti kegiatan **bedah buku remaja**, ia sebaiknya datang pada hari ....",
+      "opsi": [
+        "Selasa",
+        "Kamis",
+        "Jumat",
+        "Sabtu"
+      ],
+      "kunci": "C",
+      "pembahasan": "Tabel menunjukkan kegiatan khusus bedah buku remaja berlangsung hari Jumat pukul 14.00 WIB."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Menghitung tanggal pengembalian maksimal buku pinjaman.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Jadwal Layanan Taman Baca Kota</div><table><tr><th>Hari</th><th>Jam Operasional</th><th>Kegiatan Khusus</th></tr><tr><td>Selasa–Kamis</td><td>09.00–17.00 WIB</td><td>Layanan baca & pinjam buku umum</td></tr><tr><td>Jumat</td><td>09.00–16.00 WIB</td><td>Bedah buku remaja (14.00 WIB)</td></tr><tr><td>Sabtu–Minggu</td><td>08.00–18.00 WIB</td><td>Mendongeng anak & kelas literasi digital</td></tr><tr><td>Senin</td><td>Tutup</td><td>Perawatan koleksi dan katalogisasi</td></tr></table><p>Pendaftaran anggota baru gratis bagi seluruh pelajar dengan menunjukkan kartu pelajar yang masih berlaku. Setiap anggota diperbolehkan meminjam maksimal 3 buku selama 14 hari kalender.</p>",
+      "pertanyaan": "Rina meminjam 2 buku pada tanggal 5 Mei. Sesuai aturan lama peminjaman pada Teks 3, batas akhir pengembalian buku tersebut adalah tanggal ....",
+      "opsi": [
+        "12 Mei",
+        "15 Mei",
+        "19 Mei",
+        "21 Mei"
+      ],
+      "kunci": "C",
+      "pembahasan": "Lama pinjam maksimal 14 hari kalender: $5 + 14 = 19$ Mei."
+    },
+    {
+      "no": 15,
+      "tipe": "PGK_MCMA",
+      "elemen": "Teks Informasi - Tabel",
+      "indikator_soal": "Memilih pernyataan akurat berdasarkan Teks 3.",
+      "indikator_rapor": "A.1.5",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 3: Jadwal Layanan Taman Baca Kota</div><table><tr><th>Hari</th><th>Jam Operasional</th><th>Kegiatan Khusus</th></tr><tr><td>Selasa–Kamis</td><td>09.00–17.00 WIB</td><td>Layanan baca & pinjam buku umum</td></tr><tr><td>Jumat</td><td>09.00–16.00 WIB</td><td>Bedah buku remaja (14.00 WIB)</td></tr><tr><td>Sabtu–Minggu</td><td>08.00–18.00 WIB</td><td>Mendongeng anak & kelas literasi digital</td></tr><tr><td>Senin</td><td>Tutup</td><td>Perawatan koleksi dan katalogisasi</td></tr></table><p>Pendaftaran anggota baru gratis bagi seluruh pelajar dengan menunjukkan kartu pelajar yang masih berlaku. Setiap anggota diperbolehkan meminjam maksimal 3 buku selama 14 hari kalender.</p>",
+      "pertanyaan": "Pilih pernyataan yang **sesuai** dengan aturan dan jadwal Taman Baca Kota! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Durasi buka terlama terjadi pada hari Sabtu dan Minggu (10 jam)",
+        "Pelajar membayar biaya pendaftaran anggota sebesar Rp10.000",
+        "Setiap anggota maksimal dapat meminjam 3 buku sekaligus",
+        "Pukul 16.30 WIB pada hari Jumat perpustakaan sudah tutup"
+      ],
+      "kunci": [
+        0,
+        2,
+        3
+      ],
+      "pembahasan": "Sabtu–Minggu buka 08.00–18.00 (10 jam, terlama). Pendaftaran gratis (opsi B salah). Maksimal 3 buku (Benar). Jumat tutup 16.00 sehingga 16.30 sudah tutup (Benar)."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Lintas Teks",
+      "indikator_soal": "Membandingkan tujuan utama Teks 1 dan Teks 2.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Persamaan tema utama antara Teks 1 (<em>Zero Waste</em> di Kantin) dan Teks 2 (Lubang Resapan Biopori) adalah ....",
+      "opsi": [
+        "Keduanya membahas jadwal peminjaman buku di perpustakaan",
+        "Keduanya menawarkan tindakan nyata untuk menjaga kebersihan dan kelestarian lingkungan perkotaan",
+        "Keduanya menceritakan kisah persahabatan di stasiun kereta",
+        "Keduanya melarang siswa beraktivitas di luar ruangan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Teks 1 fokus pengurangan sampah plastik, Teks 2 fokus resapan air dan kompos organik. Keduanya mengusung aksi nyata peduli lingkungan."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Kebahasaan",
+      "indikator_soal": "Menentukan kalimat fakta pada informasi teks.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Manakah di antara kalimat berikut yang merupakan **fakta** (dapat dibuktikan kebenarannya secara objektif)?",
+      "opsi": [
+        "Kantin sekolah kami adalah kantin paling indah di seluruh Indonesia.",
+        "Volume sampah plastik harian turun dari 42 kg menjadi 11 kg setelah tiga bulan.",
+        "Biopori merupakan penemuan yang paling luar biasa sepanjang sejarah manusia.",
+        "Membawa kotak makan dari rumah terasa sangat membosankan bagi remaja."
+      ],
+      "kunci": "B",
+      "pembahasan": "Opsi B memuat data angka terukur (42 kg menjadi 11 kg dalam 3 bulan) sehingga objektif dan dapat diverifikasi."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "elemen": "Teks Informasi - Kebahasaan",
+      "indikator_soal": "Menentukan kata baku yang tepat dalam konteks kalimat.",
+      "indikator_rapor": "A.1.5",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Kalimat di bawah ini yang menggunakan **ejaan dan kata baku** sesuai KBBI adalah ....",
+      "opsi": [
+        "Siswa diharapkan melakukan aktifitas olahraga setiap pagi sebelum belajar.",
+        "Praktek pemilahan sampah organik sudah berjalan efektif di sekolah.",
+        "Tim lingkungan melakukan analisis risiko banjir di sekitar area parkir.",
+        "Jadwal piket kantin sudah di ubah oleh pengurus OSIS."
+      ],
+      "kunci": "C",
+      "pembahasan": "Bentuk baku: *aktivitas* (bukan aktifitas), *praktik* (bukan praktek), *diubah* (serangkai sebagai awalan di-). Kata *analisis* dan *risiko* pada opsi C sudah baku."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Latar",
+      "indikator_soal": "Mengidentifikasi latar waktu dan suasana pada awal cerpen Teks 4.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Sepeda Tua di Gang Melati</div><p>Pagi masih berselimut kabut tipis ketika Raka menuntun sepeda ontel kakeknya keluar dari teras sempit. Rantai sepeda itu berderit pelan setiap kali pedalnya dikayuh, seolah ikut mengeluhkan tanjakan menuju sekolah. Sebenarnya, teman-teman sekelasnya sering menertawakan warna cat sepeda yang mulai pudar dan belnya yang sumbang.</p><p>Namun, Raka tak pernah berkecil hati. Di matanya, sepeda itu bukan sekadar besi tua, melainkan saksi perjuangan kakek mengantar ayah hingga lulus kuliah. Di tas punggungnya tersimpan gambar rancangan poster lomba lingkungan yang semalaman ia kerjakan. Begitu tiba di gerbang sekolah, Pak Arman—satpam ramah—tersenyum sambil berujar, 'Sepeda tua yang dirawat selalu sampai di tujuan, Nak.'</p>",
+      "pertanyaan": "Latar waktu dan cuaca pada kalimat pembuka cerpen <em>Sepeda Tua di Gang Melati</em> adalah ....",
+      "opsi": [
+        "Siang hari yang terik",
+        "Pagi hari yang berkabut tipis",
+        "Malam hari saat hujan deras",
+        "Sore hari menjelang senja"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kalimat pertama secara tersurat menyatakan 'Pagi masih berselimut kabut tipis'."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Penokohan",
+      "indikator_soal": "Menyimpulkan watak tokoh Raka berdasarkan sikapnya pada Teks 4.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Sepeda Tua di Gang Melati</div><p>Pagi masih berselimut kabut tipis ketika Raka menuntun sepeda ontel kakeknya keluar dari teras sempit. Rantai sepeda itu berderit pelan setiap kali pedalnya dikayuh, seolah ikut mengeluhkan tanjakan menuju sekolah. Sebenarnya, teman-teman sekelasnya sering menertawakan warna cat sepeda yang mulai pudar dan belnya yang sumbang.</p><p>Namun, Raka tak pernah berkecil hati. Di matanya, sepeda itu bukan sekadar besi tua, melainkan saksi perjuangan kakek mengantar ayah hingga lulus kuliah. Di tas punggungnya tersimpan gambar rancangan poster lomba lingkungan yang semalaman ia kerjakan. Begitu tiba di gerbang sekolah, Pak Arman—satpam ramah—tersenyum sambil berujar, 'Sepeda tua yang dirawat selalu sampai di tujuan, Nak.'</p>",
+      "pertanyaan": "Watak tokoh Raka yang paling menonjol dalam kutipan cerpen tersebut adalah ....",
+      "opsi": [
+        "Mudah tersinggung dan pemarah",
+        "Sombong dan suka memamerkan barang mahal",
+        "Tangguh, bersyukur, dan tidak mudah berkecil hati",
+        "Pemalas dan tidak peduli pada tugas sekolah"
+      ],
+      "kunci": "C",
+      "pembahasan": "Raka tetap percaya diri meski ditertawakan, menghargai kenangan kakek, dan tekun mengerjakan poster lomba semalaman."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Majas",
+      "indikator_soal": "Mengidentifikasi jenis majas pada kalimat 'rantai sepeda ikut mengeluhkan tanjakan'.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Sepeda Tua di Gang Melati</div><p>Pagi masih berselimut kabut tipis ketika Raka menuntun sepeda ontel kakeknya keluar dari teras sempit. Rantai sepeda itu berderit pelan setiap kali pedalnya dikayuh, seolah ikut mengeluhkan tanjakan menuju sekolah. Sebenarnya, teman-teman sekelasnya sering menertawakan warna cat sepeda yang mulai pudar dan belnya yang sumbang.</p><p>Namun, Raka tak pernah berkecil hati. Di matanya, sepeda itu bukan sekadar besi tua, melainkan saksi perjuangan kakek mengantar ayah hingga lulus kuliah. Di tas punggungnya tersimpan gambar rancangan poster lomba lingkungan yang semalaman ia kerjakan. Begitu tiba di gerbang sekolah, Pak Arman—satpam ramah—tersenyum sambil berujar, 'Sepeda tua yang dirawat selalu sampai di tujuan, Nak.'</p>",
+      "pertanyaan": "Kalimat <em>'Rantai sepeda itu berderit pelan, seolah ikut mengeluhkan tanjakan menuju sekolah'</em> menggunakan majas ....",
+      "opsi": [
+        "Hiperbola",
+        "Personifikasi",
+        "Ironi",
+        "Antitesis"
+      ],
+      "kunci": "B",
+      "pembahasan": "Personifikasi memberikan sifat atau perilaku manusia (mengeluh) kepada benda mati (rantai sepeda)."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Amanat",
+      "indikator_soal": "Menyimpulkan amanat tersirat dari ucapan Pak Arman pada Teks 4.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Sepeda Tua di Gang Melati</div><p>Pagi masih berselimut kabut tipis ketika Raka menuntun sepeda ontel kakeknya keluar dari teras sempit. Rantai sepeda itu berderit pelan setiap kali pedalnya dikayuh, seolah ikut mengeluhkan tanjakan menuju sekolah. Sebenarnya, teman-teman sekelasnya sering menertawakan warna cat sepeda yang mulai pudar dan belnya yang sumbang.</p><p>Namun, Raka tak pernah berkecil hati. Di matanya, sepeda itu bukan sekadar besi tua, melainkan saksi perjuangan kakek mengantar ayah hingga lulus kuliah. Di tas punggungnya tersimpan gambar rancangan poster lomba lingkungan yang semalaman ia kerjakan. Begitu tiba di gerbang sekolah, Pak Arman—satpam ramah—tersenyum sambil berujar, 'Sepeda tua yang dirawat selalu sampai di tujuan, Nak.'</p>",
+      "pertanyaan": "Pesan moral yang tersirat dari kalimat Pak Arman, <em>'Sepeda tua yang dirawat selalu sampai di tujuan, Nak'</em> adalah ....",
+      "opsi": [
+        "Barang bekas selalu lebih cepat rusak daripada barang baru",
+        "Kesederhanaan yang dijaga dengan ketekunan tetap dapat mengantarkan seseorang meraih tujuan",
+        "Setiap siswa wajib mengganti sepedanya setiap tahun",
+        "Menjadi satpam lebih mudah daripada menjadi pelajar"
+      ],
+      "kunci": "B",
+      "pembahasan": "Sepeda tua melambangkan keterbatasan/kesederhanaan, sedangkan dirawat sampai tujuan melambangkan ketekunan dan semangat pantang menyerah."
+    },
+    {
+      "no": 23,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Sastra - Evaluasi",
+      "indikator_soal": "Menilai kesesuaian isi peristiwa dengan teks cerpen Teks 4.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Sepeda Tua di Gang Melati</div><p>Pagi masih berselimut kabut tipis ketika Raka menuntun sepeda ontel kakeknya keluar dari teras sempit. Rantai sepeda itu berderit pelan setiap kali pedalnya dikayuh, seolah ikut mengeluhkan tanjakan menuju sekolah. Sebenarnya, teman-teman sekelasnya sering menertawakan warna cat sepeda yang mulai pudar dan belnya yang sumbang.</p><p>Namun, Raka tak pernah berkecil hati. Di matanya, sepeda itu bukan sekadar besi tua, melainkan saksi perjuangan kakek mengantar ayah hingga lulus kuliah. Di tas punggungnya tersimpan gambar rancangan poster lomba lingkungan yang semalaman ia kerjakan. Begitu tiba di gerbang sekolah, Pak Arman—satpam ramah—tersenyum sambil berujar, 'Sepeda tua yang dirawat selalu sampai di tujuan, Nak.'</p>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan cerpen <em>Sepeda Tua di Gang Melati</em>.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Sepeda ontel yang digunakan Raka merupakan milik kakeknya.",
+        "Raka meninggalkan poster lomba lingkungan di rumah karena takut rusak.",
+        "Pak Arman memberikan ucapan yang menyemangati Raka di gerbang sekolah."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Sepeda milik kakek (Benar). Poster tersimpan di tas punggungnya, bukan ditinggal (Salah). Pak Arman memberi semangat (Benar)."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Respons Emosional",
+      "indikator_soal": "Menyimpulkan perasaan yang dibangun penulis melalui konflik dan akhir kutipan Teks 4.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 4 (Cerpen): Sepeda Tua di Gang Melati</div><p>Pagi masih berselimut kabut tipis ketika Raka menuntun sepeda ontel kakeknya keluar dari teras sempit. Rantai sepeda itu berderit pelan setiap kali pedalnya dikayuh, seolah ikut mengeluhkan tanjakan menuju sekolah. Sebenarnya, teman-teman sekelasnya sering menertawakan warna cat sepeda yang mulai pudar dan belnya yang sumbang.</p><p>Namun, Raka tak pernah berkecil hati. Di matanya, sepeda itu bukan sekadar besi tua, melainkan saksi perjuangan kakek mengantar ayah hingga lulus kuliah. Di tas punggungnya tersimpan gambar rancangan poster lomba lingkungan yang semalaman ia kerjakan. Begitu tiba di gerbang sekolah, Pak Arman—satpam ramah—tersenyum sambil berujar, 'Sepeda tua yang dirawat selalu sampai di tujuan, Nak.'</p>",
+      "pertanyaan": "Perasaan pembaca yang paling mungkin muncul setelah membaca keseluruhan kutipan Teks 4 adalah ....",
+      "opsi": [
+        "Marah dan ingin membalas ejekan teman Raka",
+        "Haru dan termotivasi oleh keteguhan hati Raka",
+        "Takut menghadapi suasana pagi berkabut",
+        "Bingung karena tidak ada tokoh utama"
+      ],
+      "kunci": "B",
+      "pembahasan": "Keteguhan Raka menjaga peninggalan kakek dan semangat Pak Arman membangun rasa haru sekaligus inspirasi positif."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Latar)",
+      "indikator_soal": "Mengidentifikasi latar tempat yang tersurat dalam judul dan isi puisi Teks 5.",
+      "indikator_rapor": "A.1.3",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Senja di Stasiun Hall</div><p><em>Lampu-lampu peron menyala satu per satu,<br>memantul di genangan hujan sore tadi.<br>Peluit panjang membelah udara Bandung,<br>membawa rindu yang tak sempat terucap.<br><br>Koper usang bersandar di sudut bangku,<br>menunggu langkah yang pulang membawa cerita.<br>Waktu berlari secepat roda besi,<br>namun kenangan selalu duduk tenang di sini.</em></p>",
+      "pertanyaan": "Latar tempat dan waktu yang digambarkan dalam puisi <em>Senja di Stasiun Hall</em> adalah ....",
+      "opsi": [
+        "Bandara internasional pada pagi hari",
+        "Peron stasiun kereta api di Bandung pada sore/senja hari",
+        "Pelabuhan laut di Jakarta pada tengah malam",
+        "Pasar tradisional saat terik matahari"
+      ],
+      "kunci": "B",
+      "pembahasan": "Judul dan larik menyebut 'lampu-lampu peron', 'hujan sore tadi', 'peluit panjang membelah udara Bandung', dan 'roda besi' (kereta)."
+    },
+    {
+      "no": 26,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Citraan)",
+      "indikator_soal": "Mengidentifikasi jenis citraan pada larik pertama dan kedua puisi Teks 5.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Senja di Stasiun Hall</div><p><em>Lampu-lampu peron menyala satu per satu,<br>memantul di genangan hujan sore tadi.<br>Peluit panjang membelah udara Bandung,<br>membawa rindu yang tak sempat terucap.<br><br>Koper usang bersandar di sudut bangku,<br>menunggu langkah yang pulang membawa cerita.<br>Waktu berlari secepat roda besi,<br>namun kenangan selalu duduk tenang di sini.</em></p>",
+      "pertanyaan": "Larik <em>'Peluit panjang membelah udara Bandung'</em> paling dominan mengandung citraan (imaji) ....",
+      "opsi": [
+        "Penglihatan (visual)",
+        "Pendengaran (auditori)",
+        "Penciuman (olfaktori)",
+        "Pengecapan (gustatori)"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kata 'peluit panjang' berkaitan erat dengan bunyi sehingga memunculkan citraan pendengaran (auditori)."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Makna Kias)",
+      "indikator_soal": "Menafsirkan makna kias 'Waktu berlari secepat roda besi'.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Senja di Stasiun Hall</div><p><em>Lampu-lampu peron menyala satu per satu,<br>memantul di genangan hujan sore tadi.<br>Peluit panjang membelah udara Bandung,<br>membawa rindu yang tak sempat terucap.<br><br>Koper usang bersandar di sudut bangku,<br>menunggu langkah yang pulang membawa cerita.<br>Waktu berlari secepat roda besi,<br>namun kenangan selalu duduk tenang di sini.</em></p>",
+      "pertanyaan": "Makna kias dari larik <em>'Waktu berlari secepat roda besi'</em> pada bait kedua adalah ....",
+      "opsi": [
+        "Roda kereta api selalu terbuat dari kayu",
+        "Waktu terasa berjalan sangat cepat seperti laju kereta api",
+        "Penumpang di peron senang berlari mengejar jam dinding",
+        "Kereta api berhenti beroperasi ketika hari sudah gelap"
+      ],
+      "kunci": "B",
+      "pembahasan": "Larik tersebut membandingkan cepatnya berlalunya waktu dengan kecepatan roda kereta api (roda besi)."
+    },
+    {
+      "no": 28,
+      "tipe": "PG",
+      "elemen": "Teks Sastra - Puisi (Suasana)",
+      "indikator_soal": "Menyimpulkan suasana emosional yang mendominasi puisi Teks 5.",
+      "indikator_rapor": "A.1.4",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Senja di Stasiun Hall</div><p><em>Lampu-lampu peron menyala satu per satu,<br>memantul di genangan hujan sore tadi.<br>Peluit panjang membelah udara Bandung,<br>membawa rindu yang tak sempat terucap.<br><br>Koper usang bersandar di sudut bangku,<br>menunggu langkah yang pulang membawa cerita.<br>Waktu berlari secepat roda besi,<br>namun kenangan selalu duduk tenang di sini.</em></p>",
+      "pertanyaan": "Suasana yang paling terasa dalam puisi <em>Senja di Stasiun Hall</em> adalah ....",
+      "opsi": [
+        "Gembira dan riuh",
+        "Syadu, rindu, dan penuh kenangan",
+        "Cemas dan mencekam",
+        "Lucu dan santai"
+      ],
+      "kunci": "B",
+      "pembahasan": "Diksi seperti 'senja', 'genangan hujan', 'rindu yang tak sempat terucap', dan 'kenangan duduk tenang' membangun suasana syahdu dan penuh kenangan."
+    },
+    {
+      "no": 29,
+      "tipe": "PGK_MCMA",
+      "elemen": "Teks Sastra - Puisi (Apresiasi)",
+      "indikator_soal": "Memilih pernyataan tepat mengenai unsur intrinsik puisi Teks 5.",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Teks 5 (Puisi): Senja di Stasiun Hall</div><p><em>Lampu-lampu peron menyala satu per satu,<br>memantul di genangan hujan sore tadi.<br>Peluit panjang membelah udara Bandung,<br>membawa rindu yang tak sempat terucap.<br><br>Koper usang bersandar di sudut bangku,<br>menunggu langkah yang pulang membawa cerita.<br>Waktu berlari secepat roda besi,<br>namun kenangan selalu duduk tenang di sini.</em></p>",
+      "pertanyaan": "Pilih pernyataan yang **benar** mengenai puisi <em>Senja di Stasiun Hall</em>! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Terdapat majas personifikasi pada larik 'kenangan selalu duduk tenang di sini'",
+        "Terdapat citraan penglihatan pada larik 'Lampu-lampu peron menyala satu per satu'",
+        "Puisi tersebut sepenuhnya menggunakan kalimat perintah",
+        "Tema utama puisi berkisar pada pertemuan, perpisahan, dan kenangan di stasiun"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "'Kenangan duduk tenang' adalah personifikasi (Benar). 'Lampu-lampu menyala' adalah visual (Benar). Tidak ada kalimat perintah (Salah). Tema tentang kenangan perjalanan/perpisahan (Benar)."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Teks Sastra - Perbandingan",
+      "indikator_soal": "Membandingkan bentuk penyajian Teks 4 (cerpen) dan Teks 5 (puisi).",
+      "indikator_rapor": "A.1.5",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** mengenai perbandingan Teks 4 dan Teks 5.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Teks 4 disajikan dalam bentuk paragraf naratif (prosa), sedangkan Teks 5 dalam bentuk bait dan larik.",
+        "Baik Teks 4 maupun Teks 5 menggunakan bahasa kias untuk memperindah penyampaian makna.",
+        "Teks 5 berisi data statistik resmi jumlah penumpang kereta api di Kota Bandung."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Perbedaan prosa dan puisi benar. Keduanya memakai majas/bahasa kias (Benar). Teks 5 adalah puisi sastra tanpa data statistik (Salah)."
+    }
+  ]
+}
