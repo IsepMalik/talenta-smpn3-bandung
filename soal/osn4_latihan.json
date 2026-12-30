@@ -1,0 +1,107 @@
+{
+  "id": "osn4_latihan",
+  "judul": "Latihan Soal OSN 4 SMP",
+  "durasi_menit": 5,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Latihan - Bilangan",
+      "indikator_soal": "Memahami pengerjaan soal PG bilangan berpangkat pada sesi latihan OSN 4.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Hasil dari $2^4 - 3^2$ adalah ....",
+      "opsi": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "kunci": "B",
+      "pembahasan": "$2^4 = 16$ dan $3^2 = 9$, sehingga $16 - 9 = 7$."
+    },
+    {
+      "no": 2,
+      "tipe": "PGK_MCMA",
+      "elemen": "Latihan - IPA",
+      "indikator_soal": "Memilih lebih dari satu jawaban benar tentang perubahan wujud zat.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Perubahan wujud zat yang **menyerap kalor** ditunjukkan oleh peristiwa .... (Pilih semua jawaban benar)",
+      "opsi": [
+        "Es mencair menjadi air",
+        "Air membeku menjadi es",
+        "Air menguap menjadi uap air",
+        "Uap air mengembun menjadi titik air"
+      ],
+      "kunci": [
+        0,
+        2
+      ],
+      "pembahasan": "Mencair (padat ke cair) dan menguap (cair ke gas) membutuhkan/menyerap kalor. Membeku dan mengembun melepaskan kalor."
+    },
+    {
+      "no": 3,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Latihan - IPS",
+      "indikator_soal": "Menentukan Benar atau Salah pada pernyataan geografi dasar Indonesia.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** untuk setiap pernyataan tentang letak geografis Indonesia berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Indonesia terletak di antara Benua Asia dan Benua Australia.",
+        "Seluruh wilayah Indonesia berada pada satu zona waktu, yaitu WIB.",
+        "Secara astronomis Indonesia berada di daerah beriklim tropis."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Pernyataan 1 benar (posisi silang Asia-Australia). Pernyataan 2 salah karena Indonesia memiliki 3 zona waktu (WIB, WITA, WIT). Pernyataan 3 benar (6°LU–11°LS)."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Latihan - Geometri",
+      "indikator_soal": "Membaca diagram SVG segitiga siku-siku pada sesi latihan OSN 4.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "<div class='stimulus-title'>Segitiga Siku-Siku</div><svg viewBox='0 0 260 150' style='max-width:260px;height:auto;display:block;margin:8px auto;'><polygon points='40,120 200,120 40,30' fill='#eff6ff' stroke='#1e3a8a' stroke-width='2.5'/><polyline points='40,104 56,104 56,120' fill='none' stroke='#1e3a8a' stroke-width='1.8'/><text x='110' y='138' font-size='13' fill='#0f172a' text-anchor='middle'>12 cm</text><text x='18' y='80' font-size='13' fill='#0f172a' text-anchor='middle'>5 cm</text><text x='132' y='68' font-size='13' fill='#dc2626' font-weight='bold'>?</text></svg>",
+      "pertanyaan": "Panjang sisi miring segitiga siku-siku pada gambar adalah ....",
+      "opsi": [
+        "11 cm",
+        "13 cm",
+        "15 cm",
+        "17 cm"
+      ],
+      "kunci": "B",
+      "pembahasan": "Teorema Pythagoras: $\\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13$ cm."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "elemen": "Latihan - Navigasi",
+      "indikator_soal": "Memahami fungsi tombol Ragu-ragu dan Daftar Soal pada CBT TALENTA.",
+      "indikator_rapor": "Latihan",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Jika kamu masih ragu pada suatu soal dan ingin meninjaunya kembali sebelum waktu habis, langkah yang paling tepat adalah ....",
+      "opsi": [
+        "Keluar dari layar penuh dan membuka tab baru",
+        "Menutup browser lalu login ulang dari awal",
+        "Menandai kotak Ragu-ragu lalu melanjutkan ke soal berikutnya",
+        "Menekan tombol Selesai Ujian lebih cepat"
+      ],
+      "kunci": "C",
+      "pembahasan": "Fitur Ragu-ragu menandai nomor soal berwarna kuning di Daftar Soal sehingga mudah dikunjungi kembali tanpa memicu pelanggaran anti-cheat."
+    }
+  ]
+}

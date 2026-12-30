@@ -1,0 +1,598 @@
+{
+  "id": "osn4_ips",
+  "judul": "Penjaringan Talenta OSN 4 - IPS SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Geografi - Peta & Skala",
+      "indikator_soal": "Menghitung jarak sebenarnya dan skala peta yang diperbesar.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Jarak kota A dan B pada peta berskala 1 : 500.000 adalah 6 cm. Jika peta tersebut diperbesar sehingga jarak A–B menjadi 15 cm, maka skala peta baru adalah ....",
+      "opsi": [
+        "1 : 200.000",
+        "1 : 250.000",
+        "1 : 300.000",
+        "1 : 1.250.000"
+      ],
+      "kunci": "A",
+      "pembahasan": "Jarak sebenarnya = 6 × 500.000 = 3.000.000 cm (30 km). Skala baru = 15 : 3.000.000 = 1 : 200.000."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "elemen": "Geografi - Letak & Zona Waktu",
+      "indikator_soal": "Menghitung perbedaan waktu antarwilayah di Indonesia.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pesawat berangkat dari Bandung (WIB, 105°BT) pukul 08.00 WIB menuju Jayapura (WIT, 135°BT) dengan lama penerbangan 5 jam 30 menit. Pesawat tiba di Jayapura pada pukul ....",
+      "opsi": [
+        "13.30 WIT",
+        "14.30 WIT",
+        "15.30 WIT",
+        "16.30 WIT"
+      ],
+      "kunci": "C",
+      "pembahasan": "Tiba waktu Bandung = 08.00 + 5 jam 30 menit = 13.30 WIB. Selisih WIB ke WIT = +2 jam. Maka tiba pukul 13.30 + 2 = 15.30 WIT."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "elemen": "Geografi - Cuaca & Iklim",
+      "indikator_soal": "Menjelaskan gradien suhu terhadap ketinggian (Hukum Braak).",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Suhu udara di pantai (0 mdpl) adalah 29°C. Berdasarkan rumus gradien termal (turun 0,6°C setiap kenaikan 100 m), perkiraan suhu di puncak pegunungan setinggi 1.500 mdpl adalah ....",
+      "opsi": [
+        "18°C",
+        "20°C",
+        "22°C",
+        "24°C"
+      ],
+      "kunci": "B",
+      "pembahasan": "Penurunan suhu = $\\frac{1500}{100} \\times 0{,}6 = 9°\\text{C}$. Suhu puncak = $29 - 9 = 20°\\text{C}$."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Geografi - Kependudukan",
+      "indikator_soal": "Menganalisis bentuk piramida penduduk ekspansif dan implikasinya.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Skema Piramida Penduduk Negara X</div><svg viewBox='0 0 320 160' style='max-width:320px;height:auto;display:block;margin:8px auto;'><line x1='160' y1='15' x2='160' y2='140' stroke='#0f172a' stroke-width='2'/><rect x='145' y='25' width='15' height='14' fill='#2563eb'/><rect x='160' y='25' width='15' height='14' fill='#ec4899'/><rect x='125' y='45' width='35' height='14' fill='#2563eb'/><rect x='160' y='45' width='35' height='14' fill='#ec4899'/><rect x='100' y='65' width='60' height='14' fill='#2563eb'/><rect x='160' y='65' width='60' height='14' fill='#ec4899'/><rect x='75' y='85' width='85' height='14' fill='#2563eb'/><rect x='160' y='85' width='85' height='14' fill='#ec4899'/><rect x='45' y='105' width='115' height='14' fill='#2563eb'/><rect x='160' y='105' width='115' height='14' fill='#ec4899'/><text x='105' y='152' font-size='11' text-anchor='middle'>Laki-laki</text><text x='215' y='152' font-size='11' text-anchor='middle'>Perempuan</text><text x='275' y='36' font-size='10'>65+ th</text><text x='285' y='116' font-size='10'>0-14 th</text></svg>",
+      "pertanyaan": "Bentuk piramida penduduk di atas menunjukkan bahwa kebijakan prioritas Negara X sebaiknya diarahkan pada ....",
+      "opsi": [
+        "Penambahan panti jompo karena jumlah lansia mendominasi",
+        "Penyediaan fasilitas pendidikan dasar dan lapangan kerja baru",
+        "Pengurangan sekolah dasar karena angka kelahiran mendekati nol",
+        "Impor tenaga kerja besar-besaran akibat kurangnya penduduk muda"
+      ],
+      "kunci": "B",
+      "pembahasan": "Piramida ekspansif (alas lebar, puncak runcing) menandakan angka kelahiran tinggi dan dominasi usia muda, sehingga negara perlu memperluas sekolah serta membuka lapangan kerja."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "elemen": "Geografi - Litosfer & Mitigasi",
+      "indikator_soal": "Menjelaskan dampak pertemuan lempeng tektonik di Indonesia.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Indonesia berada pada pertemuan tiga lempeng besar dunia (Indo-Australia, Eurasia, dan Pasifik). Dampak positif dari kondisi geologis tersebut adalah ....",
+      "opsi": [
+        "Bebas dari ancaman gempa bumi dan erupsi gunung api",
+        "Memiliki tanah vulkanik yang subur serta potensi energi panas bumi tinggi",
+        "Curah hujan sangat rendah sepanjang tahun di seluruh pulau",
+        "Seluruh wilayah berupa dataran rendah aluvial tanpa pegunungan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Zona subduksi memicu terbentuknya gunung api (Ring of Fire) yang di sisi negatif rawan gempa/erupsi, tetapi di sisi positif menyuburkan tanah (abu vulkanik) dan kaya panas bumi (geotermal)."
+    },
+    {
+      "no": 6,
+      "tipe": "PGK_MCMA",
+      "elemen": "Geografi - Sumber Daya & ASEAN",
+      "indikator_soal": "Mengidentifikasi karakteristik geografis dan sumber daya negara ASEAN.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pilih pernyataan yang **benar** mengenai karakteristik negara-negara di kawasan Asia Tenggara (ASEAN)! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Laos merupakan satu-satunya negara ASEAN yang tidak memiliki garis pantai (landlocked)",
+        "Singapura mengandalkan sektor jasa keuangan, perdagangan, dan pelabuhan transit",
+        "Filipina dan Indonesia sama-sama merupakan negara kepulauan yang dilalui jalur gunung api Pasifik",
+        "Brunei Darussalam merupakan negara dengan luas wilayah terbesar di ASEAN"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Laos memang landlocked (Benar), Singapura unggul jasa & pelabuhan (Benar), Indonesia-Filipina negara kepulauan di Ring of Fire (Benar). Negara terluas di ASEAN adalah Indonesia, bukan Brunei (Salah)."
+    },
+    {
+      "no": 7,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Geografi - Interaksi Keruangan",
+      "indikator_soal": "Menilai pernyataan tentang faktor interaksi antarruang (Ullman).",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada pernyataan interaksi antarruang berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Daerah surplus sayuran berinteraksi dengan daerah surplus ikan merupakan contoh saling melengkapi (complementarity).",
+        "Keberadaan alternatif pemasok barang dari daerah lebih dekat disebut kesempatan antara (intervening opportunity).",
+        "Pembangunan jalan tol yang lancar justru menurunkan kemudahan transfer (transferability) barang."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Perbedaan komoditas memicu complementarity (Benar). Alternatif wilayah pemasok lebih dekat adalah intervening opportunity (Benar). Jalan tol mempermudah dan mempercepat transferability (Salah)."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "elemen": "Sosiologi - Interaksi Sosial",
+      "indikator_soal": "Membedakan bentuk interaksi sosial asosiatif dan disosiatif.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Dua tim OSIS sekolah yang berbeda pendapat akhirnya sepakat menyelesaikan sengketa dengan bantuan kepala sekolah sebagai pihak ketiga yang putusannya wajib ditaati kedua belah pihak. Bentuk akomodasi tersebut adalah ....",
+      "opsi": [
+        "Mediasi",
+        "Arbitrasi",
+        "Kompromi",
+        "Toleransi"
+      ],
+      "kunci": "B",
+      "pembahasan": "Arbitrasi melibatkan pihak ketiga yang berwenang memberikan keputusan mengikat. Jika pihak ketiga hanya menjadi penasihat/perantara tanpa memutus, disebut mediasi."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "elemen": "Sosiologi - Nilai & Norma",
+      "indikator_soal": "Mengklasifikasikan jenis norma sosial berdasarkan daya ikatnya.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Seorang warga yang mencuri motor diancam hukuman penjara sesuai KUHP, sedangkan orang yang makan sambil berdecak hanya mendapat teguran ringan. Kedua perilaku tersebut berturut-turut melanggar norma ....",
+      "opsi": [
+        "Kesopanan dan hukum",
+        "Hukum dan cara (usage)",
+        "Kebiasaan (folkways) dan adat (custom)",
+        "Agama dan kesusilaan"
+      ],
+      "kunci": "B",
+      "pembahasan": "Pencurian melanggar norma hukum (sanksi tegas negara/KUHP). Makan berdecak melanggar norma cara (usage) dengan sanksi ringan berupa teguran/cemoohan."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "elemen": "Sosiologi - Lembaga Sosial",
+      "indikator_soal": "Menentukan fungsi laten dan manifes lembaga pendidikan.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Fungsi **laten** (tidak disadari/sekunder) dari lembaga pendidikan sekolah adalah ....",
+      "opsi": [
+        "Mengajarkan literasi, numerasi, dan keterampilan akademik",
+        "Menunda usia perkawinan dan memperpanjang masa ketergantungan anak pada orang tua",
+        "Memberikan ijazah sebagai syarat melanjutkan jenjang pendidikan",
+        "Menanamkan disiplin dan tata tertib sekolah"
+      ],
+      "kunci": "B",
+      "pembahasan": "Fungsi manifes adalah tujuan utama yang disadari (mengajar, ijazah, disiplin). Fungsi laten mencakup menunda usia kerja/kawin dan memperpanjang masa ketergantungan remaja."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "elemen": "Sosiologi - Mobilitas Sosial",
+      "indikator_soal": "Mengidentifikasi jenis mobilitas sosial vertikal dan horizontal.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Bu Rina yang sebelumnya menjabat sebagai guru mata pelajaran di SMP Negeri 3 Bandung kemudian dipromosikan menjadi Kepala Sekolah di SMP lain. Perubahan status tersebut termasuk mobilitas ....",
+      "opsi": [
+        "Vertikal naik (social climbing)",
+        "Vertikal turun (social sinking)",
+        "Horizontal intragenerasi",
+        "Geografis tanpa perubahan status"
+      ],
+      "kunci": "A",
+      "pembahasan": "Naik jabatan dari guru menjadi kepala sekolah meningkatkan status dan kedudukan sosial, sehingga termasuk mobilitas vertikal naik (social climbing)."
+    },
+    {
+      "no": 12,
+      "tipe": "PGK_MCMA",
+      "elemen": "Sosiologi - Pluralitas & Integrasi",
+      "indikator_soal": "Menganalisis faktor pendorong dan penghambat integrasi sosial.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pilih faktor-faktor yang **mempercepat** terwujudnya integrasi sosial dalam masyarakat majemuk! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Sikap toleransi terhadap perbedaan suku, agama, dan budaya",
+        "Kesempatan yang seimbang dalam bidang ekonomi",
+        "Sikap etnosentrisme yang menganggap budaya sendiri paling unggul",
+        "Adanya perkawinan campuran (amalgamasi)"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "Toleransi, keadilan ekonomi, dan amalgamasi mempercepat integrasi. Etnosentrisme berlebihan justru memicu konflik dan menghambat integrasi (opsi C salah)."
+    },
+    {
+      "no": 13,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Sosiologi - Konflik Sosial",
+      "indikator_soal": "Menilai pernyataan tentang dampak positif dan negatif konflik sosial.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada setiap pernyataan tentang konflik sosial berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Konflik sosial yang dikelola dengan baik dapat memicu lahirnya norma baru.",
+        "Konflik dapat memperkuat solidaritas internal di dalam kelompok yang sedang bersaing.",
+        "Setiap konflik sosial di masyarakat selalu berakhir dengan kerusuhan fisik."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Konflik konstruktif melahirkan kesepakatan/norma baru (Benar) dan mempererat solidaritas kelompok dalam (Benar). Banyak konflik selesai secara damai melalui negosiasi/mediasi (Salah)."
+    },
+    {
+      "no": 14,
+      "tipe": "PG",
+      "elemen": "Sosiologi - Penyimpangan Sosial",
+      "indikator_soal": "Membedakan agen sosialisasi primer dan sekunder.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L1",
+      "stimulus": "",
+      "pertanyaan": "Agen sosialisasi **primer** yang pertama kali membentuk kepribadian dasar dan nilai moral seorang anak adalah ....",
+      "opsi": [
+        "Sekolah",
+        "Media massa",
+        "Keluarga",
+        "Kelompok sebaya"
+      ],
+      "kunci": "C",
+      "pembahasan": "Keluarga adalah agen sosialisasi primer pertama bagi anak sebelum mengenal sekolah, teman sebaya, dan media massa (agen sekunder)."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "elemen": "Sejarah - Masa Praaksara",
+      "indikator_soal": "Mengidentifikasi ciri kehidupan masyarakat pada masa bercocok tanam (Neolitikum).",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Ciri utama perubahan revolusioner masyarakat Indonesia pada masa bercocok tanam (Neolitikum) adalah ....",
+      "opsi": [
+        "Hidup berpindah-pindah (nomaden) dengan mengumpulkan makanan",
+        "Menghasilkan makanan sendiri (food producing) dan menetap (sedenter)",
+        "Menggunakan alat batu kasar yang belum diasah (paleolitikum)",
+        "Sudah mengenal sistem tulisan aksara Pallawa"
+      ],
+      "kunci": "B",
+      "pembahasan": "Masa Neolitikum ditandai transisi dari food gathering ke food producing, permukiman menetap (sedenter), serta alat batu yang sudah diasah halus (kapak persegi dan lonjong)."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "elemen": "Sejarah - Kerajaan Hindu-Buddha",
+      "indikator_soal": "Menganalisis faktor kejayaan Kerajaan Sriwijaya sebagai negara maritim.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Letak strategis Sriwijaya yang mendorong kejayaannya sebagai pusat perdagangan dan pendidikan Buddha di Asia Tenggara adalah penguasaannya atas jalur ....",
+      "opsi": [
+        "Selat Malaka dan jalur pelayaran India–Tiongkok",
+        "Selat Bering menuju Benua Amerika",
+        "Terusan Suez menuju Laut Tengah",
+        "Jalur darat trans-Siberia"
+      ],
+      "kunci": "A",
+      "pembahasan": "Sriwijaya mengendalikan Selat Malaka dan Selat Sunda, dua jalur laut vital yang menghubungkan perdagangan antara India dan Tiongkok."
+    },
+    {
+      "no": 17,
+      "tipe": "PG",
+      "elemen": "Sejarah - Kerajaan Islam",
+      "indikator_soal": "Mengurutkan penyebaran Islam melalui jalur perdagangan, pendidikan, dan kesenian.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Bukti arkeologis tertua yang menunjukkan keberadaan kerajaan Islam pertama di Indonesia (Samudera Pasai) adalah ....",
+      "opsi": [
+        "Batu nisan Sultan Malik as-Saleh (1297)",
+        "Prasasti Yupa dari Kutai",
+        "Candi Borobudur di Magelang",
+        "Prasasti Ciaruteun di Bogor"
+      ],
+      "kunci": "A",
+      "pembahasan": "Batu nisan Sultan Malik as-Saleh berangka tahun 1297 menjadi bukti kuat keberadaan Kesultanan Samudera Pasai di Aceh. Yupa, Borobudur, dan Ciaruteun berasal dari era Hindu-Buddha."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "elemen": "Sejarah - Kolonialisme & Perlawanan",
+      "indikator_soal": "Menganalisis latar belakang dan dampak kebijakan Tanam Paksa (Cultuurstelsel).",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Linimasa Periode Kebijakan Kolonial di Indonesia</div><svg viewBox='0 0 380 105' style='max-width:380px;height:auto;display:block;margin:8px auto;'><line x1='20' y1='50' x2='360' y2='50' stroke='#1e3a8a' stroke-width='3'/><circle cx='50' cy='50' r='7' fill='#dc2626'/><text x='50' y='30' font-size='10' text-anchor='middle' font-weight='bold'>1602</text><text x='50' y='74' font-size='9' text-anchor='middle'>VOC</text><circle cx='145' cy='50' r='7' fill='#2563eb'/><text x='145' y='30' font-size='10' text-anchor='middle' font-weight='bold'>1830</text><text x='145' y='74' font-size='9' text-anchor='middle'>Tanam Paksa</text><circle cx='245' cy='50' r='7' fill='#16a34a'/><text x='245' y='30' font-size='10' text-anchor='middle' font-weight='bold'>1870</text><text x='245' y='74' font-size='9' text-anchor='middle'>Pintu Terbuka</text><circle cx='335' cy='50' r='7' fill='#9333ea'/><text x='335' y='30' font-size='10' text-anchor='middle' font-weight='bold'>1901</text><text x='335' y='74' font-size='9' text-anchor='middle'>Politik Etis</text></svg>",
+      "pertanyaan": "Tujuan utama penerapan kebijakan Tanam Paksa oleh Johannes van den Bosch pada tahun 1830 adalah ....",
+      "opsi": [
+        "Meningkatkan kesejahteraan petani pribumi di Jawa",
+        "Menutup kekosongan kas negara Belanda akibat Perang Jawa dan pemisahan Belgia",
+        "Memberikan hak otonomi penuh kepada kerajaan-kerajaan lokal",
+        "Menghapuskan pajak tanah di seluruh Hindia Belanda"
+      ],
+      "kunci": "B",
+      "pembahasan": "Belanda mengalami krisis keuangan berat pasca Perang Diponegoro/Jawa (1825–1830) dan revolusi kemerdekaan Belgia, sehingga Van den Bosch mewajibkan penanaman komoditas ekspor."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "elemen": "Sejarah - Pergerakan Nasional",
+      "indikator_soal": "Menentukan makna strategis Sumpah Pemuda 1928 dan Trias Van Deventer.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Dampak utama dari program **edukasi** dalam Politik Etis (1901) bagi perjuangan bangsa Indonesia adalah ....",
+      "opsi": [
+        "Berakhirnya seluruh praktik kerja paksa tanpa perlawanan",
+        "Lahirnya golongan terpelajar yang memelopori pergerakan nasional modern",
+        "Dihapusnya monopoli perdagangan Belanda di Nusantara",
+        "Kembalinya kekuasaan penuh raja-raja lokal tanpa campur tangan Belanda"
+      ],
+      "kunci": "B",
+      "pembahasan": "Program edukasi melahirkan kaum cendekiawan bumiputera (seperti pendiri Budi Utomo, SI, dan tokoh Sumpah Pemuda) yang mengubah strategi perjuangan menjadi organisasi modern."
+    },
+    {
+      "no": 20,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Sejarah - Kemerdekaan & Reformasi",
+      "indikator_soal": "Menilai fakta sejarah sekitar Proklamasi 1945 hingga Reformasi 1998.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada pernyataan sejarah modern Indonesia berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Peristiwa Rengasdengklok bertujuan menjauhkan Soekarno-Hatta dari pengaruh Jepang agar segera memproklamasikan kemerdekaan.",
+        "Konferensi Meja Bundar (KMB) 1949 berlangsung di kota Bandung, Indonesia.",
+        "Salah satu agenda utama Gerakan Reformasi 1998 adalah pemberantasan KKN."
+      ],
+      "kunci": [
+        0,
+        1,
+        0
+      ],
+      "pembahasan": "Rengasdengklok dilakukan golongan muda agar proklamasi tidak terpengaruh Jepang (Benar). KMB dilaksanakan di Den Haag, Belanda (Salah). Pemberantasan KKN adalah agenda utama Reformasi 1998 (Benar)."
+    },
+    {
+      "no": 21,
+      "tipe": "PG",
+      "elemen": "Sejarah - Kemerdekaan",
+      "indikator_soal": "Mengidentifikasi peran PPKI pada sidang tanggal 18 Agustus 1945.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Keputusan penting sidang **pertama PPKI** pada 18 Agustus 1945 adalah ....",
+      "opsi": [
+        "Membentuk 12 kementerian dan 8 provinsi",
+        "Mengesahkan UUD 1945 serta memilih Soekarno dan Hatta sebagai Presiden dan Wakil Presiden",
+        "Membentuk Tentara Keamanan Rakyat (TKR)",
+        "Menandatangani Perjanjian Linggarjati"
+      ],
+      "kunci": "B",
+      "pembahasan": "Sidang PPKI I (18 Agustus 1945) mengesahkan UUD 1945, memilih Presiden Soekarno & Wapres Hatta, dan membentuk Komite Nasional sementara. Pembagian 8 provinsi dilakukan pada sidang kedua (19 Agustus 1945)."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "elemen": "Ekonomi - Kelangkaan & Biaya Peluang",
+      "indikator_soal": "Menghitung biaya peluang (opportunity cost) dari pilihan ekonomi.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Andi memiliki waktu luang sore hari dengan tiga pilihan: (1) bekerja paruh waktu mendapat Rp75.000, (2) membantu usaha kue tetangga mendapat Rp60.000, atau (3) istirahat di rumah. Jika Andi memilih bekerja paruh waktu, **biaya peluang** yang dikorbankan adalah ....",
+      "opsi": [
+        "Rp15.000",
+        "Rp60.000",
+        "Rp75.000",
+        "Rp135.000"
+      ],
+      "kunci": "B",
+      "pembahasan": "Biaya peluang adalah nilai alternatif terbaik kedua yang tidak dipilih. Karena Andi memilih opsi Rp75.000, alternatif terbaik yang dikorbankan adalah Rp60.000."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "elemen": "Ekonomi - Permintaan & Penawaran",
+      "indikator_soal": "Menentukan harga dan jumlah keseimbangan pasar dari tabel.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Jadwal Permintaan dan Penawaran Jeruk per Hari</div><table><tr><th>Harga (Rp/kg)</th><th>Permintaan (kg)</th><th>Penawaran (kg)</th></tr><tr><td>12.000</td><td>80</td><td>40</td></tr><tr><td>15.000</td><td>60</td><td>60</td></tr><tr><td>18.000</td><td>40</td><td>80</td></tr><tr><td>21.000</td><td>20</td><td>100</td></tr></table>",
+      "pertanyaan": "Berdasarkan tabel, pada harga Rp18.000/kg terjadi kondisi pasar berupa ....",
+      "opsi": [
+        "Keseimbangan pasar",
+        "Kelebihan permintaan (shortage) sebesar 40 kg",
+        "Kelebihan penawaran (surplus) sebesar 40 kg",
+        "Kelangkaan total karena tidak ada penjual"
+      ],
+      "kunci": "C",
+      "pembahasan": "Pada harga Rp18.000/kg, penawaran (80 kg) lebih besar daripada permintaan (40 kg), sehingga terjadi kelebihan penawaran (surplus) sebesar 80 − 40 = 40 kg."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "elemen": "Ekonomi - Kurva Pasar",
+      "indikator_soal": "Menganalisis pergeseran kurva permintaan akibat kenaikan pendapatan.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Pergeseran Kurva Permintaan</div><svg viewBox='0 0 320 175' style='max-width:320px;height:auto;display:block;margin:8px auto;'><line x1='50' y1='145' x2='290' y2='145' stroke='#0f172a' stroke-width='2'/><line x1='50' y1='20' x2='50' y2='145' stroke='#0f172a' stroke-width='2'/><line x1='80' y1='40' x2='200' y2='130' stroke='#64748b' stroke-width='2.2'/><line x1='130' y1='40' x2='250' y2='130' stroke='#dc2626' stroke-width='2.5'/><line x1='80' y1='130' x2='230' y2='35' stroke='#1d4ed8' stroke-width='2.2'/><text x='204' y='136' font-size='11' fill='#475569'>D₁</text><text x='254' y='136' font-size='11' fill='#dc2626' font-weight='bold'>D₂</text><text x='234' y='38' font-size='11' fill='#1d4ed8'>S</text><text x='30' y='28' font-size='11'>P</text><text x='285' y='162' font-size='11'>Q</text></svg>",
+      "pertanyaan": "Jika kurva permintaan bergeser dari $D_1$ ke $D_2$ (ke kanan) sementara kurva penawaran $S$ tetap, dampak terhadap harga (P) dan kuantitas keseimbangan (Q) adalah ....",
+      "opsi": [
+        "Harga naik dan kuantitas naik",
+        "Harga turun dan kuantitas turun",
+        "Harga naik dan kuantitas turun",
+        "Harga turun dan kuantitas naik"
+      ],
+      "kunci": "A",
+      "pembahasan": "Pergeseran kurva permintaan ke kanan sepanjang kurva penawaran yang tetap menggeser titik potong ke kanan-atas, sehingga baik harga (P) maupun kuantitas (Q) keseimbangan meningkat."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "elemen": "Ekonomi - Uang & Lembaga Keuangan",
+      "indikator_soal": "Membedakan tugas bank sentral (Bank Indonesia) dan bank umum.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Tugas utama **Bank Indonesia** sebagai bank sentral di Indonesia adalah ....",
+      "opsi": [
+        "Menghimpun tabungan langsung dari pelajar dan masyarakat umum",
+        "Mencapai dan memelihara kestabilan nilai rupiah serta mengatur sistem pembayaran",
+        "Menyalurkan kredit pemilikan rumah (KPR) komersial",
+        "Menjual polis asuransi kesehatan bagi pegawai swasta"
+      ],
+      "kunci": "B",
+      "pembahasan": "Tugas pokok BI meliputi menjaga stabilitas nilai rupiah, menetapkan dan melaksanakan kebijakan moneter, serta mengatur kelancaran sistem pembayaran. Menghimpun tabungan/KPR adalah tugas bank umum."
+    },
+    {
+      "no": 26,
+      "tipe": "PGK_MCMA",
+      "elemen": "Ekonomi - Pelaku Ekonomi",
+      "indikator_soal": "Mengidentifikasi peran Rumah Tangga Konsumen (RTK) dan Produsen (RTP).",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pilih peran **Rumah Tangga Konsumen (RTK)** dalam diagram interaksi pelaku ekonomi (circular flow)! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Menyediakan faktor produksi seperti tenaga kerja, modal, dan tanah",
+        "Menerima balas jasa berupa upah/gaji, sewa, bunga, dan laba",
+        "Membayar pajak kepada pemerintah",
+        "Menggabungkan faktor produksi untuk menghasilkan barang dan jasa"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Menggabungkan faktor produksi untuk menciptakan barang dan jasa adalah peran Rumah Tangga Produsen (RTP). Opsi A, B, dan C adalah peran RTK."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "elemen": "Ekonomi - Pembangunan Ekonomi",
+      "indikator_soal": "Membedakan konsep pertumbuhan ekonomi dan pembangunan ekonomi.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Indikator yang paling tepat membedakan **pembangunan ekonomi** dari sekadar **pertumbuhan ekonomi** adalah ....",
+      "opsi": [
+        "Pembangunan ekonomi hanya menghitung kenaikan PDB tahunan",
+        "Pembangunan ekonomi memperhatikan pemerataan pendapatan dan kualitas hidup masyarakat",
+        "Pertumbuhan ekonomi selalu disertai penurunan tingkat pengangguran",
+        "Pembangunan ekonomi mengabaikan perubahan struktur industri"
+      ],
+      "kunci": "B",
+      "pembahasan": "Pertumbuhan ekonomi bersifat kuantitatif (kenaikan PDB/output). Pembangunan ekonomi bersifat kuantitatif dan kualitatif, termasuk pemerataan pendapatan, indeks pembangunan manusia (IPM), dan perubahan struktur ekonomi."
+    },
+    {
+      "no": 28,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Ekonomi - Perdagangan Internasional",
+      "indikator_soal": "Menilai pernyataan tentang kebijakan ekspor-impor dan kurs.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada setiap pernyataan perdagangan internasional berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Kuota impor adalah pembatasan jumlah maksimum barang yang boleh masuk dari luar negeri.",
+        "Jika rupiah melemah terhadap dolar AS, harga barang ekspor Indonesia menjadi lebih murah bagi pembeli luar negeri.",
+        "Tarif bea masuk diterapkan pemerintah untuk mempermudah dan menggratiskan barang impor."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Kuota membatasi volume impor (Benar). Depresiasi rupiah membuat barang Indonesia lebih kompetitif/murah di pasar global (Benar). Tarif bea masuk justru memperberat biaya impor guna melindungi produsen dalam negeri (Salah)."
+    },
+    {
+      "no": 29,
+      "tipe": "PGK_MCMA",
+      "elemen": "IPS Terpadu - Ekonomi Digital & Geografi",
+      "indikator_soal": "Menganalisis dampak ekonomi digital terhadap interaksi ruang dan distribusi.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Kemajuan *e-commerce* dan pembayaran digital (QRIS) berdampak pada kegiatan ekonomi SMP Negeri 3 dan Kota Bandung. Pilih dampak **positif** yang benar! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Memperluas jangkauan pasar UMKM lokal hingga ke luar daerah",
+        "Mempercepat transaksi dan pencatatan keuangan non-tunai",
+        "Memangkas rantai distribusi yang terlalu panjang antara produsen dan konsumen",
+        "Menghilangkan seluruh kebutuhan jasa logistik dan pengiriman barang"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Transaksi digital tetap membutuhkan jasa logistik/ekspedisi untuk barang fisik, bahkan meningkatkan permintaan kurir (opsi D salah). Opsi A, B, dan C adalah dampak positif nyata."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "IPS Terpadu - Kebencanaan & Solidaritas",
+      "indikator_soal": "Mengevaluasi keterkaitan geografi, sosiologi, dan ekonomi dalam menghadapi bencana.",
+      "indikator_rapor": "OSN-IPS",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Data Jenis Bencana Dominan di Jawa Barat (Ilustrasi)</div><table><tr><th>Jenis Bencana</th><th>Persentase Kejadian</th><th>Wilayah Rawan</th></tr><tr><td>Tanah Longsor</td><td>38%</td><td>Lereng curam/pegunungan</td></tr><tr><td>Banjir</td><td>32%</td><td>Cekungan/bantaran sungai</td></tr><tr><td>Angin Puting Beliung</td><td>20%</td><td>Dataran terbuka</td></tr><tr><td>Lainnya</td><td>10%</td><td>Tersebar</td></tr></table>",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** berdasarkan tabel dan prinsip IPS terpadu.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Lebih dari separuh total kejadian bencana (70%) berupa tanah longsor dan banjir.",
+        "Gotong royong warga mendirikan dapur umum merupakan bentuk interaksi asosiatif (kerja sama).",
+        "Alih fungsi lahan hutan menjadi permukiman padat di lereng curam menurunkan risiko longsor."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "38% + 32% = 70% > 50% (Benar). Gotong royong adalah kerja sama asosiatif (Benar). Penebangan hutan di lereng curam memperbesar risiko longsor karena hilangnya akar penahan tanah (Salah)."
+    }
+  ]
+}

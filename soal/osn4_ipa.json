@@ -1,0 +1,591 @@
+{
+  "id": "osn4_ipa",
+  "judul": "Penjaringan Talenta OSN 4 - IPA SMP",
+  "durasi_menit": 55,
+  "soal": [
+    {
+      "no": 1,
+      "tipe": "PG",
+      "elemen": "Fisika - Pengukuran",
+      "indikator_soal": "Menentukan hasil pengukuran panjang benda menggunakan mikrometer sekrup.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Pembacaan Mikrometer Sekrup</div><svg viewBox='0 0 360 120' style='max-width:360px;height:auto;display:block;margin:8px auto;'><rect x='20' y='35' width='190' height='50' fill='#f8fafc' stroke='#334155' stroke-width='2'/><line x1='20' y1='60' x2='210' y2='60' stroke='#0f172a' stroke-width='1.5'/><line x1='40' y1='45' x2='40' y2='60' stroke='#0f172a'/><text x='36' y='40' font-size='11'>0</text><line x1='65' y1='45' x2='65' y2='60' stroke='#0f172a'/><text x='61' y='40' font-size='11'>1</text><line x1='90' y1='45' x2='90' y2='60' stroke='#0f172a'/><text x='86' y='40' font-size='11'>2</text><line x1='115' y1='45' x2='115' y2='60' stroke='#0f172a'/><text x='111' y='40' font-size='11'>3</text><line x1='140' y1='45' x2='140' y2='60' stroke='#0f172a'/><text x='136' y='40' font-size='11'>4</text><line x1='165' y1='45' x2='165' y2='60' stroke='#0f172a'/><text x='161' y='40' font-size='11'>5</text><line x1='190' y1='45' x2='190' y2='60' stroke='#0f172a'/><text x='186' y='40' font-size='11'>6</text><line x1='52' y1='60' x2='52' y2='72' stroke='#0f172a'/><line x1='77' y1='60' x2='77' y2='72' stroke='#0f172a'/><line x1='102' y1='60' x2='102' y2='72' stroke='#0f172a'/><line x1='127' y1='60' x2='127' y2='72' stroke='#0f172a'/><line x1='152' y1='60' x2='152' y2='72' stroke='#0f172a'/><line x1='177' y1='60' x2='177' y2='72' stroke='#0f172a'/><line x1='202' y1='60' x2='202' y2='72' stroke='#0f172a'/><rect x='210' y='20' width='80' height='80' fill='#e2e8f0' stroke='#1e3a8a' stroke-width='2'/><line x1='210' y1='60' x2='240' y2='60' stroke='#dc2626' stroke-width='2'/><line x1='210' y1='45' x2='228' y2='45' stroke='#0f172a'/><text x='246' y='49' font-size='11'>35</text><line x1='210' y1='60' x2='228' y2='60' stroke='#dc2626'/><text x='246' y='64' font-size='11' fill='#dc2626' font-weight='bold'>32</text><line x1='210' y1='75' x2='228' y2='75' stroke='#0f172a'/><text x='246' y='79' font-size='11'>29</text></svg>",
+      "pertanyaan": "Hasil pembacaan mikrometer sekrup di atas adalah ....",
+      "opsi": [
+        "6,32 mm",
+        "6,50 mm",
+        "6,82 mm",
+        "6,92 mm"
+      ],
+      "kunci": "C",
+      "pembahasan": "Skala utama melewati angka 6 mm dan garis setengah mm di bawah (6,5 mm). Skala putar berimpit pada angka 32, artinya 32 × 0,01 = 0,32 mm. Total = 6,5 + 0,32 = 6,82 mm."
+    },
+    {
+      "no": 2,
+      "tipe": "PG",
+      "elemen": "Fisika - Gerak Lurus",
+      "indikator_soal": "Menghitung jarak tempuh total benda dari grafik kecepatan terhadap waktu (v-t).",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Grafik Kecepatan terhadap Waktu (v-t)</div><svg viewBox='0 0 340 190' style='max-width:340px;height:auto;display:block;margin:8px auto;'><line x1='50' y1='150' x2='310' y2='150' stroke='#0f172a' stroke-width='2'/><line x1='50' y1='20' x2='50' y2='150' stroke='#0f172a' stroke-width='2'/><polyline points='50,150 130,50 230,50 290,150' fill='#dbeafe' fill-opacity='0.6' stroke='#1d4ed8' stroke-width='2.5'/><line x1='130' y1='50' x2='130' y2='150' stroke='#64748b' stroke-dasharray='4'/><line x1='230' y1='50' x2='230' y2='150' stroke='#64748b' stroke-dasharray='4'/><text x='28' y='55' font-size='11'>20</text><text x='18' y='18' font-size='11'>v (m/s)</text><text x='46' y='166' font-size='11'>0</text><text x='125' y='166' font-size='11'>4</text><text x='225' y='166' font-size='11'>10</text><text x='284' y='166' font-size='11'>14</text><text x='295' y='182' font-size='11'>t (s)</text></svg>",
+      "pertanyaan": "Jarak total yang ditempuh benda dari t = 0 s hingga t = 14 s adalah ....",
+      "opsi": [
+        "160 m",
+        "200 m",
+        "240 m",
+        "280 m"
+      ],
+      "kunci": "B",
+      "pembahasan": "Jarak = luas trapesium di bawah grafik v-t: sisi sejajar atas = 10 − 4 = 6 s, bawah = 14 s, tinggi = 20 m/s. Luas = $\\frac{6 + 14}{2} \\times 20 = 10 \\times 20 = 200$ m."
+    },
+    {
+      "no": 3,
+      "tipe": "PG",
+      "elemen": "Fisika - Hukum Newton",
+      "indikator_soal": "Menghitung percepatan dan gaya kontak antara dua balok di lantai licin.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Dua balok bermassa $m_1 = 3$ kg dan $m_2 = 5$ kg diletakkan bersentuhan di atas lantai licin. Gaya dorong mendatar $F = 24$ N bekerja pada balok $m_1$ menuju $m_2$. Besar gaya kontak antara kedua balok adalah ....",
+      "opsi": [
+        "9 N",
+        "12 N",
+        "15 N",
+        "24 N"
+      ],
+      "kunci": "C",
+      "pembahasan": "Percepatan sistem $a = \\frac{F}{m_1 + m_2} = \\frac{24}{3 + 5} = 3\\text{ m/s}^2$. Gaya kontak mendorong $m_2$: $N = m_2 \\cdot a = 5 \\times 3 = 15$ N."
+    },
+    {
+      "no": 4,
+      "tipe": "PG",
+      "elemen": "Fisika - Energi Mekanik",
+      "indikator_soal": "Menerapkan hukum kekekalan energi mekanik pada benda jatuh bebas.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Sebuah bola bermassa 0,5 kg dilepas tanpa kecepatan awal dari ketinggian 20 m ($g = 10\\text{ m/s}^2$). Energi kinetik bola saat berada pada ketinggian 5 m dari tanah adalah ....",
+      "opsi": [
+        "25 J",
+        "50 J",
+        "75 J",
+        "100 J"
+      ],
+      "kunci": "C",
+      "pembahasan": "Energi mekanik awal = $mgh_1 = 0{,}5 \\times 10 \\times 20 = 100$ J. Pada ketinggian 5 m, $EP = 0{,}5 \\times 10 \\times 5 = 25$ J. Maka $EK = 100 - 25 = 75$ J."
+    },
+    {
+      "no": 5,
+      "tipe": "PG",
+      "elemen": "Fisika - Pesawat Sederhana",
+      "indikator_soal": "Menentukan besar gaya kuasa pada sistem katrol majemuk.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Sebuah sistem katrol majemuk memiliki 4 tali penopang beban. Jika beban bermassa 60 kg ($g = 10\\text{ m/s}^2$) diangkat dengan kecepatan tetap dan gesekan diabaikan, maka gaya kuasa minimum yang diperlukan adalah ....",
+      "opsi": [
+        "120 N",
+        "150 N",
+        "200 N",
+        "300 N"
+      ],
+      "kunci": "B",
+      "pembahasan": "Berat beban $W = 60 \\times 10 = 600$ N. Keuntungan mekanis $KM = 4$ (jumlah tali penopang beban). Gaya kuasa $F = W/4 = 600/4 = 150$ N."
+    },
+    {
+      "no": 6,
+      "tipe": "PG",
+      "elemen": "Fisika - Fluida Statis",
+      "indikator_soal": "Menerapkan Hukum Archimedes pada benda yang tercelup sebagian di dalam air.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Sebuah balok kayu mengapung di air ($\\rho_{air} = 1000\\text{ kg/m}^3$) dengan 30% volumenya muncul di atas permukaan air. Massa jenis balok kayu tersebut adalah ....",
+      "opsi": [
+        "300 kg/m³",
+        "500 kg/m³",
+        "700 kg/m³",
+        "850 kg/m³"
+      ],
+      "kunci": "C",
+      "pembahasan": "Volume yang tercelup = 100% − 30% = 70% = 0,7 V. Pada benda mengapung: $\\rho_{benda} = 0{,}7 \\times \\rho_{air} = 0{,}7 \\times 1000 = 700\\text{ kg/m}^3$."
+    },
+    {
+      "no": 7,
+      "tipe": "PGK_MCMA",
+      "elemen": "Fisika - Fluida & Tekanan",
+      "indikator_soal": "Menganalisis faktor yang memengaruhi tekanan hidrostatis dan Hukum Pascal.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pilih pernyataan yang **benar** mengenai tekanan pada zat cair! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Tekanan hidrostatis berbanding lurus dengan kedalaman dari permukaan zat cair",
+        "Pada kedalaman sama dalam zat cair yang sama, tekanan bergantung pada bentuk wadah",
+        "Gaya angkat pada pompa hidrolik bekerja berdasarkan prinsip Hukum Pascal",
+        "Tekanan hidrostatis makin besar jika massa jenis zat cair makin besar"
+      ],
+      "kunci": [
+        0,
+        2,
+        3
+      ],
+      "pembahasan": "$P_h = \\rho g h$ bergantung pada massa jenis $\\rho$, gravitasi $g$, dan kedalaman $h$, bukan bentuk wadah (paradoks hidrostatis). Pompa hidrolik memanfaatkan Hukum Pascal."
+    },
+    {
+      "no": 8,
+      "tipe": "PG",
+      "elemen": "Fisika - Getaran & Gelombang",
+      "indikator_soal": "Menghitung cepat rambat gelombang dari data waktu dan jarak puncak.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Dua gabus berada di puncak-puncak gelombang air laut yang dipisahkan oleh 2 lembah dan 1 puncak di antaranya. Jarak kedua gabus adalah 6 m. Jika gabus naik turun 5 kali dalam 10 sekon, cepat rambat gelombang tersebut adalah ....",
+      "opsi": [
+        "1,0 m/s",
+        "1,5 m/s",
+        "2,0 m/s",
+        "3,0 m/s"
+      ],
+      "kunci": "B",
+      "pembahasan": "Antara 2 puncak terdapat 1 puncak dan 2 lembah, berarti panjang lintasan = $2\\lambda = 6$ m $\\Rightarrow \\lambda = 3$ m. Frekuensi $f = 5/10 = 0{,}5$ Hz. Maka $v = \\lambda f = 3 \\times 0{,}5 = 1{,}5$ m/s."
+    },
+    {
+      "no": 9,
+      "tipe": "PG",
+      "elemen": "Fisika - Bunyi",
+      "indikator_soal": "Menentukan kedalaman laut menggunakan prinsip pemantulan gelombang ultrasonik.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Sebuah kapal memancarkan gelombang ultrasonik ke dasar laut. Bunyi pantul diterima kembali setelah 2,4 sekon. Jika cepat rambat bunyi di air laut adalah 1.500 m/s, kedalaman laut di titik tersebut adalah ....",
+      "opsi": [
+        "1.200 m",
+        "1.800 m",
+        "2.400 m",
+        "3.600 m"
+      ],
+      "kunci": "B",
+      "pembahasan": "Kedalaman $s = \\frac{v \\times t}{2} = \\frac{1500 \\times 2{,}4}{2} = 1800$ m."
+    },
+    {
+      "no": 10,
+      "tipe": "PG",
+      "elemen": "Fisika - Optika",
+      "indikator_soal": "Menentukan jarak bayangan dan perbesaran pada lensa cembung.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Sebuah benda diletakkan 15 cm di depan lensa cembung yang memiliki jarak fokus 10 cm. Jarak dan sifat bayangan yang terbentuk adalah ....",
+      "opsi": [
+        "30 cm, nyata, terbalik, diperbesar",
+        "30 cm, maya, tegak, diperbesar",
+        "6 cm, nyata, terbalik, diperkecil",
+        "25 cm, nyata, terbalik, sama besar"
+      ],
+      "kunci": "A",
+      "pembahasan": "$\\frac{1}{s'} = \\frac{1}{f} - \\frac{1}{s} = \\frac{1}{10} - \\frac{1}{15} = \\frac{3 - 2}{30} = \\frac{1}{30} \\Rightarrow s' = +30$ cm (nyata, terbalik). Perbesaran $M = |30/15| = 2$ kali (diperbesar)."
+    },
+    {
+      "no": 11,
+      "tipe": "PG",
+      "elemen": "Fisika - Kelistrikan",
+      "indikator_soal": "Menghitung hambatan pengganti dan kuat arus rangkaian campuran.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Rangkaian Resistor Campuran</div><svg viewBox='0 0 360 150' style='max-width:360px;height:auto;display:block;margin:8px auto;'><line x1='30' y1='75' x2='80' y2='75' stroke='#0f172a' stroke-width='2'/><rect x='80' y='60' width='60' height='30' fill='#fef3c7' stroke='#92400e' stroke-width='2'/><text x='110' y='80' font-size='12' text-anchor='middle'>4 Ω</text><line x1='140' y1='75' x2='180' y2='75' stroke='#0f172a' stroke-width='2'/><line x1='180' y1='40' x2='180' y2='110' stroke='#0f172a' stroke-width='2'/><line x1='180' y1='40' x2='210' y2='40' stroke='#0f172a' stroke-width='2'/><rect x='210' y='25' width='60' height='30' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='240' y='45' font-size='12' text-anchor='middle'>6 Ω</text><line x1='270' y1='40' x2='300' y2='40' stroke='#0f172a' stroke-width='2'/><line x1='180' y1='110' x2='210' y2='110' stroke='#0f172a' stroke-width='2'/><rect x='210' y='95' width='60' height='30' fill='#dbeafe' stroke='#1e3a8a' stroke-width='2'/><text x='240' y='115' font-size='12' text-anchor='middle'>3 Ω</text><line x1='270' y1='110' x2='300' y2='110' stroke='#0f172a' stroke-width='2'/><line x1='300' y1='40' x2='300' y2='110' stroke='#0f172a' stroke-width='2'/><line x1='300' y1='75' x2='335' y2='75' stroke='#0f172a' stroke-width='2'/><text x='180' y='143' font-size='12' text-anchor='middle' fill='#dc2626' font-weight='bold'>Sumber Tegangan V = 18 Volt</text></svg>",
+      "pertanyaan": "Kuat arus total yang mengalir pada rangkaian di atas adalah ....",
+      "opsi": [
+        "1,5 A",
+        "2,0 A",
+        "3,0 A",
+        "4,5 A"
+      ],
+      "kunci": "C",
+      "pembahasan": "Hambatan paralel 6 Ω dan 3 Ω: $R_p = \\frac{6 \\times 3}{6 + 3} = 2\\ \\Omega$. Total seri: $R_{tot} = 4 + 2 = 6\\ \\Omega$. Kuat arus $I = V/R_{tot} = 18/6 = 3$ A."
+    },
+    {
+      "no": 12,
+      "tipe": "PG",
+      "elemen": "Fisika - Transformator",
+      "indikator_soal": "Menghitung arus sekunder pada transformator non-ideal.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Sebuah transformator memiliki efisiensi 80%. Tegangan primer 200 V dengan arus primer 2 A. Jika tegangan sekunder yang dihasilkan adalah 40 V, besar arus sekunder adalah ....",
+      "opsi": [
+        "6 A",
+        "8 A",
+        "10 A",
+        "12 A"
+      ],
+      "kunci": "B",
+      "pembahasan": "Daya primer $P_p = 200 \\times 2 = 400$ W. Daya sekunder $P_s = 0{,}8 \\times 400 = 320$ W. Arus sekunder $I_s = P_s / V_s = 320 / 40 = 8$ A."
+    },
+    {
+      "no": 13,
+      "tipe": "PG",
+      "elemen": "Fisika - Daya & Energi Listrik",
+      "indikator_soal": "Menghitung biaya energi listrik rumah tangga berdasarkan daya dan lama pemakaian.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Pemakaian Peralatan Listrik per Hari</div><table><tr><th>Alat</th><th>Daya</th><th>Jumlah</th><th>Lama/Hari</th></tr><tr><td>Lampu LED</td><td>10 W</td><td>5 buah</td><td>8 jam</td></tr><tr><td>TV LED</td><td>100 W</td><td>1 buah</td><td>4 jam</td></tr><tr><td>Kulkas</td><td>120 W</td><td>1 buah</td><td>10 jam</td></tr></table>",
+      "pertanyaan": "Jika tarif listrik Rp1.500 per kWh, total biaya listrik untuk ketiga jenis alat tersebut selama 30 hari adalah ....",
+      "opsi": [
+        "Rp60.000",
+        "Rp75.000",
+        "Rp90.000",
+        "Rp120.000"
+      ],
+      "kunci": "C",
+      "pembahasan": "Energi harian: Lampu = 5×10×8 = 400 Wh; TV = 1×100×4 = 400 Wh; Kulkas = 1×120×10 = 1.200 Wh. Total = 2.000 Wh = 2 kWh/hari. Selama 30 hari = 60 kWh. Biaya = 60 × Rp1.500 = Rp90.000."
+    },
+    {
+      "no": 14,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Kimia - Zat & Pemisahan Campuran",
+      "indikator_soal": "Menilai kebenaran metode pemisahan campuran berdasarkan sifat fisik.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada setiap pernyataan tentang metode pemisahan campuran berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Destilasi memisahkan campuran zat cair berdasarkan perbedaan titik didih.",
+        "Kromatografi kertas digunakan untuk memisahkan komponen pigmen tinta.",
+        "Filtrasi dapat digunakan untuk memisahkan garam yang sudah larut sempurna di dalam air."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Destilasi memanfaatkan perbedaan titik didih (Benar). Kromatografi memisahkan pigmen tinta (Benar). Garam yang larut sempurna tidak dapat disaring filtrasi biasa, melainkan dengan evaporasi/kristalisasi (Salah)."
+    },
+    {
+      "no": 15,
+      "tipe": "PG",
+      "elemen": "Kimia - Kalor & Asas Black",
+      "indikator_soal": "Menghitung suhu campuran air panas dan air dingin menggunakan Asas Black.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Air bermassa 200 g bersuhu 80°C dicampur dengan 300 g air bersuhu 30°C dalam wadah terisolasi. Suhu akhir campuran tersebut adalah ....",
+      "opsi": [
+        "45°C",
+        "50°C",
+        "55°C",
+        "60°C"
+      ],
+      "kunci": "B",
+      "pembahasan": "Asas Black: $m_1 c (T_1 - T_c) = m_2 c (T_c - T_2)$. Karena $c$ sama: $200(80 - T_c) = 300(T_c - 30) \\Rightarrow 160 - 2T_c = 3T_c - 90 \\Rightarrow 5T_c = 250 \\Rightarrow T_c = 50°\\text{C}$."
+    },
+    {
+      "no": 16,
+      "tipe": "PG",
+      "elemen": "IPBA - Tata Surya & Gerhana",
+      "indikator_soal": "Menentukan fase bulan dan jenis gerhana dari posisi Matahari-Bumi-Bulan.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Konfigurasi Posisi Benda Langit</div><svg viewBox='0 0 380 120' style='max-width:380px;height:auto;display:block;margin:8px auto;'><circle cx='55' cy='60' r='34' fill='#facc15' stroke='#ca8a04' stroke-width='2'/><text x='55' y='64' font-size='11' text-anchor='middle' font-weight='bold'>Matahari</text><circle cx='215' cy='60' r='20' fill='#2563eb' stroke='#1e3a8a' stroke-width='2'/><text x='215' y='98' font-size='11' text-anchor='middle'>Bumi</text><polygon points='235,44 330,54 330,66 235,76' fill='#334155' fill-opacity='0.35'/><circle cx='305' cy='60' r='9' fill='#94a3b8' stroke='#334155' stroke-width='1.5'/><text x='305' y='98' font-size='11' text-anchor='middle'>Bulan</text><text x='280' y='34' font-size='11' fill='#334155' text-anchor='middle'>Umbra Bumi</text></svg>",
+      "pertanyaan": "Jika ketiga benda langit berada pada satu garis lurus seperti gambar, peristiwa yang terjadi adalah ....",
+      "opsi": [
+        "Gerhana Matahari total saat fase bulan baru",
+        "Gerhana Bulan total saat fase bulan purnama",
+        "Gerhana Matahari cincin saat fase perbani awal",
+        "Pasang perbani saat fase bulan sabit"
+      ],
+      "kunci": "B",
+      "pembahasan": "Bumi berada di antara Matahari dan Bulan sehingga Bulan masuk seluruhnya ke dalam kerucut bayangan umbra Bumi. Peristiwa ini adalah gerhana Bulan total dan hanya terjadi saat bulan purnama."
+    },
+    {
+      "no": 17,
+      "tipe": "PGK_MCMA",
+      "elemen": "IPBA - Atmosfer & Dinamika Bumi",
+      "indikator_soal": "Mengidentifikasi karakteristik lapisan atmosfer Bumi.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pilih pernyataan yang **tepat** mengenai lapisan atmosfer Bumi! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Fenomena cuaca seperti hujan dan badai terjadi di lapisan troposfer",
+        "Lapisan ozon yang menyerap radiasi UV sebagian besar berada di stratosfer",
+        "Meteor umumnya habis terbakar di lapisan mesosfer",
+        "Semakin tinggi di troposfer, suhu udara selalu meningkat drastis"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Troposfer tempat cuaca (suhu turun seiring ketinggian, sehingga opsi D salah). Stratosfer mengandung lapisan ozon (Benar). Mesosfer membakar sebagian besar meteor (Benar)."
+    },
+    {
+      "no": 18,
+      "tipe": "PG",
+      "elemen": "Biologi - Organisasi Kehidupan",
+      "indikator_soal": "Membedakan fungsi organel sel hewan dan tumbuhan.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Seorang siswa mengamati sel di bawah mikroskop dan menemukan dinding sel kaku, vakuola besar di tengah, serta kloroplas. Jenis sel dan fungsi utama vakuola besar tersebut adalah ....",
+      "opsi": [
+        "Sel hewan; tempat sintesis protein",
+        "Sel tumbuhan; menjaga tekanan turgor dan menyimpan air/zat cadangan",
+        "Sel bakteri; tempat respirasi aerob",
+        "Sel jamur; tempat berlangsungnya fotosintesis"
+      ],
+      "kunci": "B",
+      "pembahasan": "Dinding sel, kloroplas, dan vakuola sentral besar adalah ciri khas sel tumbuhan. Vakuola berfungsi menyimpan air, garam mineral, dan mempertahankan tekanan turgor sel."
+    },
+    {
+      "no": 19,
+      "tipe": "PG",
+      "elemen": "Biologi - Transpor Membran",
+      "indikator_soal": "Memprediksi peristiwa osmosis pada sel tumbuhan dalam larutan hipertonik.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "<div class='stimulus-title'>Data Perubahan Massa Kentang setelah Perendaman 30 Menit</div><table><tr><th>Tabung</th><th>Konsentrasi Sukrosa</th><th>Massa Awal</th><th>Massa Akhir</th></tr><tr><td>1</td><td>0% (akuades)</td><td>10,0 g</td><td>11,2 g</td></tr><tr><td>2</td><td>10%</td><td>10,0 g</td><td>10,1 g</td></tr><tr><td>3</td><td>30%</td><td>10,0 g</td><td>8,4 g</td></tr></table>",
+      "pertanyaan": "Penyebab berkurangnya massa potongan kentang pada Tabung 3 adalah ....",
+      "opsi": [
+        "Molekul sukrosa bergerak keluar dari kentang menuju larutan",
+        "Air keluar dari sel kentang secara osmosis menuju larutan sukrosa yang lebih pekat",
+        "Air masuk ke dalam sel kentang sehingga dinding sel pecah",
+        "Enzim amilase memecah pati menjadi gas oksigen"
+      ],
+      "kunci": "B",
+      "pembahasan": "Larutan sukrosa 30% bersifat hipertonik terhadap sitoplasma sel kentang, sehingga air berdifusi keluar (osmosis) menuruni gradien potensi air dan menyebabkan sel mengalami plasmolisis/penurunan massa."
+    },
+    {
+      "no": 20,
+      "tipe": "PG",
+      "elemen": "Biologi - Klasifikasi Makhluk Hidup",
+      "indikator_soal": "Mengelompokkan hewan berdasarkan ciri morfologi dan kunci determinasi.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Hewan X memiliki ciri: bertulang belakang, berdarah panas (homoioterm), bernapas dengan paru-paru, tubuh berbulu, dan berkembang biak secara ovipar. Hewan X termasuk kelas ....",
+      "opsi": [
+        "Mamalia",
+        "Reptilia",
+        "Aves",
+        "Amfibi"
+      ],
+      "kunci": "C",
+      "pembahasan": "Ciri khas tubuh tertutup bulu (bukan rambut), homoioterm, dan ovipar dimiliki oleh kelas Aves (burung)."
+    },
+    {
+      "no": 21,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Biologi - Ekologi & Pencemaran",
+      "indikator_soal": "Mengevaluasi proses bioakumulasi, eutrofikasi, dan siklus materi di ekosistem.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada pernyataan ekologi berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Pada fenomena biomagnifikasi, konsentrasi racun pestisida tertinggi ditemukan pada konsumen puncak.",
+        "Eutrofikasi disebabkan oleh limpasan limbah kaya nitrat dan fosfat ke perairan.",
+        "Bakteri Rhizobium membantu tumbuhan kacang-kacangan mengikat gas CO₂ langsung dari udara."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Biomagnifikasi menumpuk racun di tingkat trofik tertinggi (Benar). Eutrofikasi dipicu nutrien berlebih nitrat/fosfat (Benar). Bakteri Rhizobium memfiksasi nitrogen (N₂), bukan CO₂ (Salah)."
+    },
+    {
+      "no": 22,
+      "tipe": "PG",
+      "elemen": "Biologi - Jaringan Tumbuhan",
+      "indikator_soal": "Menghubungkan struktur anatomi daun dengan efisiensi fotosintesis.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Jaringan pada daun tumbuhan dikotil yang mengandung paling banyak kloroplas untuk fotosintesis adalah ....",
+      "opsi": [
+        "Epidermis atas",
+        "Parenkim palisade (jaringan tiang)",
+        "Xilem",
+        "Floem"
+      ],
+      "kunci": "B",
+      "pembahasan": "Sel-sel parenkim palisade berbentuk silindris rapat tepat di bawah epidermis atas dan mengandung konsentrasi kloroplas tertinggi sebagai lokasi utama fotosintesis."
+    },
+    {
+      "no": 23,
+      "tipe": "PG",
+      "elemen": "Biologi - Sistem Pencernaan",
+      "indikator_soal": "Menentukan lokasi dan enzim pemecah protein pada sistem pencernaan manusia.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "<div class='stimulus-title'>Data Uji Aktivitas Enzim Pencernaan</div><table><tr><th>Enzim</th><th>pH Optimum</th><th>Substrat</th><th>Hasil</th></tr><tr><td>Pepsin</td><td>2</td><td>Protein</td><td>Pepton</td></tr><tr><td>Tripsin</td><td>8</td><td>Protein/Pepton</td><td>Asam amino/Peptida pendek</td></tr><tr><td>Amilase</td><td>7</td><td>Amilum</td><td>Maltosa</td></tr></table>",
+      "pertanyaan": "Berdasarkan tabel, jika seseorang mengonsumsi putih telur rebus, pencernaan kimiawi protein berlangsung secara bertahap di organ ....",
+      "opsi": [
+        "Mulut (pH 7) lalu lambung (pH 2)",
+        "Lambung (pH 2) lalu usus halus (pH 8)",
+        "Kerongkongan lalu usus besar",
+        "Usus halus saja tanpa melewati lambung"
+      ],
+      "kunci": "B",
+      "pembahasan": "Di lambung (asam, pH ±2) enzim pepsin memecah protein menjadi pepton. Selanjutnya di usus halus (basa, pH ±8) tripsin memecah pepton menjadi peptida pendek/asam amino."
+    },
+    {
+      "no": 24,
+      "tipe": "PG",
+      "elemen": "Biologi - Sistem Peredaran Darah",
+      "indikator_soal": "Menganalisis aliran darah pada jantung dan pembuluh paru-paru.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Pembuluh darah yang membawa darah kaya oksigen (O₂) dari paru-paru menuju serambi kiri jantung adalah ....",
+      "opsi": [
+        "Arteri pulmonalis",
+        "Vena pulmonalis",
+        "Aorta",
+        "Vena kava superior"
+      ],
+      "kunci": "B",
+      "pembahasan": "Vena pulmonalis adalah satu-satunya vena yang membawa darah kaya O₂ dari paru-paru kembali ke atrium (serambi) kiri jantung."
+    },
+    {
+      "no": 25,
+      "tipe": "PG",
+      "elemen": "Biologi - Sistem Ekskresi",
+      "indikator_soal": "Mengidentifikasi lokasi proses filtrasi, reabsorpsi, dan augmentasi di nefron.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Hasil pemeriksaan laboratorium menunjukkan urin seorang pasien positif mengandung glukosa (glukosuria). Bagian nefron yang paling mungkin mengalami gangguan penyerapan kembali glukosa adalah ....",
+      "opsi": [
+        "Glomerulus",
+        "Kapsula Bowman",
+        "Tubulus kontortus proksimal",
+        "Ureter"
+      ],
+      "kunci": "C",
+      "pembahasan": "Reabsorpsi (penyerapan kembali) zat yang masih berguna bagi tubuh seperti glukosa dan asam amino terjadi hampir seluruhnya di tubulus kontortus proksimal."
+    },
+    {
+      "no": 26,
+      "tipe": "PGK_MCMA",
+      "elemen": "Biologi - Pewarisan Sifat",
+      "indikator_soal": "Menghitung peluang genotipe dan fenotipe persilangan monohibrid dan dihibrid.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Persilangan antara tanaman kacang kapri biji bulat kuning heterozigot ($BbKk$) dengan sesamanya ($BbKk$). Jika B (bulat) dominan terhadap b (kisut) dan K (kuning) dominan terhadap k (hijau), pilih pernyataan yang **benar**! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Rasio fenotipe keturunan F₂ adalah 9 : 3 : 3 : 1",
+        "Peluang memperoleh keturunan berbiji kisut hijau (bbkk) adalah 1/16",
+        "Peluang memperoleh keturunan bergenotipe BbKk adalah 4/16 (25%)",
+        "Semua keturunan berbiji bulat pasti berwarna kuning"
+      ],
+      "kunci": [
+        0,
+        1,
+        2
+      ],
+      "pembahasan": "Hukum Mendel II menghasilkan rasio fenotipe 9 bulat-kuning : 3 bulat-hijau : 3 kisut-kuning : 1 kisut-hijau. Jadi ada biji bulat hijau (opsi D salah), bbkk = 1/16, dan BbKk = 4/16 = 25%."
+    },
+    {
+      "no": 27,
+      "tipe": "PG",
+      "elemen": "Biologi - Golongan Darah",
+      "indikator_soal": "Memprediksi kemungkinan golongan darah anak berdasarkan alel ABO.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Seorang ayah bergolongan darah A heterozigot ($I^A I^O$) menikah dengan ibu bergolongan darah B heterozigot ($I^B I^O$). Persentase kemungkinan lahirnya anak bergolongan darah O adalah ....",
+      "opsi": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "kunci": "B",
+      "pembahasan": "Gamet ayah: $I^A, I^O$; gamet ibu: $I^B, I^O$. Anak: $I^A I^B$ (AB), $I^A I^O$ (A), $I^B I^O$ (B), $I^O I^O$ (O). Masing-masing berpeluang 1/4 = 25%."
+    },
+    {
+      "no": 28,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Biologi - Bioteknologi",
+      "indikator_soal": "Membedakan bioteknologi konvensional dan modern.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada setiap pernyataan tentang bioteknologi berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Pembuatan insulin manusia oleh bakteri E. coli hasil rekayasa genetika termasuk bioteknologi modern.",
+        "Rhizopus oryzae berperan dalam proses fermentasi kedelai menjadi tempe.",
+        "Yoghurt dihasilkan oleh jamur Saccharomyces cerevisiae melalui fermentasi alkohol."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Insulin rekombinan adalah bioteknologi modern (Benar). Tempe memakai jamur Rhizopus oryzae (Benar). Yoghurt memakai bakteri asam laktat seperti Lactobacillus bulgaricus, bukan Saccharomyces (Salah)."
+    },
+    {
+      "no": 29,
+      "tipe": "PGK_MCMA",
+      "elemen": "Fisika - Gerak & Gaya",
+      "indikator_soal": "Menganalisis grafik hubungan gaya, massa, dan percepatan.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L2",
+      "stimulus": "",
+      "pertanyaan": "Berdasarkan Hukum II Newton ($F = m \\cdot a$), pilih pernyataan yang **benar**! (Pilih semua jawaban benar)",
+      "opsi": [
+        "Jika resultan gaya tetap dan massa diperbesar 2 kali, percepatan menjadi setengahnya",
+        "Gaya 1 N mampu mempercepat benda 1 kg sebesar 1 m/s²",
+        "Benda yang bergerak lurus beraturan (GLB) memiliki resultan gaya tidak sama dengan nol",
+        "Arah percepatan benda selalu searah dengan arah resultan gaya yang bekerja"
+      ],
+      "kunci": [
+        0,
+        1,
+        3
+      ],
+      "pembahasan": "GLB memiliki percepatan $a = 0$, sehingga resultan gaya $\\Sigma F = 0$ (opsi C salah). Opsi A, B, dan D sesuai Hukum II Newton."
+    },
+    {
+      "no": 30,
+      "tipe": "PGK_KATEGORI",
+      "elemen": "Biologi & Fisika - Terpadu",
+      "indikator_soal": "Mengaitkan prinsip mekanisme mata, telinga, dan pengungkit pada tubuh manusia.",
+      "indikator_rapor": "OSN-IPA",
+      "level": "L3",
+      "stimulus": "",
+      "pertanyaan": "Tentukan **Benar** atau **Salah** pada pernyataan biofisika tubuh manusia berikut.",
+      "label_kolom": [
+        "Benar",
+        "Salah"
+      ],
+      "pernyataan": [
+        "Penderita miopi (rabun jauh) dibantu dengan kacamata berlensa cekung (negatif).",
+        "Otot biseps dan tulang lengan bawah saat mengangkat barbel bekerja sebagai tuas jenis ketiga.",
+        "Bayangan yang jatuh di belakang retina pada mata tanpa kacamata terjadi pada penderita miopi."
+      ],
+      "kunci": [
+        0,
+        0,
+        1
+      ],
+      "pembahasan": "Miopi dibantu lensa cekung agar bayangan mundur tepat ke retina (Benar). Lengan mengangkat beban: titik tumpu siku, kuasa di tengah (biseps), beban di tangan → tuas jenis III (Benar). Bayangan di belakang retina dialami hipermetropi (Salah)."
+    }
+  ]
+}
